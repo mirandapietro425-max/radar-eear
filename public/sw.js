@@ -1,4 +1,4 @@
-const VERSION='radar-eear-v55';
+const VERSION='radar-eear-v56';
 const SHELL=`${VERSION}-shell`;
 const RUNTIME=`${VERSION}-runtime`;
 const RUNTIME_MAX=400;
@@ -24,7 +24,7 @@ self.addEventListener('fetch',event=>{
 
   // Demais arquivos: stale-while-revalidate (rápido e offline, mas se atualiza em segundo plano).
   event.respondWith(caches.match(req).then(hit=>{
-    const net=fetch(req).then(r=>{if(r.ok&&r.type==='basic'){const copy=r.clone();caches.open(RUNTIME).then(async c=>{await c.put(req,copy);await trim(c)})}return r}).catch(err=>{if(hit)return hit;throw err});
+    const net=fetch(req).then(r=>{const type=r.headers.get('content-type')||'';const isHtmlAsset=u.pathname.startsWith('/assets/')&&type.toLowerCase().includes('text/html');if(r.ok&&r.type==='basic'&&!isHtmlAsset){const copy=r.clone();caches.open(RUNTIME).then(async c=>{await c.put(req,copy);await trim(c)})}return r}).catch(err=>{if(hit)return hit;throw err});
     if(hit)event.waitUntil(net.catch(()=>undefined)); // deixa a revalidação terminar em segundo plano
     return hit||net;
   }));
