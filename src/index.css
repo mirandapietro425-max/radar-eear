@@ -725,7 +725,10 @@ html,body,#root,.app-shell{width:100%;min-width:0;max-width:100%;overflow-x:hidd
 
 .curiosity-next-row{display:flex;justify-content:space-between;gap:8px;margin-top:18px;padding-top:15px;border-top:1px solid var(--line)}.curiosity-related{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}.curiosity-related-grid{display:grid;gap:8px;margin-top:10px}.curiosity-related-card{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.018);min-width:0}.curiosity-related-thumb{width:56px;height:46px;border-radius:8px;overflow:hidden;background:#09131a}.curiosity-related-thumb img{width:100%;height:100%;object-fit:cover}.curiosity-related-card b,.curiosity-related-card small{display:block;min-width:0;overflow-wrap:anywhere}.curiosity-related-card b{font-size:11px;line-height:1.25}.curiosity-related-card small{margin-top:4px;color:#748894;font-size:8px}.curiosity-related-card:hover{border-color:#365061;transform:translateY(-1px)}@media(max-width:620px){.curiosity-next-row{flex-direction:column}.curiosity-next-row a{width:100%;justify-content:center}}
 
-@media (prefers-reduced-motion:reduce),html[data-reduced-motion='true']{scroll-behavior:auto!important} @media (prefers-reduced-motion:reduce),html[data-reduced-motion='true']{*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+/* Movimento reduzido: o seletor de atributo não pode ficar numa media query (era inválido e o toggle do perfil não funcionava). */
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+html[data-reduced-motion='true']{scroll-behavior:auto!important}
+html[data-reduced-motion='true'] *,html[data-reduced-motion='true'] *::before,html[data-reduced-motion='true'] *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
 
 
 /* RADAR V50 — light paper atmosphere: a real alternative, not a dead preference */
@@ -759,3 +762,53 @@ html[data-theme="light"] .sidebar-card b,html[data-theme="light"] .profile-mini 
 html[data-theme="light"] .secondary-btn:focus-visible,html[data-theme="light"] a:focus-visible,html[data-theme="light"] button:focus-visible,html[data-theme="light"] input:focus-visible,html[data-theme="light"] textarea:focus-visible,html[data-theme="light"] select:focus-visible{outline-color:rgba(159,96,38,.45)}
 .author-chip{display:block;color:inherit;text-decoration:none;cursor:pointer;font:inherit;text-align:left}
 button.author-chip{appearance:none;-webkit-appearance:none}
+
+
+/* ===== Radar v55: contagem regressiva, constância, diagnóstico, erro ===== */
+.x-countdown{display:grid;gap:12px}
+.x-countdown-main{display:flex;gap:18px;align-items:center}
+.x-countdown-main h2{margin:2px 0 2px;font-size:1.15rem}
+.x-countdown-main p{margin:0}
+.x-countdown-num{min-width:92px;text-align:center;padding:10px 12px;border-radius:16px;border:1px solid var(--line-strong);background:color-mix(in srgb,var(--teal) 10%,transparent)}
+.x-countdown-num b{display:block;font:700 2rem/1 var(--display);color:var(--teal)}
+.x-countdown-num span{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.x-countdown-note{margin:0;font-size:.86rem;line-height:1.5;opacity:.85}
+.x-countdown-links{display:flex;gap:16px;flex-wrap:wrap}
+.x-phase-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.x-phase-list li{display:grid;grid-template-columns:minmax(120px,auto) 1fr;gap:12px;font-size:.82rem;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,currentColor 5%,transparent)}
+.x-phase-list time{font:11px var(--mono);opacity:.75}
+.x-compact .x-countdown-num b{font-size:1.6rem}
+@media(max-width:560px){.x-countdown-main{align-items:flex-start}.x-phase-list li{grid-template-columns:1fr;gap:2px}}
+
+.x-heat-stats{display:flex;gap:6px;flex-wrap:wrap}
+.x-heat-scroll{overflow-x:auto;padding:4px 2px 8px}
+.x-heat-grid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,12px);grid-auto-columns:12px;gap:3px;width:max-content}
+.x-heat i,.x-heat-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;background:color-mix(in srgb,currentColor 8%,transparent)}
+.x-heat i[data-l="1"]{background:color-mix(in srgb,var(--signal-teal) 28%,transparent)}
+.x-heat i[data-l="2"]{background:color-mix(in srgb,var(--signal-teal) 50%,transparent)}
+.x-heat i[data-l="3"]{background:color-mix(in srgb,var(--signal-teal) 74%,transparent)}
+.x-heat i[data-l="4"]{background:var(--signal-teal)}
+.x-heat i[data-l="f"]{background:transparent}
+.x-heat-legend{display:flex;align-items:center;gap:4px;font:10px var(--mono);opacity:.75;margin:2px 0 6px}
+
+.x-big{display:block;font:700 1.9rem/1.1 var(--display);margin-top:6px}
+.x-note{font-size:.84rem;margin:0}
+.x-bars{display:grid;gap:10px;margin-top:12px}
+.x-bar{display:grid;grid-template-columns:minmax(90px,150px) 1fr 44px 28px;gap:10px;align-items:center;font-size:.86rem}
+.x-bar small{opacity:.6;text-align:right}
+.x-bar b{text-align:right}
+.x-tip{margin:14px 0 0;padding:10px 12px;border-radius:12px;font-size:.86rem;line-height:1.5;border:1px solid var(--line-strong);background:color-mix(in srgb,var(--signal-amber) 10%,transparent)}
+.x-weak{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.x-weak li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,currentColor 5%,transparent)}
+.x-weak small{display:block;opacity:.7}
+@media(max-width:560px){.x-bar{grid-template-columns:90px 1fr 40px}.x-bar small{display:none}}
+
+.x-error{min-height:100dvh;display:grid;place-items:center;padding:24px;background:var(--bg);color:var(--text)}
+.x-error .surface{max-width:520px;display:grid;gap:12px}
+.x-error h1{margin:0;font-size:1.5rem}
+.x-error pre{white-space:pre-wrap;font-size:.72rem;opacity:.75;max-height:220px;overflow:auto}
+
+/* Caderno de erros: linha sem coluna de ícone e com texto legível (o .review-row original reserva 36px e usa small de 8px) */
+.review-row.x-row{grid-template-columns:1fr}
+.review-row.x-row small{font-size:.78rem;opacity:.75;color:inherit}
+.review-row.x-row .button-row{margin-top:6px}

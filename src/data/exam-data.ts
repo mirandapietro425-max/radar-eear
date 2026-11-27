@@ -8,8 +8,8 @@ export const examEditions = [
     inscriptionEnd:'2026-07-02T15:00:00-03:00',
     fee:'R$ 100,00',
     source:'https://ingresso.eear.fab.mil.br/?concurso=CFS+2+2027',
-    status:'inscricoes-encerradas-prova-futura',
-    note:'A página oficial da EEAR informa inscrições de 11/06/2026 a 02/07/2026 e provas escritas em 22/11/2026. Consulte a fonte oficial para alterações.'
+    status:'prova-realizada-aguardando-resultado',
+    note:'Provas escritas realizadas em 22/11/2026 (inscrições de 11/06/2026 a 02/07/2026). Acompanhe gabaritos e resultado na fonte oficial: as datas das próximas fases podem ser alteradas.'
   },
   {
     id:'cfs-1-2027',
@@ -32,3 +32,25 @@ export const editorialSubjects = [
   {id:'matematica',name:'Matemática',image:'/assets/subjects/matematica.svg',topics:['álgebra','geometria plana','trigonometria','álgebra avançada','estatística','geometria espacial','analítica']},
   {id:'fisica',name:'Física',image:'/assets/subjects/fisica.svg',topics:['fundamentos','mecânica','gravitação','fluidos','calor','termodinâmica','ondas','óptica','eletricidade','eletromagnetismo','radiação']},
 ] as const;
+
+export type ExamPhase = { id:string; label:string; start:string; end?:string };
+/**
+ * Fases posteriores à prova escrita do CFS 2/2027.
+ * Fonte das datas: calendário divulgado pelo Estratégia Militares (não é a fonte oficial);
+ * confirme sempre no site da EEAR, pois o cronograma pode ser alterado.
+ */
+export const examTimelines:Record<string,{source:string;phases:ExamPhase[]}> = {
+  'cfs-2-2027':{
+    source:'https://militares.estrategia.com/portal/?p=103095',
+    phases:[
+      {id:'gab-prov',label:'Gabaritos provisórios',start:'2026-11-24T00:00:00-03:00'},
+      {id:'gab-oficial',label:'Gabaritos oficiais e resultado provisório',start:'2026-12-11T00:00:00-03:00'},
+      {id:'resultado',label:'Resultado das provas',start:'2027-01-07T00:00:00-03:00'},
+      {id:'conv',label:'Convocação para a Concentração Intermediária',start:'2027-01-15T00:00:00-03:00'},
+      {id:'saude',label:'Inspeção de saúde e exame psicológico',start:'2027-02-16T00:00:00-03:00',end:'2027-02-26T23:59:00-03:00'},
+      {id:'taf',label:'Teste de Avaliação do Condicionamento Físico',start:'2027-04-26T00:00:00-03:00',end:'2027-04-30T23:59:00-03:00'},
+      {id:'hetero',label:'Procedimento de heteroidentificação',start:'2027-05-19T00:00:00-03:00'},
+      {id:'matricula',label:'Concentração final, matrícula e início do curso',start:'2027-06-27T00:00:00-03:00'}
+    ]
+  }
+};
