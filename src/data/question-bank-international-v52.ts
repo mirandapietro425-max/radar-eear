@@ -215,12 +215,12 @@ const mathematicsV52: V52Spec[] = [
     '−4 − i',
     '−4 + 7i'
   ],0,'Expand: (2+3i)(1−2i)=2−4i+3i−6i². Since i²=−1, the last term is +6, giving 8−i.','intermediária','multiply complex numbers and use i² = −1','Treat i² as +1 or combine real and imaginary terms incorrectly.','Apply distributivity first, then replace i² with −1 before collecting terms.'],
-  ['mat-algebra','Matemática','Álgebra','inverse of a two by two matrix','For A = [[2,1],[5,3], which matrix is A⁻¹?',[
+  ['mat-algebra','Matemática','Álgebra','inverse of a two by two matrix','For the matrix A = [[2,1],[5,3]], which matrix represents its inverse A⁻¹?',[
     '[[3,−1],[−5,2]]',
     '[[2,−1],[−5,3]]',
     '[[3,1],[5,2]]',
     '[[1,−3],[2,5]]'
-  ],0,'The determinant is 2·3−1·5=1. The inverse is 1/det(A) times [[d,−b],[−c,a], hence [[3,−1],[−5,2]].','avançada','compute the inverse of a nonsingular 2×2 matrix','Swap the diagonal entries but forget to change the signs of the off-diagonal entries.','Calculate the determinant, form the adjugate matrix and divide every entry by the determinant.'],
+  ],0,'The determinant is 2·3−1·5=1. The inverse is 1/det(A) times [[d,−b],[−c,a]], hence [[3,−1],[−5,2]].','avançada','compute the inverse of a nonsingular 2×2 matrix','Swap the diagonal entries but forget to change the signs of the off-diagonal entries.','Calculate the determinant, form the adjugate matrix and divide every entry by the determinant.'],
 
   ['mat-analytic','Matemática','Geometria analítica','midpoint of a segment in the Cartesian plane','The endpoints of a segment are A(−4, 6) and B(8, −2). What are the coordinates of its midpoint?',[
     '(2, 2)',
