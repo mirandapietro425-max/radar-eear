@@ -34,10 +34,8 @@ O aposto explica, resume, especifica ou enumera um termo. O explicativo costuma 
 
 Diferencie o aposto do vocativo: o primeiro esclarece um termo da frase; o segundo chama o interlocutor.
 
-### Concordância — meio advérbio e meio numeral
-Quando **meio** significa “um pouco” e modifica um adjetivo ou advérbio, é advérbio e não varia: “As portas ficaram **meio abertas**”. Quando significa metade e acompanha um substantivo, funciona como numeral/adjetivo e concorda: “meia hora”, “meios períodos”.
-
-**Teste de substituição:** se “um pouco” preserva o sentido, use “meio” invariável.
+### Concordância — porcentagem com complemento plural
+Quando uma expressão percentual vem acompanhada de um substantivo plural, a concordância pode acompanhar esse núcleo: “32% dos equipamentos foram revisados”. Se o complemento estiver no singular, como em “32% do material”, a concordância pode seguir o núcleo singular. Leia a expressão inteira, não apenas o número percentual.
 
 ### Concordância — obrigado/obrigada
 Como fórmula de agradecimento, **obrigado** concorda com a pessoa que agradece: um homem diz “obrigado”; uma mulher diz “obrigada”; em referência plural, “obrigados/obrigadas” conforme o grupo. Não concorda com a pessoa que recebe o agradecimento.
@@ -52,7 +50,7 @@ Na norma-padrão tradicional, a estrutura é **preferir X a Y**: “Prefiro revi
 Catacrese é uma extensão convencional de sentido usada para nomear algo sem um termo literal específico de uso corrente: **braço da cadeira**, **pé da mesa**, **asa da xícara**. Diferentemente de uma metáfora criada para produzir um efeito expressivo, a catacrese costuma estar lexicalizada no uso comum.
 
 ### Semântica — paronomásia
-Paronomásia aproxima palavras de sons semelhantes e significados distintos: **retificar** (corrigir) e **ratificar** (confirmar). Pode produzir humor, contraste ou ênfase. Não confunda com sinonímia: a semelhança sonora não implica equivalência de sentido.
+Paronomásia aproxima palavras de sons semelhantes e significados distintos: **cavaleiro** (quem cavalga) e **cavalheiro** (homem cortês). Pode produzir humor, contraste ou ênfase. Não confunda com sinonímia: a semelhança sonora não implica equivalência de sentido.
 
 ### Ortografia — acentuação do hiato
 Acentuam-se **i** e **u** tônicos quando formam hiato e ficam sozinhos na sílaba ou acompanhados de **s**: sa-í-da, ba-ú, pa-ís. A regra possui condições e exceções; não basta encontrar duas vogais em sequência. Faça a divisão silábica, identifique a tonicidade e confira a posição do i/u.
@@ -103,8 +101,8 @@ Palavras como **everybody**, **everyone**, **someone** e **nobody** são gramati
 ### Reported speech — say e tell
 **Tell** normalmente recebe a pessoa como objeto direto: tell someone something. **Say** não recebe o ouvinte diretamente nessa estrutura; use say something to someone. Ex.: “She told the candidates that the schedule had changed” / “She said to the candidates that…”.
 
-### Reported speech — warn + object + not to
-Para relatar uma advertência ou proibição, use **warn + pessoa + not to + verbo**: “The officer warned the visitors not to enter.” O objeto identifica quem recebeu o aviso, e o infinitivo negativo preserva o conteúdo da ordem.
+### Reported speech — offer + to-infinitive
+Quando alguém se oferece para realizar uma ação, use **offer + to-infinitive**: “The technician offered to replace the filter.” Não use gerúndio ou infinitivo sem to nesse padrão. Diferencie-o de *suggest*, que normalmente exige gerúndio ou uma oração com that.
 
 ## Matemática
 
@@ -168,8 +166,8 @@ Em um elevador acelerado para cima, para uma pessoa de massa m, **N−mg=ma**, l
 ### Dinâmica — terceira lei de Newton
 Ação e reação têm mesma intensidade, mesma direção e sentidos opostos, mas atuam em corpos diferentes. Por isso, não se anulam no diagrama de forças de um único corpo. Uma parede parada pode exercer força de reação sobre quem a empurra.
 
-### Eletricidade — campo de carga puntiforme
-O módulo do campo elétrico gerado por carga puntiforme Q, a distância r no vácuo, é **E=k|Q|/r²**. O campo é força por unidade de carga de prova. Converta microcoulombs (μC) para coulombs (10⁻⁶ C) e use r ao quadrado. A direção depende do sinal da carga fonte: para fora de uma carga positiva e para dentro de uma negativa.
+### Eletricidade — potencial de carga puntiforme
+O potencial elétrico gerado por uma carga puntiforme Q, a distância r no vácuo, é **V=kQ/r**. Diferentemente do campo, o potencial é escalar e mantém o sinal da carga fonte. Converta microcoulombs (μC) para coulombs (10⁻⁶ C). Não confunda a dependência 1/r do potencial com a dependência 1/r² do módulo do campo.
 
 ### Eletricidade — energia de capacitor
 A energia eletrostática armazenada em um capacitor é **U=½CV²**. Use C em farads e V em volts para obter joules. A energia cresce linearmente com a capacitância e com o quadrado da tensão; dobrar a tensão quadruplica a energia se C permanecer constante.
