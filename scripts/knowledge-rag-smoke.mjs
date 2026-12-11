@@ -54,6 +54,12 @@ const cases = [
     expectedContent: /movimento|velocidade/i,
     expectedSource: '/content/fisica/fis-cinematica.md',
   },
+  {
+    question: 'Explica o Teorema de Tales e a proporcionalidade em duas transversais',
+    expectedTitle: /Aprofundamento V52/i,
+    expectedContent: /segmentos correspondentes proporcionais|Retas paralelas/i,
+    expectedSource: '/content/referencias/aprofundamento-v52-cfs2-2027.md',
+  },
 ];
 
 for (const testCase of cases) {
