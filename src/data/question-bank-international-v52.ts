@@ -99,7 +99,7 @@ const portugueseV52: V52Spec[] = [
     'eufemismo.',
     'metonímia.',
     'pleonasmo.'
-  ],0,'Paronomásia aproxima palavras de sonoridade semelhante, mas significados diferentes. “Cavaleiro” designa quem cavalga; “cavalheiro” designa um homem cortês.','avançada','identificar paronomásia e distinguir parônimos','Confundir semelhança sonora com identidade de significado ou com repetição redundante.','Compare a forma sonora e o significado das palavras aproximadas no enunciado.']],
+  ],0,'Paronomásia aproxima palavras de sonoridade semelhante, mas significados diferentes. “Cavaleiro” designa quem cavalga; “cavalheiro” designa um homem cortês.','avançada','identificar paronomásia e distinguir parônimos','Confundir semelhança sonora com identidade de significado ou com repetição redundante.','Compare a forma sonora e o significado das palavras aproximadas no enunciado.'],
 
   ['pt-ortografia','Português','Ortografia e recursos expressivos','acentuação de hiato com i ou u tônico','Assinale a alternativa em que todas as palavras estão corretamente acentuadas segundo a regra do hiato:',[
     'baú, saída, país.',
@@ -140,7 +140,7 @@ const englishV52: V52Spec[] = [
     'borrow / lend',
     'borrow / borrow',
     'lend / lend'
-  ],0,'The librarian gives the manual, so the librarian lends it. The trainee receives and uses it temporarily, so the trainee borrows it.','avançada','select borrow and lend according to the direction of transfer','Treat the two verbs as interchangeable translations of “emprestar”.','Fix the point of view: the receiver borrows; the giver lends.']],
+  ],0,'The librarian gives the manual, so the librarian lends it. The trainee receives and uses it temporarily, so the trainee borrows it.','avançada','select borrow and lend according to the direction of transfer','Treat the two verbs as interchangeable translations of “emprestar”.','Fix the point of view: the receiver borrows; the giver lends.'],
 
   ['en-tenses','Inglês','Verb tenses','past perfect continuous for duration before a past event','Complete: “The mechanics were exhausted because they ___ the engine for six hours before the fault was found.”',[
     'had been inspecting',
@@ -153,7 +153,7 @@ const englishV52: V52Spec[] = [
     'will be inspecting',
     'has inspected',
     'was inspecting'
-  ],1,'The future continuous, “will be inspecting”, describes an action that will be in progress at a specific future time. “Will have inspected” would present the inspection as completed by a future deadline.','avançada','distinguish future continuous from future perfect','Choose the future perfect merely because a deadline or future time is mentioned.','Look for whether the sentence emphasizes an ongoing action at a future moment or completion before it.']],
+  ],1,'The future continuous, “will be inspecting”, describes an action that will be in progress at a specific future time. “Will have inspected” would present the inspection as completed by a future deadline.','avançada','distinguish future continuous from future perfect','Choose the future perfect merely because a deadline or future time is mentioned.','Look for whether the sentence emphasizes an ongoing action at a future moment or completion before it.'],
 
   ['en-pronouns','Inglês','Pronouns and determiners','substitution with one and ones','The first checklist is outdated. Please use the updated ___. Choose the correct replacement.',[
     'one',
@@ -166,7 +166,7 @@ const englishV52: V52Spec[] = [
     'Everybody has submitted the form assigned to them.',
     'Everybody are submitting the forms.',
     'Everybody were informed yesterday.'
-  ],1,'“Everybody” is grammatically singular and takes “has”. The pronoun “them” can be used as a singular, gender-neutral reference in contemporary English.','avançada','apply singular verb agreement with indefinite pronouns','Make the verb plural because the pronoun refers to many people.','Separate grammatical number from real-world number: everybody takes a singular verb.']],
+  ],1,'“Everybody” is grammatically singular and takes “has”. The pronoun “them” can be used as a singular, gender-neutral reference in contemporary English.','avançada','apply singular verb agreement with indefinite pronouns','Make the verb plural because the pronoun refers to many people.','Separate grammatical number from real-world number: everybody takes a singular verb.'],
 
   ['en-modals','Inglês','Modals and passive voice','be supposed to for expected procedure','According to the maintenance instructions, all pressure readings ___ recorded before the valve is opened.',[
     'are supposed to be',
@@ -179,7 +179,7 @@ const englishV52: V52Spec[] = [
     'would rather',
     'are able to',
     'used to'
-  ],0,'“Had better” introduces strong advice, often with an implied negative consequence if it is ignored. It is followed by the base form “switch”.','avançada','interpret had better as urgent advice or warning','Confuse a warning with a preference (“would rather”) or a past habit (“used to”).','Look at the risk in the context and remember the structure had better + base verb.']],
+  ],0,'“Had better” introduces strong advice, often with an implied negative consequence if it is ignored. It is followed by the base form “switch”.','avançada','interpret had better as urgent advice or warning','Confuse a warning with a preference (“would rather”) or a past habit (“used to”).','Look at the risk in the context and remember the structure had better + base verb.'],
 
   ['en-connectors','Inglês','Connectors and prepositions','as soon as for immediate sequence','Choose the best connector: “___ the inspection is complete, the supervisor will sign the release form.” The signature follows immediately after completion.',[
     'As soon as',
@@ -192,7 +192,7 @@ const englishV52: V52Spec[] = [
     'because',
     'although',
     'whereas'
-  ],0,'“So as to” introduces purpose and is followed by the base form of a verb (“improve”). “Because” would require a clause or noun phrase, while the other options express contrast.','avançada','express purpose with so as to plus infinitive','Use a causal or contrastive connector when the sentence states the intended result of an action.','Identify the intended action: “in order to improve” is a reliable paraphrase of “so as to improve”.']],
+  ],0,'“So as to” introduces purpose and is followed by the base form of a verb (“improve”). “Because” would require a clause or noun phrase, while the other options express contrast.','avançada','express purpose with so as to plus infinitive','Use a causal or contrastive connector when the sentence states the intended result of an action.','Identify the intended action: “in order to improve” is a reliable paraphrase of “so as to improve”.'],
 
   ['en-reported','Inglês','Reported speech and advanced usage','reporting verbs say and tell with object patterns','Choose the correct reported sentence: “The instructor ___ the candidates that the schedule had changed.”',[
     'said',
@@ -215,12 +215,12 @@ const mathematicsV52: V52Spec[] = [
     '−4 − i',
     '−4 + 7i'
   ],0,'Expand: (2+3i)(1−2i)=2−4i+3i−6i². Since i²=−1, the last term is +6, giving 8−i.','intermediária','multiply complex numbers and use i² = −1','Treat i² as +1 or combine real and imaginary terms incorrectly.','Apply distributivity first, then replace i² with −1 before collecting terms.'],
-  ['mat-algebra','Matemática','Álgebra','inverse of a two by two matrix','For A = [[2,1],[5,3]], which matrix is A⁻¹?',[
+  ['mat-algebra','Matemática','Álgebra','inverse of a two by two matrix','For A = [[2,1],[5,3], which matrix is A⁻¹?',[
     '[[3,−1],[−5,2]]',
     '[[2,−1],[−5,3]]',
     '[[3,1],[5,2]]',
     '[[1,−3],[2,5]]'
-  ],0,'The determinant is 2·3−1·5=1. The inverse is 1/det(A) times [[d,−b],[−c,a]], hence [[3,−1],[−5,2]].','avançada','compute the inverse of a nonsingular 2×2 matrix','Swap the diagonal entries but forget to change the signs of the off-diagonal entries.','Calculate the determinant, form the adjugate matrix and divide every entry by the determinant.']],
+  ],0,'The determinant is 2·3−1·5=1. The inverse is 1/det(A) times [[d,−b],[−c,a], hence [[3,−1],[−5,2]].','avançada','compute the inverse of a nonsingular 2×2 matrix','Swap the diagonal entries but forget to change the signs of the off-diagonal entries.','Calculate the determinant, form the adjugate matrix and divide every entry by the determinant.'],
 
   ['mat-analytic','Matemática','Geometria analítica','midpoint of a segment in the Cartesian plane','The endpoints of a segment are A(−4, 6) and B(8, −2). What are the coordinates of its midpoint?',[
     '(2, 2)',
@@ -233,7 +233,7 @@ const mathematicsV52: V52Spec[] = [
     'y = 2x',
     'y = 2x + 1',
     'y = 3x − 1'
-  ],1,'The slope is (6−2)/(3−1)=2. Using y−2=2(x−1), we obtain y=2x.','avançada','obtain a line equation from two points','Use only one coordinate or compute the slope with reversed, inconsistent differences.','Calculate the slope with the same point order in numerator and denominator, then substitute one point.']],
+  ],1,'The slope is (6−2)/(3−1)=2. Using y−2=2(x−1), we obtain y=2x.','avançada','obtain a line equation from two points','Use only one coordinate or compute the slope with reversed, inconsistent differences.','Calculate the slope with the same point order in numerator and denominator, then substitute one point.'],
 
   ['mat-geometria','Matemática','Geometria plana','Thales theorem with parallel transversals','Three parallel lines cut two transversals. On the first transversal, the consecutive segments measure 4 cm and 6 cm; on the second, the corresponding first segment is 10 cm. What is the length of the corresponding second segment?',[
     '12 cm',
@@ -246,7 +246,7 @@ const mathematicsV52: V52Spec[] = [
     '84 cm²',
     '96 cm²',
     '105 cm²'
-  ],1,'The area is the average of the parallel bases multiplied by the height: A=((9+15)/2)·7=12·7=84 cm².','avançada','calculate trapezoid area using its two parallel bases','Add both bases but forget to divide by two, or use a slanted side as the height.','Use the perpendicular distance between the bases, not the length of a non-parallel side.']],
+  ],1,'The area is the average of the parallel bases multiplied by the height: A=((9+15)/2)·7=12·7=84 cm².','avançada','calculate trapezoid area using its two parallel bases','Add both bases but forget to divide by two, or use a slanted side as the height.','Use the perpendicular distance between the bases, not the length of a non-parallel side.'],
 
   ['mat-progressions','Matemática','Progressões e funções','vertex and maximum of a quadratic function','For f(x)=−2x²+8x+1, what is the maximum value of the function?',[
     '1',
@@ -259,7 +259,7 @@ const mathematicsV52: V52Spec[] = [
     '240',
     '242',
     '260'
-  ],2,'Compound growth multiplies by 1.10 in each period: 200·(1.10)²=200·1.21=242. Adding 10% of the original value twice would incorrectly treat the growth as simple.','avançada','model repeated percentage growth with an exponential function','Apply the percentage only to the initial value in every period.','Use the multiplicative factor 1+r once for each period.']],
+  ],2,'Compound growth multiplies by 1.10 in each period: 200·(1.10)²=200·1.21=242. Adding 10% of the original value twice would incorrectly treat the growth as simple.','avançada','model repeated percentage growth with an exponential function','Apply the percentage only to the initial value in every period.','Use the multiplicative factor 1+r once for each period.'],
 
   ['mat-spatial','Matemática','Geometria espacial','volume of a triangular prism','A right triangular prism has a triangular base with base 6 cm and height 4 cm. Its length is 10 cm. What is its volume?',[
     '60 cm³',
@@ -272,7 +272,7 @@ const mathematicsV52: V52Spec[] = [
     '12√3 cm²',
     '18√3 cm²',
     '36√3 cm²'
-  ],0,'Each equilateral face has area (√3/4)·3²=9√3/4 cm². There are four congruent faces, so the total area is 9√3 cm².','avançada','calculate the total area of a regular tetrahedron from its congruent faces','Use the lateral area of a pyramid formula without counting all four faces.','Find the area of one equilateral triangle and multiply by the number of faces.']],
+  ],0,'Each equilateral face has area (√3/4)·3²=9√3/4 cm². There are four congruent faces, so the total area is 9√3 cm².','avançada','calculate the total area of a regular tetrahedron from its congruent faces','Use the lateral area of a pyramid formula without counting all four faces.','Find the area of one equilateral triangle and multiply by the number of faces.'],
 
   ['mat-stats','Matemática','Estatística e probabilidade','expected value of a discrete random variable','A discrete random variable X takes values 0, 1 and 3 with probabilities 0.2, 0.5 and 0.3, respectively. What is E(X)?',[
     '0.9',
@@ -285,7 +285,7 @@ const mathematicsV52: V52Spec[] = [
     '10%',
     '20%',
     '25%'
-  ],1,'The coefficient of variation is (standard deviation/mean)·100%. Thus (5/50)·100%=10%.','avançada','calculate relative dispersion using the coefficient of variation','Divide the mean by the standard deviation or report a raw ratio as a percentage without multiplying by 100.','Use CV=(σ/μ)·100% and verify that the mean is positive and nonzero.']],
+  ],1,'The coefficient of variation is (standard deviation/mean)·100%. Thus (5/50)·100%=10%.','avançada','calculate relative dispersion using the coefficient of variation','Divide the mean by the standard deviation or report a raw ratio as a percentage without multiplying by 100.','Use CV=(σ/μ)·100% and verify that the mean is positive and nonzero.'],
 
   ['mat-trig','Matemática','Trigonometria','period and amplitude of a transformed sine function','For f(x)=3·sen(2x), what are the amplitude and fundamental period?',[
     'Amplitude 3 and period π.',
@@ -313,7 +313,7 @@ const physicsV52: V52Spec[] = [
     '120 km/h',
     '130 km/h',
     '170 km/h'
-  ],2,'The velocity components are perpendicular, so the magnitude is √(120²+50²)=√16900=130 km/h.','avançada','combine perpendicular velocity vectors using components','Add the magnitudes as scalars even though the directions are perpendicular.','Draw the vector components and apply the Pythagorean theorem to their magnitudes.']],
+  ],2,'The velocity components are perpendicular, so the magnitude is √(120²+50²)=√16900=130 km/h.','avançada','combine perpendicular velocity vectors using components','Add the magnitudes as scalars even though the directions are perpendicular.','Draw the vector components and apply the Pythagorean theorem to their magnitudes.'],
 
   ['fis-dinamica','Física','Dinâmica','normal force in an upward accelerating elevator','A 60 kg passenger stands on a scale in an elevator accelerating upward at 2 m/s². Take g=10 m/s². What normal force does the scale exert on the passenger?',[
     '480 N',
@@ -326,7 +326,7 @@ const physicsV52: V52Spec[] = [
     '80 N in the same direction.',
     '40 N in the opposite direction.',
     'zero force because the wall does not move.'
-  ],0,'The interaction forces have equal magnitudes and opposite directions, and act on different bodies. The wall can exert the reaction force even if it remains at rest.','avançada','identify an action–reaction pair and its bodies','Assume that a stationary object cannot exert a reaction force.','Identify the interacting bodies and pair the forces with equal magnitude and opposite direction.']],
+  ],0,'The interaction forces have equal magnitudes and opposite directions, and act on different bodies. The wall can exert the reaction force even if it remains at rest.','avançada','identify an action–reaction pair and its bodies','Assume that a stationary object cannot exert a reaction force.','Identify the interacting bodies and pair the forces with equal magnitude and opposite direction.'],
 
   ['fis-eletrica','Física','Eletricidade e magnetismo','electric potential of a point charge','A point charge of 2 μC is in vacuum. What is the electric potential at a point 0.30 m away? Use k=9×10⁹ N·m²/C².',[
     '6×10³ V',
@@ -339,7 +339,7 @@ const physicsV52: V52Spec[] = [
     '0.05 J',
     '0.10 J',
     '0.20 J'
-  ],2,'The stored energy is U=½CV²=½·20×10⁻⁶·100²=0.10 J.','avançada','calculate the energy stored in a capacitor from capacitance and voltage','Omit the factor one-half or convert microfarads incorrectly.','Convert capacitance to farads and apply U=½CV².']],
+  ],2,'The stored energy is U=½CV²=½·20×10⁻⁶·100²=0.10 J.','avançada','calculate the energy stored in a capacitor from capacitance and voltage','Omit the factor one-half or convert microfarads incorrectly.','Convert capacitance to farads and apply U=½CV².'],
 
   ['fis-energia','Física','Trabalho, energia e potência','mechanical energy conservation on a frictionless slope','A 2 kg object starts from rest at a height of 5 m and slides down a frictionless track. Take g=10 m/s². What is its speed at the bottom?',[
     '5 m/s',
@@ -352,7 +352,7 @@ const physicsV52: V52Spec[] = [
     'Positive and equal to mv².',
     'Negative and equal to mv².',
     'Equal to the total distance travelled.'
-  ],0,'At every instant the centripetal force is perpendicular to the tangential displacement, so dW=F·ds=0. Its work over the full revolution is also zero; it changes direction of velocity, not kinetic energy.','avançada','interpret work as the scalar product of force and displacement','Assume that any nonzero force must do positive or negative work over a path.','Use the angle between force and instantaneous displacement in W=F·d·cosθ.']],
+  ],0,'At every instant the centripetal force is perpendicular to the tangential displacement, so dW=F·ds=0. Its work over the full revolution is also zero; it changes direction of velocity, not kinetic energy.','avançada','interpret work as the scalar product of force and displacement','Assume that any nonzero force must do positive or negative work over a path.','Use the angle between force and instantaneous displacement in W=F·d·cosθ.'],
 
   ['fis-fluidos','Física','Fluidos','U tube manometer with two fluid columns','A U-tube manometer contains the same liquid in both arms. One side is connected to a gas and the other is open to the atmosphere. The liquid level is 0.25 m higher on the gas side. If the liquid density is 800 kg/m³ and g=10 m/s², what is the gas gauge pressure?',[
     '−2,000 Pa',
@@ -365,7 +365,7 @@ const physicsV52: V52Spec[] = [
     'settle at different heights proportional to the container areas.',
     'always have the same volume of liquid in each container.',
     'settle at the same pressure only if the areas are equal.'
-  ],0,'In communicating vessels containing the same liquid and open to the same external pressure, hydrostatic equilibrium requires equal pressure at the same depth. The free surfaces therefore reach the same height, regardless of container shape or area.','avançada','apply hydrostatic equilibrium to communicating vessels','Assume that equal pressure requires equal volume or equal cross-sectional area.','Compare the pressure at the common bottom level; for the same liquid, equal heights give equal hydrostatic pressure.']],
+  ],0,'In communicating vessels containing the same liquid and open to the same external pressure, hydrostatic equilibrium requires equal pressure at the same depth. The free surfaces therefore reach the same height, regardless of container shape or area.','avançada','apply hydrostatic equilibrium to communicating vessels','Assume that equal pressure requires equal volume or equal cross-sectional area.','Compare the pressure at the common bottom level; for the same liquid, equal heights give equal hydrostatic pressure.'],
 
   ['fis-termica','Física','Calor e termodinâmica','Carnot engine efficiency from reservoir temperatures','An ideal Carnot engine operates between a hot reservoir at 600 K and a cold reservoir at 300 K. What is its maximum theoretical efficiency?',[
     '25%',
