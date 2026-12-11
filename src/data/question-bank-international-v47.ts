@@ -11,10 +11,10 @@ function make(spec: QuestionSpec, ordinal: number): RadarQuestion {
   const [contentId, subject, topic, subtopic, prompt, options, answer, explanation, difficulty, skill, commonError, reviewHint] = spec;
   const sourceBasis =
     subject === 'Matemática'
-      ? 'Pesquisa de taxonomia e dificuldade em Numbas/mathcentre e OER Commons; consulta conceitual complementar a artigos Wikimedia. Enunciado, números, alternativas e solução são autorais; não houve transcrição de banco externo. https://numbas.mathcentre.ac.uk/ · https://www.oercommons.org/ · https://www.wikimedia.org/'
+      ? 'Pesquisa das condições de acesso e licença de Numbas/mathcentre, OER Commons e Wikimedia. A questão foi redigida de forma autoral a partir do escopo curricular do RADAR; não reproduz nem adapta texto de banco externo. https://numbas.mathcentre.ac.uk/ · https://www.oercommons.org/ · https://www.wikimedia.org/'
       : subject === 'Física'
-        ? 'Pesquisa de estrutura de problemas em OpenStax Exercises e OER Commons; conferência conceitual independente. Enunciado, cenário e alternativas são autorais; não houve transcrição de exercício externo. https://exercises.openstax.org/copyright · https://www.oercommons.org/'
-        : 'Pesquisa de organização por habilidade e vocabulário em OER Commons e Wikimedia; enunciado e contexto são autorais, sem cópia de textos ou exercícios. https://www.oercommons.org/ · https://www.wikimedia.org/';
+        ? 'Pesquisa das condições de acesso e licença de OpenStax Exercises e OER Commons. A questão foi redigida de forma autoral a partir do escopo curricular do RADAR; não reproduz nem adapta exercício externo. https://exercises.openstax.org/copyright · https://www.oercommons.org/'
+        : 'Pesquisa das condições de acesso, licenças e recursos de descoberta de OER Commons e Wikimedia. A questão foi redigida de forma autoral a partir do escopo curricular do RADAR; não copia texto nem exercício externo. https://www.oercommons.org/ · https://www.wikimedia.org/';
   return {
     id: 'int-v47-' + contentId + '-' + ordinal,
     subject,
