@@ -75,8 +75,10 @@ for (const guide of contentGuidesV45) {
 assert.match(app, /import\s*\{\s*ALL_QUESTIONS\s*\}\s*from\s*['"]\.\.\/data\/question-bank-all['"]/);
 assert.match(app, /const activeQuestions=ALL_QUESTIONS\.filter\(/, 'hub de módulos precisa derivar a lista filtrada do banco unificado');
 assert.match(app, /activeQuestions\.forEach\(/, 'hub de módulos precisa renderizar a lista unificada filtrada');
-assert.match(app, /examScope===englishTrack/, 'prática deve filtrar Inglês pela opção do edital sem retirar itens gerais');
+assert.match(app, /q\.subject!=='Inglês'\|\|englishTrackFilter==='all'\|\|\(q as any\)\.examScope===englishTrackFilter/, 'prática deve mostrar apenas Inglês explicitamente classificado na opção selecionada');
+assert.match(app, /q\.subject!=='Inglês'\|\|englishTrack==='all'\|\|q\.examScope===englishTrack/, 'simulados devem mostrar apenas Inglês explicitamente classificado na opção selecionada');
 assert.match(app, /const scoped=filtered\.filter\(/, 'simulados devem aplicar o mesmo escopo de Inglês');
+assert.match(app, /englishTrack==='all'.*q\.examScope===englishTrack/, 'o modo de todos os níveis deve manter questões antigas sem escopo explícito');
 assert.match(app, /route:`\/simulados\?englishTrack=/, 'retomada de simulado deve preservar a opção de Inglês');
 assert.match(app, /const basePool=ALL_QUESTIONS/, 'filtros de matéria/conteúdo precisam usar o banco completo');
 assert.match(app, /subject==='all'\?ALL_QUESTIONS:ALL_QUESTIONS\.filter/, 'simulados precisam usar o banco completo');
