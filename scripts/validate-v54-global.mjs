@@ -24,7 +24,8 @@ const expandedThinkers=expansion.expandedThinkers||[];
 
 ok('version-v54',pkg.version==='0.6.7',`package ${pkg.version}`);
 
-ok('sw-cache-v54',sw.includes('radar-eear-v54-shell'),'cache shell version remains current');
+const swVersion=sw.match(/const VERSION=['"]([^'"]+)['"];/)?.[1]||'';
+ok('sw-cache-version',Boolean(swVersion&&sw.includes('const SHELL=`${VERSION}-shell`;')&&sw.includes('const RUNTIME=`${VERSION}-runtime`;')&&sw.includes('!k.startsWith(VERSION)')),swVersion? `cache namespaces derive from ${swVersion} and old versions are evicted`:'service worker version is missing');
 ok('manifest-icons',manifest.includes('/icon-192.png')&&manifest.includes('/icon-512.png'),'installable raster icons');
 ok('sw-caches-icons',sw.includes('/icon-192.png')&&sw.includes('/icon-512.png'),'service worker precaches install icons');
 ok('timer-audio',exists('public/media/timer-silence.wav')&&app.includes("new Audio('/media/timer-silence.wav')"),'timer has mobile media-session audio keepalive');
@@ -67,7 +68,10 @@ ok('search-accent-insensitive',app.includes('normalize(`${x.k} ${x.label}`).incl
 ok('library-author-actions',app.includes('const person=[...thinkers,...expandedThinkers].find')&&app.includes('abrir dossiê')&&app.includes('filtrar estante'),'library author strip has real actions');
 ok('assistant-continue-exact',read('src/lib/radar-assistant.ts').includes('/biblioteca?continue=1')&&app.includes("params.get('continue')==='1'"),'assistant can jump to active reading');
 ok('related-question-exact',app.includes('href:questionHref(relatedQuestion)'),'related questions keep subject and content module');
-ok('sw-offline-safe',sw.includes('if(isNavigation)return caches.match(\'/index.html\');throw err'),'API failures are not masked with HTML');
+const apiBypass=/if\s*\(\s*u\.pathname\.startsWith\(['"]\/api\/['"]\)\s*\)\s*return\s*;/.test(sw);
+const apiBypassAt=sw.search(/if\s*\(\s*u\.pathname\.startsWith\(['"]\/api\/['"]\)\s*\)\s*return\s*;/);
+const fetchInterceptAt=sw.indexOf('event.respondWith');
+ok('sw-offline-safe',apiBypass&&apiBypassAt>=0&&fetchInterceptAt>apiBypassAt,'API requests bypass service-worker caching and HTML fallbacks; network failures remain visible to the app');
 ok('sync-sources',sync.includes('loadRemoteProfile')&&sync.includes('loadRemoteEvents')&&sync.includes('loadRemoteResume'),'cloud sync primitives present');
 ok('sync-events-paginated',sync.includes('pageSize=1000')&&sync.includes('offset=${offset}&limit=${pageSize}')&&sync.includes('if(page.length<pageSize)break;'),'remote events load beyond the first page');
 ok('sync-events-no-local-cap',app.includes('for(const e of snapshot){if(cancelled)break;if(syncedEventIdsRef.current.has(e.id))continue'),'local event sync does not truncate history to last 100');
