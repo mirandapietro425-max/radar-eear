@@ -277,7 +277,7 @@ export function PersonalStudiesPage({ events = [], onBibleSessionSaved }: { even
         <p>Um espaço separado para acompanhar a leitura bíblica, registrar suas impressões de The Chosen e organizar seus estudos sobre o Islã.</p>
         <div className="ps-hero-pills"><span><BookOpen size={13}/> 66 livros bíblicos</span><span><Film size={13}/> 46 episódios lançados</span><span><Heart size={13}/> Diário pessoal</span></div>
       </div>
-      <div className="ps-hero-art"><div className="ps-orbit ps-orbit-one"/><div className="ps-orbit ps-orbit-two"/><BookOpen size={74}/><span>LEITURA · MEMÓRIA · REFLEXÃO</span></div>
+      <div className="ps-hero-art"><img className="ps-hero-photo" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1100&q=85" alt="Biblioteca acolhedora com livros em estantes"/><div className="ps-hero-photo-shade"/><div className="ps-hero-art-label"><BookOpen size={17}/> LEITURA · MEMÓRIA · REFLEXÃO</div></div>
     </section>
     <div className="ps-tabs" role="tablist" aria-label="Diários de estudo">
       <button type="button" className={tab === "bible" ? "active" : ""} onClick={() => setTab("bible")}><BookOpen size={16}/> Bíblia</button>
@@ -315,8 +315,9 @@ export function PersonalStudiesPage({ events = [], onBibleSessionSaved }: { even
     </div>}
 
     {tab === "chosen" && <div className="stack-lg">
-      <section className="ps-chosen-intro">
-        <div><div className="ps-kicker">DIÁRIO DA SÉRIE</div><h2>O que achei de cada episódio?</h2><p>Marque o que já assistiu e guarde sua opinião, cena favorita, aprendizados e referências bíblicas.</p></div>
+      <section className="ps-chosen-intro ps-chosen-visual">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=85" alt="Paisagem de deserto ao entardecer" loading="lazy"/><div className="ps-chosen-shade"/>
+        <div className="ps-chosen-copy"><div className="ps-kicker">DIÁRIO DA SÉRIE · THE CHOSEN</div><h2>Uma história. Muitas reflexões.</h2><p>Marque o que já assistiu e guarde sua opinião, cena favorita, aprendizados e referências bíblicas.</p></div>
         <div className="ps-chosen-number"><b>{Object.values(personal.episodeReviews).filter((item) => item.watched).length}</b><span>assistidos</span></div>
       </section>
       <div className="ps-season-selector">{chosenSeasons.map((item) => <button type="button" key={item.season} className={season === item.season ? "active" : ""} onClick={() => setSeason(item.season)}>Temporada {item.season}<small>{item.episodes.filter((_, index) => personal.episodeReviews["s" + item.season + "e" + (index + 1)]?.watched).length}/{item.season === 6 ? item.episodes.length : 8}</small></button>)}</div>
@@ -346,7 +347,7 @@ export function PersonalStudiesPage({ events = [], onBibleSessionSaved }: { even
     </div>}
 
     {tab === "islam" && <div className="stack-lg">
-      <section className="ps-islam-hero"><div className="ps-kicker">CADERNO DE PESQUISA</div><h2>Estudos sobre o Islã</h2><p>Registra o que estudaste, as fontes consultadas, tuas próprias reflexões e as perguntas que ainda queres investigar. O diário separa descrição das fontes e opinião pessoal.</p></section>
+      <section className="ps-islam-hero ps-islam-visual"><img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=1200&q=85" alt="Arquitetura de uma mesquita" loading="lazy"/><div className="ps-islam-shade"/><div className="ps-islam-copy"><div className="ps-kicker">CADERNO DE PESQUISA · RELIGIÕES</div><h2>Conhecer com respeito. Refletir com profundidade.</h2><p>Registra o que estudaste, as fontes consultadas, tuas próprias reflexões e as perguntas que ainda queres investigar. O diário separa descrição das fontes e opinião pessoal.</p></div></section>
       <section className="surface ps-islam-form">
         <div className="ps-section-heading"><div><div className="ps-kicker">{editingIslam ? "EDITAR REGISTRO" : "NOVO REGISTRO"}</div><h3>{editingIslam ? "Atualizar estudo" : "Adicionar um estudo"}</h3></div></div>
         <div className="ps-form-grid">
