@@ -135,12 +135,12 @@ const englishV52: V52Spec[] = [
     'raised / raised',
     'rose / rose'
   ],1,'“Raise” is normally transitive: someone raises something. “Rise” is intransitive: something rises. Thus the technician raised the platform, and the temperature rose.','intermediária','distinguish raise and rise by transitivity','Choose the verb by the general idea of upward movement and ignore whether it takes a direct object.','Check whether a direct object follows the verb: raise something; something rises.'],
-  ['en-vocabulary','Inglês','Vocabulary','borrow and lend from opposite viewpoints','Complete: “Could you ___ me your field manual for a day? I will ___ it tomorrow.”',[
+  ['en-vocabulary','Inglês','Vocabulary','borrow and lend from opposite viewpoints','A trainee needs a field manual. The librarian can ___ the manual to the trainee, and the trainee can ___ it for a week.',[
     'lend / borrow',
     'borrow / lend',
     'borrow / borrow',
     'lend / lend'
-  ],1,'The speaker asks the listener to give the manual, so the listener would lend it. The speaker will return it, so the speaker borrows it. However, the sentence places “I will ___ it tomorrow” as the subject; the most natural wording is “I will return it tomorrow”.','avançada','select borrow and lend according to the direction of transfer','Treat the two verbs as interchangeable translations of “emprestar”.','Fix the point of view: the receiver borrows; the giver lends.']],
+  ],0,'The librarian gives the manual, so the librarian lends it. The trainee receives and uses it temporarily, so the trainee borrows it.','avançada','select borrow and lend according to the direction of transfer','Treat the two verbs as interchangeable translations of “emprestar”.','Fix the point of view: the receiver borrows; the giver lends.']],
 
   ['en-tenses','Inglês','Verb tenses','past perfect continuous for duration before a past event','Complete: “The mechanics were exhausted because they ___ the engine for six hours before the fault was found.”',[
     'had been inspecting',
@@ -198,7 +198,7 @@ const englishV52: V52Spec[] = [
     'said',
     'told',
     'spoke',
-    'explained to'
+    'explained'
   ],1,'“Tell” normally takes a person as its direct object: tell someone something. “Say” does not take the listener directly in the same way; it would be “said to the candidates”.','intermediária','distinguish the complementation patterns of say and tell','Use say directly before a person without the required “to”.','Check whether the listener appears as a direct object (tell someone) or after “to” (say to someone).'],
   ['en-reported','Inglês','Reported speech and advanced usage','warn plus object plus not to infinitive','The officer said: “Do not enter the restricted area.” Choose the correct reported warning.',[
     'The officer warned the visitors not to enter the restricted area.',
@@ -253,7 +253,7 @@ const mathematicsV52: V52Spec[] = [
     '5',
     '8',
     '9'
-  ],1,'The parabola opens downward because a=−2. Its vertex has x=−b/(2a)=−8/(−4)=2, and f(2)=−8+16+1=9. Correction: the maximum value is 9.','intermediária','find the vertex and maximum value of a quadratic function','Compute only the x-coordinate of the vertex or substitute it incorrectly.','Find x_v=−b/(2a) and then evaluate f(x_v); for a<0 the vertex is a maximum.'],
+  ],3,'The parabola opens downward because a=−2. Its vertex has x=−b/(2a)=−8/(−4)=2, and f(2)=−8+16+1=9. The maximum value is 9.','intermediária','find the vertex and maximum value of a quadratic function','Compute only the x-coordinate of the vertex or substitute it incorrectly.','Find x_v=−b/(2a) and then evaluate f(x_v); for a<0 the vertex is a maximum.'],
   ['mat-progressions','Matemática','Progressões e funções','exponential growth from a constant percentage rate','A quantity starts at 200 and increases by 10% at the end of each period. What is its value after two periods, assuming compound growth?',[
     '220',
     '240',
@@ -272,7 +272,7 @@ const mathematicsV52: V52Spec[] = [
     '12√3 cm²',
     '18√3 cm²',
     '36√3 cm²'
-  ],0,'Each equilateral face has area (√3/4)·3²=9√3/4 cm². There are four congruent faces, so the total area is 9√3 cm². Correction: four times 9√3/4 equals 9√3 cm².','avançada','calculate the total area of a regular tetrahedron from its congruent faces','Use the lateral area of a pyramid formula without counting all four faces.','Find the area of one equilateral triangle and multiply by the number of faces.']],
+  ],0,'Each equilateral face has area (√3/4)·3²=9√3/4 cm². There are four congruent faces, so the total area is 9√3 cm².','avançada','calculate the total area of a regular tetrahedron from its congruent faces','Use the lateral area of a pyramid formula without counting all four faces.','Find the area of one equilateral triangle and multiply by the number of faces.']],
 
   ['mat-stats','Matemática','Estatística e probabilidade','expected value of a discrete random variable','A discrete random variable X takes values 0, 1 and 3 with probabilities 0.2, 0.5 and 0.3, respectively. What is E(X)?',[
     '0.9',
@@ -355,10 +355,10 @@ const physicsV52: V52Spec[] = [
   ],0,'At every instant the centripetal force is perpendicular to the tangential displacement, so dW=F·ds=0. Its work over the full revolution is also zero; it changes direction of velocity, not kinetic energy.','avançada','interpret work as the scalar product of force and displacement','Assume that any nonzero force must do positive or negative work over a path.','Use the angle between force and instantaneous displacement in W=F·d·cosθ.']],
 
   ['fis-fluidos','Física','Fluidos','U tube manometer with two fluid columns','A U-tube manometer contains the same liquid in both arms. One side is connected to a gas and the other is open to the atmosphere. The liquid level is 0.25 m higher on the gas side. If the liquid density is 800 kg/m³ and g=10 m/s², what is the gas gauge pressure?',[
-    '1,000 Pa',
+    '−2,000 Pa',
     '2,000 Pa',
-    '4,000 Pa',
-    '8,000 Pa'
+    '−4,000 Pa',
+    '4,000 Pa'
   ],0,'The higher liquid level on the gas side means the gas pressure is below atmospheric pressure, not above it. Its gauge pressure is p_g=−ρgh=−800·10·0.25=−2,000 Pa. Thus the signed gauge pressure is −2,000 Pa; in magnitude it is 2,000 Pa.','intermediária','interpret pressure difference and sign in a U-tube manometer','Report only the magnitude and ignore which side has the higher liquid level.','Use the height difference to calculate ρgh, then decide the sign from the higher column.'],
   ['fis-fluidos','Física','Fluidos','communicating vessels with the same liquid','Two open containers with different cross-sectional areas are connected at their bases and contain the same liquid at rest. Ignoring capillary effects, the free surfaces will:',[
     'settle at the same height.',
