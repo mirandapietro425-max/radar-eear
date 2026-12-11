@@ -49,7 +49,7 @@ Ao comparar religiões, descreva cada posição como seus próprios praticantes 
 ## Fontes para aprofundar
 
 - Harvard University, The Pluralism Project — [Five Pillars of Islam](https://pluralism.org/five-pillars-islam): síntese educacional dos cinco pilares.
-- QuranEnc — [documentação da API](https://quranenc.com/gu/home/api/terms): catálogo técnico de traduções e referências do Alcorão. A documentação identifica traduções em diferentes idiomas, inclusive português. A licença e as condições de reutilização devem ser verificadas por tradução; a existência de uma API pública não concede automaticamente direito de republicação.
+- QuranEnc — [documentação da API](https://quranenc.com/en/home/api/terms): catálogo técnico de traduções e referências do Alcorão. A documentação identifica traduções em diferentes idiomas, inclusive português. A licença e as condições de reutilização devem ser verificadas por tradução; a existência de uma API pública não concede automaticamente direito de republicação.
 - Para estudo de uma edição específica, registre título, tradutor, versão, fonte de aquisição e licença antes de reproduzir qualquer trecho.
 
 *Este texto é um guia de orientação escrito para o RADAR. As fontes externas são indicadas para conferência e aprofundamento; nenhum parágrafo foi copiado delas.*
