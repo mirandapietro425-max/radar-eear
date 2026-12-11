@@ -110,6 +110,54 @@ Para classificar a posição de uma reta em relação à circunferência, compar
 - **Circunferência:** `(x−h)²+(y−k)²=r²`, com `r>0`.
 - **Colinearidade:** determinante da matriz de coordenadas (ou área do triângulo) igual a zero.
 
+## Complemento de teoria — baricentro e posições relativas
+
+### Baricentro de um triângulo no plano
+
+Para os vértices A(x₁,y₁), B(x₂,y₂) e C(x₃,y₃), o baricentro é a média aritmética das coordenadas:
+
+G = ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3).
+
+O ponto pertence às três medianas e divide cada mediana na razão 2:1, a partir do vértice. Essa fórmula também permite determinar uma coordenada desconhecida quando o baricentro e dois vértices são conhecidos.
+
+A área do triângulo de vértices A, B e C pode ser obtida por determinante:
+
+Área = ½ · |x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|.
+
+Se a área for zero, os três pontos são colineares. Esse teste é equivalente à condição de alinhamento, embora a forma algébrica mais simples possa ser preferível quando os coeficientes angulares existem.
+
+### Posição de ponto em relação à circunferência
+
+Uma circunferência de centro C(a,b) e raio r tem equação (x − a)² + (y − b)² = r². Para classificar um ponto P(x₀,y₀), compare a distância ao centro com o raio:
+- d(C,P) < r: ponto interno;
+- d(C,P) = r: ponto pertencente à circunferência;
+- d(C,P) > r: ponto externo.
+
+Pode-se comparar os quadrados das distâncias para evitar raízes: (x₀ − a)² + (y₀ − b)² com r².
+
+### Posição entre reta e circunferência
+
+Substitua a equação da reta na equação da circunferência. O resultado é uma equação do segundo grau. O discriminante determina a interseção:
+- Δ > 0: dois pontos de interseção (reta secante);
+- Δ = 0: um ponto de tangência;
+- Δ < 0: nenhum ponto real comum (reta externa).
+
+Há também um critério geométrico: compare a distância do centro à reta com o raio. Distância menor que r indica secante; igual a r, tangente; maior que r, externa.
+
+### Posição entre duas circunferências
+
+Se os centros estão separados por distância d e os raios são R e r, com R ≥ r:
+- d > R + r: exteriores, sem interseção;
+- d = R + r: tangentes exteriores;
+- R − r < d < R + r: duas interseções;
+- d = R − r: tangentes interiores;
+- d < R − r: uma circunferência fica dentro da outra sem tocar;
+- d = 0 e R = r: coincidentes.
+
+Antes de usar esses casos, calcule d entre os centros e ordene os raios. Quando os círculos são concêntricos, d = 0; se os raios forem diferentes, não há interseção.
+
+**Exemplo autoral.** A circunferência x² + y² = 25 tem centro na origem e raio 5. O ponto P(3,4) pertence a ela porque 3² + 4² = 25. Já Q(1,1) é interno, pois 1² + 1² = 2 < 25.
+
 ## Erros comuns e como corrigi-los
 
 - **Trocar `x` por `y`:** leia sempre `P(abscissa, ordenada)` e faça uma tabela de coordenadas.
