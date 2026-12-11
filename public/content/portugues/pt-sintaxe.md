@@ -153,7 +153,7 @@ As coordenadas sindéticas podem ser:
 - **Conclusivas:** conclusão (*logo, portanto, por isso, assim*).
 - **Explicativas:** justificativa ou explicação (*porque, que, pois* em posição explicativa).
 
-A conjunção é uma pista, não um substituto da interpretação. “Pois” pode ser explicativo ou conclusivo conforme posição e sentido: “Não saia, pois está chovendo” explica; “Está chovendo; saia, pois, com cuidado” tem valor conclusivo/consecutivo no encadeamento.
+A conjunção é uma pista, não um substituto da interpretação. “Pois” pode ser explicativo ou conclusivo conforme posição e sentido: “Não saia, pois está chovendo” explica; “Choveu muito; a pista está, portanto, molhada” apresenta uma conclusão.
 
 ### Subordinação: uma oração exerce função em outra
 
