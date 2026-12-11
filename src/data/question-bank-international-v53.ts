@@ -196,12 +196,12 @@ const englishV53: V53Spec[] = [
     'Otherwise'
   ],1,'“Furthermore” adds another point of support. “Nevertheless” signals contrast, “instead” signals replacement, and “otherwise” introduces a consequence or alternative condition.','avançada','interpret additive discourse markers in a technical argument','Confuse addition with contrast or consequence.','Identify the logical relation between the sentences before choosing the connector.','english-intermediate'],
 
-  ['en-reported','Inglês','Reported speech and advanced usage','refuse followed by a to infinitive','The mechanic said: “I will not sign the form.” Choose the best report of the statement:',[
-    'The mechanic refused signing the form.',
-    'The mechanic refused to sign the form.',
-    'The mechanic refused sign the form.',
-    'The mechanic refused that sign the form.'
-  ],1,'The reporting verb “refuse” is followed by a to-infinitive: refused to sign. This construction reports the decision not to perform the action.','intermediária','report a refusal with refuse plus to-infinitive','Use a gerund or a bare infinitive after “refuse” in this structure.','Memorize the pattern refuse to do something and apply it to the reported action.','english-basic'],
+  ['en-reported','Inglês','Reported speech and advanced usage','definite article with a defining relative clause','Choose the correct article: “The technicians returned to ___ hangar where the aircraft had been inspected earlier.”',[
+    'a',
+    'an',
+    'the',
+    'no article'
+  ],2,'The defining relative clause “where the aircraft had been inspected earlier” identifies a particular hangar. The definite article “the” is therefore required before the singular countable noun.','intermediária','use the definite article before a specific noun identified by a defining relative clause','Choose an indefinite article even though the relative clause identifies a particular, recoverable place.','Use “the” when the context identifies which specific person, object or place is meant.','english-basic'],
   ['en-reported','Inglês','Reported speech and advanced usage','admit followed by a gerund in reported speech','The technician said: “I ignored the warning yesterday.” Choose the correct report:',[
     'The technician admitted to ignore the warning.',
     'The technician admitted ignoring the warning.',
