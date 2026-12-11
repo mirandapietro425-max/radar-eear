@@ -129,7 +129,9 @@ const expectedAnswers = new Map([
   ['U tube manometer with two fluid columns', '−2,000 Pa'],
   ['communicating vessels with the same liquid', 'settle at the same height.'],
   ['Carnot engine efficiency from reservoir temperatures', '50%'],
-  ['work by an ideal gas in an isothermal expansion', 'Its internal energy remains constant, and the gas absorbs heat equal to the work it performs.']
+  ['work by an ideal gas in an isothermal expansion', 'Its internal energy remains constant, and the gas absorbs heat equal to the work it performs.'],
+  ['beat frequency from two close sound frequencies', '4 Hz'],
+  ['critical angle for total internal reflection', '41.8°']
 ]);
 for (const [subtopic, expected] of expectedAnswers) {
   const q = questions.find(item => item.subtopic === subtopic);
