@@ -4,6 +4,7 @@ import { ALL_QUESTIONS } from '../src/data/question-bank-all.ts';
 import { internationalQuestionsV49 } from '../src/data/question-bank-international-v49.ts';
 import { internationalQuestionsV50 } from '../src/data/question-bank-international-v50.ts';
 import { internationalQuestionsV51 } from '../src/data/question-bank-international-v51.ts';
+import { internationalQuestionsV52 } from '../src/data/question-bank-international-v52.ts';
 import { contentGuidesV45 } from '../src/data/content-guides-v45.ts';
 
 const app = await readFile(new URL('../src/app/App.tsx', import.meta.url), 'utf8');
@@ -15,6 +16,17 @@ assert.equal(ids.size, ALL_QUESTIONS.length, 'IDs precisam ser únicos no banco 
 assert.equal(internationalQuestionsV49.length, 60, 'V49 precisa manter as 60 questões');
 assert.equal(internationalQuestionsV50.length, 56, 'V50 precisa adicionar duas questões a cada um dos 28 conteúdos');
 assert.equal(internationalQuestionsV51.length, 56, 'V51 precisa adicionar duas questões novas a cada um dos 28 conteúdos');
+assert.equal(internationalQuestionsV52.length, 56, 'V52 precisa adicionar duas questões novas a cada um dos 28 conteúdos');
+
+for (const question of internationalQuestionsV52) {
+  assert.ok(ids.has(question.id), 'questão V52 não integrada: ' + question.id);
+  assert.ok(guideIds.has(question.contentId), 'questão V52 sem guia correspondente: ' + question.id);
+}
+for (const guide of contentGuidesV45) {
+  const balanced = internationalQuestionsV52.filter(question => question.contentId === guide.id);
+  assert.equal(balanced.length, 2, 'V52 deve fornecer duas questões por conteúdo: ' + guide.id);
+  assert.deepEqual(balanced.map(question => question.difficulty).sort(), ['avançada', 'intermediária'], 'V52 deve equilibrar um item intermediário e um avançado: ' + guide.id);
+}
 
 for (const question of internationalQuestionsV51) {
   assert.ok(ids.has(question.id), 'questão V51 não integrada: ' + question.id);
@@ -54,4 +66,4 @@ assert.match(app, /const basePool=ALL_QUESTIONS/, 'filtros de matéria/conteúdo
 assert.match(app, /subject==='all'\?ALL_QUESTIONS:ALL_QUESTIONS\.filter/, 'simulados precisam usar o banco completo');
 assert.match(app, /guideQuestions=ALL_QUESTIONS\.filter/, 'contagem nos guias deve ser dinâmica');
 
-console.log('Question bank integration: PASS · banco unificado · V49 + 56 V50 + 56 V51 visíveis · quatro novas questões por guia · filtros e simulados conectados · guias com contagem dinâmica');
+console.log('Question bank integration: PASS · banco unificado · V49 + 56 V50 + 56 V51 + 56 V52 visíveis · quatro novas questões por guia · filtros e simulados conectados · guias com contagem dinâmica');
