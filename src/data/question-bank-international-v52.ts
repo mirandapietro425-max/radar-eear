@@ -161,7 +161,7 @@ const englishV52: V52Spec[] = [
     'them',
     'itself'
   ],0,'“One” replaces a singular countable noun already mentioned (“checklist”) to avoid repetition. “Ones” would replace a plural noun.','intermediária','use one/ones as nominal substitutes','Choose a plural substitute even though the noun being replaced is singular.','Identify the number of the noun being replaced before selecting one or ones.'],
-  ['en-pronouns','Inglês','Pronouns and determiners','singular agreement with indefinite pronouns ending in body','Choose the grammatically correct sentence:',[
+  ['en-pronouns','Inglês','Pronouns and determiners','singular agreement with indefinite pronouns ending in body','During the briefing, the instructor wants to refer to all trainees without naming anyone individually. Choose the grammatically correct sentence:',[
     'Everybody have submitted their forms.',
     'Everybody has submitted the form assigned to them.',
     'Everybody are submitting the forms.',
