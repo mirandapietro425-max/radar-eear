@@ -1,7 +1,7 @@
-import { portugueseV49 } from './question-bank-international-v49-pt';
-import { englishV49 } from './question-bank-international-v49-en';
-import { mathematicsV49 } from './question-bank-international-v49-math';
-import { physicsV49 } from './question-bank-international-v49-physics';
+import { portugueseV49 } from './question-bank-international-v49-pt.ts';
+import { englishV49 } from './question-bank-international-v49-en.ts';
+import { mathematicsV49 } from './question-bank-international-v49-math.ts';
+import { physicsV49 } from './question-bank-international-v49-physics.ts';
 
 export const internationalQuestionsV49 = [
   ...portugueseV49,
