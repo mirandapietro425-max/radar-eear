@@ -159,6 +159,14 @@ Não há uma fórmula matemática para vocabulário, mas há testes práticos:
 
 **Solução comentada:** na primeira, *issue* é **edição**; na segunda, é **problema/questão**. A tradução depende do substantivo que acompanha e do assunto do período, não de uma equivalência única.
 
+## Formação de palavras — prefixos e sufixos
+
+Prefixos são elementos acrescentados antes da base e frequentemente alteram sentido: *un-* pode expressar negação (*unsafe*); *re-* repetição (*recheck*); *mis-* erro (*misread*); *pre-* anterioridade (*preflight*); *over-* excesso (*overload*); *under-* insuficiência ou posição inferior (*underestimate*). O sentido depende da palavra e do contexto: não traduza prefixos mecanicamente.
+
+Sufixos aparecem ao final e podem mudar classe gramatical ou significado: *-er* pode indicar agente (*worker*); *-ness* forma substantivos (*kindness*); *-ful* e *-less* formam adjetivos (*useful*, *careless*); *-ly* forma muitos advérbios (*carefully*); *-tion/-ment* formam substantivos (*operation*, *movement*).
+
+Em uma questão de vocabulário, identifique primeiro a classe gramatical exigida pela posição da lacuna; depois observe o prefixo/sufixo e confirme se o resultado combina com a frase. Alterações ortográficas podem ocorrer na formação da palavra (*happy → happiness*). A família lexical ajuda a inferir o sentido, mas não substitui a leitura contextual.
+
 ## Erros comuns e como corrigi-los
 
 1. **Traduzir todas as palavras antes de compreender a frase.** Primeiro obtenha a ideia geral e só depois investigue o termo decisivo.
