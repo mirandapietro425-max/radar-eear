@@ -36,8 +36,9 @@ export const editorialSubjects = [
 export type ExamPhase = { id:string; label:string; start:string; end?:string; note?:string };
 /**
  * Fases posteriores à prova escrita do CFS 2/2027.
- * Fonte das datas: calendário divulgado pelo Estratégia Militares (não é a fonte oficial);
- * confirme sempre no site da EEAR, pois o cronograma pode ser alterado.
+ * Fonte primária: portal oficial EEAR e alteração publicada pela DIRENS/CENDOC.
+ * A página HTML da alteração apresenta divergência na identificação de anexo;
+ * confira o BCA e o portal oficial antes de tomar providências.
  */
 export const examTimelines:Record<string,{source:string;amendmentSource:string;calendarNote:string;phases:ExamPhase[]}> = {
   'cfs-2-2027':{
