@@ -64,6 +64,61 @@ Dois corpos de massas `M` e `m`, separados por distância entre seus centros `r`
 
 Perto da superfície de um astro, `g = GM/R²`; a uma distância `r` do centro, `g(r) = GM/r²`. Portanto, dobrar a distância reduz a força e o campo gravitacional a um quarto. Em órbita circular, a gravidade fornece a resultante centrípeta: `GMm/r² = mv²/r`, logo `v = √(GM/r)`. A órbita mais distante tem menor velocidade orbital e maior período: `T = 2π√(r³/GM)`.
 
+## Complemento do programa oficial — elasticidade, impulso, colisões e torque
+
+### Lei de Hooke e força elástica
+
+Para uma mola ideal dentro do regime elástico, a força restauradora é proporcional à deformação e aponta em sentido oposto a ela:
+
+\[
+F_e=-kx,
+\]
+
+em que (k) é a constante elástica, em N/m, e (x) é a deformação em relação ao comprimento natural. O sinal negativo expressa o sentido restaurador. Em módulo, (F_e=k|x|). A energia potencial elástica armazenada é (E_{pe}=kx^2/2). Não use a lei de Hooke fora do intervalo em que a mola se comporta aproximadamente de forma linear.
+
+### Quantidade de movimento, impulso e conservação
+
+A quantidade de movimento linear de um corpo é \(\vec p=m\vec v\). O impulso de uma força resultante em um intervalo é a variação da quantidade de movimento:
+
+\[
+\vec I=\vec F_{méd}\,\Delta t=\Delta\vec p.
+\]
+
+Em um gráfico força-tempo, a área algébrica representa o impulso. Uma força grande aplicada por pouco tempo pode produzir a mesma variação de momento que uma força menor atuando por mais tempo.
+
+Se a resultante externa sobre um sistema é nula ou o impulso externo é desprezível durante a interação, a quantidade de movimento total se conserva. Em uma colisão, a energia cinética só se conserva quando a colisão é elástica. Na colisão perfeitamente inelástica, os corpos passam a ter a mesma velocidade após o choque e a energia cinética diminui, embora o momento linear total permaneça conservado quando o sistema é isolado.
+
+**Exemplo autoral.** Um carrinho de 2 kg move-se a 3 m/s e para após colidir com um obstáculo. A variação do momento é (0-6=-6\,\mathrm{kg\,m/s}). Se a parada ocorre em 0,20 s, a força resultante média é (-6/0,20=-30\,\mathrm N), no sentido oposto ao movimento inicial.
+
+### Centro de massa e centro de gravidade
+
+Para partículas em uma dimensão, a posição do centro de massa é:
+
+\[
+x_{CM}=\frac{m_1x_1+m_2x_2+\cdots+m_nx_n}{m_1+m_2+\cdots+m_n}.
+\]
+
+O centro de massa é uma média ponderada pelas massas, não necessariamente o centro geométrico. Em um campo gravitacional praticamente uniforme, o centro de gravidade coincide aproximadamente com o centro de massa. Em problemas de equilíbrio, a estabilidade depende também da posição da linha de ação do peso em relação à base de apoio.
+
+### Momento de uma força (torque) e equilíbrio de corpos extensos
+
+O momento de uma força em relação a um ponto mede sua capacidade de produzir rotação:
+
+\[
+\tau=rF\,\mathrm{sen}\,\theta=F d_\perp,
+\]
+
+em que (r) é a distância do ponto de referência ao ponto de aplicação, (\theta) é o ângulo entre o vetor posição e a força e (d_\perp) é o braço de alavanca perpendicular. A unidade é N·m. Uma força aplicada na direção do braço tem torque nulo; uma força perpendicular produz o maior módulo para aquele (r).
+
+Para equilíbrio estático de um corpo extenso, devem valer simultaneamente:
+
+- \(\sum\vec F=\vec 0\): não há aceleração translacional;
+- \(\sum\tau=0\): não há aceleração angular em torno do eixo escolhido.
+
+Escolha um ponto de rotação que elimine forças desconhecidas do cálculo quando isso simplificar a conta. Defina um sentido de rotação positivo e mantenha a convenção em todos os termos.
+
+**Exemplo autoral.** Uma chave de 0,25 m recebe força perpendicular de 40 N. O torque tem módulo (\tau=0,25\cdot40=10\,\mathrm{N\,m}\). Aplicar a mesma força a 0,10 m do eixo produziria apenas 4 N·m.
+
 ## Método passo a passo para resolver problemas
 
 1. **Leia a situação física:** liste corpos, superfícies, cordas, aceleração indicada e dados numéricos. Converta tudo para o SI.
