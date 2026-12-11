@@ -37,3 +37,16 @@ Data de verificação das fontes web desta rodada: 2026-09-26.
 - PhET: https://phet.colorado.edu/en/licensing — simulações regulares CC BY-NC 4.0; a própria política classifica sites com anúncios como uso comercial.
 - Matriz de licença, decisões e regras de ingestão: `public/research/banco-questoes-fontes-internacionais-v46.md`.
 - A expansão V46 acrescenta questões autorais/similares e não transcreve os bancos consultados.
+
+
+## Fontes internacionais para questões — pesquisa aprofundada V47 (2026-12-10)
+- Khan Academy: https://www.khanacademy.org/ — referência pedagógica e links externos; conteúdo de exercícios é normalmente de uso pessoal/não comercial; anúncios são uso comercial. Não copiar ou raspar.
+- Wikipédia/Wikimedia: https://www.wikipedia.org/ — a maioria dos textos permite reutilização comercial sob CC BY-SA 4.0, com atribuição, indicação de mudanças e ShareAlike. Verificar cada artigo e cada mídia separadamente. API REST: https://www.mediawiki.org/wiki/Wikimedia_REST_API/en.
+- Numbas/mathcentre: https://numbas.mathcentre.ac.uk/ — candidato para questões de Matemática; verificar licença de cada recurso.
+- OpenStax Exercises: https://exercises.openstax.org/copyright — muitos itens CC BY, mas licença individual; API exige OAuth ou sessão: https://exercises.openstax.org/api/.
+- CK-12: não agregar/republicar materiais curriculares em serviço próprio nem usar comercialmente sem permissão escrita: https://help.ck12.org/hc/en-us/articles/53032403416219-Can-I-Use-CK-12-Content-to-Make-Money.
+- MIT OpenCourseWare: CC BY-NC-SA 4.0; não reutilizar em serviço monetizado: https://ocw.mit.edu/pages/privacy-and-terms-of-use/.
+- OER Commons: https://www.oercommons.org/ — catálogo de descoberta; conferir licença item a item.
+- WeBWorK OPL (licença padrão não comercial) e PhET (CC BY-NC) ficam fora da ingestão comercial padrão.
+- Relatório detalhado e critérios de ingestão: `public/research/banco-questoes-internacionais-e-licencas-v47.md`.
+- O lote V47 acrescenta 56 questões próprias, todas intermediárias/avançadas; não transcreve enunciados das plataformas pesquisadas.
