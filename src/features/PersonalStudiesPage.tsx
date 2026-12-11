@@ -201,7 +201,7 @@ export function BibleBookTimer({ bookId, bookName, onSessionSaved }: { bookId: s
   </section>;
 }
 
-function decemberRoute(reading: string) { const firstChapter = reading.match(/\\d+/)?.[0] || "1"; return "/biblia/luke/" + firstChapter; }
+function decemberChapters(reading: string) { const matches = reading.match(/\d+/g) || ["1"]; const first = Number(matches[0]); const last = Number(matches[1] || matches[0]); return Array.from({ length: Math.max(1, last - first + 1) }, (_, index) => first + index); }
 
 const decemberPlan = [
   ["2026-12-10", "Lucas 1", "O anúncio dos nascimentos"],
@@ -225,12 +225,12 @@ const decemberPlan = [
 const chosenSeasons = [
   { season: 1, episodes: ["I Have Called You By Name", "Shabbat", "Jesus Loves the Little Children", "The Rock on Which It Is Built", "The Wedding Gift", "Indescribable Compassion", "Invitations", "I Am He"] },
   { season: 2, episodes: ["Thunder", "I Saw You", "Matthew 4:24", "The Perfect Opportunity", "Spirit", "Unlawful", "Reckoning", "Beyond Mountains"] },
-  { season: 3, episodes: ["Homecoming", "Two by Two", "Physician, Heal Yourself", "Clean, Part 1", "Clean, Part 2", "Intensity in Tent City", "Ears to Hear", "Sustenance"] },
+  { season: 3, episodes: ["Homecoming", "Two by Two", "Physician, Heal Yourself", "Clean (1)", "Clean (2)", "Intensity in Tent City", "Ears to Hear", "Sustenance"] },
   { season: 4, episodes: ["Promises", "Confessions", "Moon to Blood", "Calm Before", "Sitting, Serving, Scheming", "Dedication", "The Last Sign", "Humble"] },
-  { season: 5, episodes: ["Entry", "House of Cards", "Woes", "The Same Coin", "Because of Me", "Reunions", "The Upper Room Part I", "The Upper Room Part II"] },
+  { season: 5, episodes: ["Entry", "House of Cards", "Woes", "The Same Coin", "Because of Me", "Reunions", "The Upper Room (1)", "The Upper Room (2)"] },
   { season: 6, episodes: ["Dawning", "2:30am – 4:00am", "4:00am – 5:00am", "5:00am – 6:00am", "6:00am – 7:00am", "7:00am – 8:30am"] }
 ];
-const christmasSpecials = ["Christmas with The Chosen: Holy Night", "The Shepherd: A Story of the First Christmas", "The Messengers: Special Christmas Episode"];
+const christmasSpecials = ["The Shepherd", "The Messengers", "Christmas with The Chosen: Holy Night"];
 type EpisodeReview = { watched?: boolean; date?: string; rating?: string; opinion?: string; scene?: string; learning?: string; references?: string };
 type IslamEntry = { id: string; date: string; title: string; topic: string; sources: string; learning: string; reflection: string; questions: string };
 type PersonalData = { episodeReviews: Record<string, EpisodeReview>; islamEntries: IslamEntry[]; decemberDone: Record<string, boolean> };
@@ -296,7 +296,7 @@ export function PersonalStudiesPage({ events = [], onBibleSessionSaved }: { even
         <div className="ps-progress-track"><i style={{ width: (completedDays / 16) * 100 + "%" }}/></div>
         <div className="ps-plan-grid">{decemberPlan.map(([date, reading, theme]) => <article key={date} className={personal.decemberDone[date] ? "ps-plan-day done" : "ps-plan-day"}>
           <label className="ps-plan-check"><input type="checkbox" checked={Boolean(personal.decemberDone[date])} onChange={(event) => setPersonal((current) => ({ ...current, decemberDone: { ...current.decemberDone, [date]: event.target.checked } }))}/><span className="ps-plan-date">{new Date(date + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "short" })}</span><b>{reading}</b><small>{theme}</small></label>
-          <Link href={decemberRoute(reading)} className="ps-plan-open">Abrir leitura <BookOpen size={11}/></Link>
+          <div className="ps-plan-open">{decemberChapters(reading).map((chapter) => <Link key={chapter} href={"/biblia/luke/" + chapter}>Cap. {chapter}</Link>)}</div>
         </article>)}</div>
         <p className="ps-december-note">No dia 25, Lucas 23–24 apresenta a crucificação e a ressurreição. O plano registra a leitura; não presume que a ressurreição ocorreu em 25 de dezembro. <Link href="/biblia/luke/23" className="text-link">Abrir Lucas 23 <BookOpen size={12}/></Link></p>
       </section>
