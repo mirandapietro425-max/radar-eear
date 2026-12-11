@@ -10,6 +10,12 @@
 - **Portal oficial do exame:** [Sistema de Gerenciamento e Controle de Exames Militares — CFS 2/2027](https://ingresso.eear.fab.mil.br/SOO/home/processa_home.php?pagina=1&sigla_conc=CFS+2+2027).
 - **Página institucional da FAB:** [Admissão de militares de carreira — EEAR](https://www.fab.mil.br/admissao/militares-de-carreira/eear/).
 
+
+
+### Divergência de referência interna no edital
+
+No PDF consultado, o Art. 16 e o Art. 138 citam o **Anexo III** como referência do conteúdo programático. Porém, a organização material dos anexos identifica o **ANEXO III — Quadro de Especialidades da Opção 1** e, em seguida, o **ANEXO IV — Conteúdo Programático** (itens 1 a 5: Português, Inglês, Matemática e Física). Por isso, o RADAR usa o anexo cujo título expresso é “Conteúdo Programático” para organizar a teoria e registra a divergência dos artigos, sem tentar corrigir juridicamente o edital. Em eventual retificação ou esclarecimento, prevalece a publicação oficial posterior da DIRENS no BCA/portal EEAR.
+
 ## Alteração publicada em novembro de 2026
 
 - **Portaria DIRENS/1DCR nº 1.117, de 18 nov 2026:** [consulta oficial no CENDOC/SISLAER](https://www.sislaer.fab.mil.br/TerminalWebCENDOC/VisualizadorHtml?codigoArquivo=51259&tipoMidia=0).
