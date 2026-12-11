@@ -341,7 +341,7 @@ function isBibleQuestion(question) {
   ];
   return bibleTerms.some(term => terms.has(term));
 }
-function isLibraryQuestion(question) {
+function isPersonalOrPrivateQuestion(question) {\n  const text = normalize(question);\n  return /\\b(meu nome|minha senha|minhas senhas|meu cpf|meu rg|meu endereco|meu telefone|meu email|minha conta|minhas memorias|meu relacionamento|minha namorada|meu namorado|o que eu fiz|o que aconteceu comigo|minha vida|meus dados pessoais)\\b/.test(text);\n}\nfunction isLibraryQuestion(question) {
   return /\b(livro|romance|autor|biblioteca|obra|dom casmurro|memorias postumas|machado de assis|tolstoi|dostoievski|camus|foucault|paulo freire|milton santos|hannah arendt|santo agostinho|confissoes|aristoteles|platao|nietzsche|descartes|newton|darwin|pascal|locke)\b/i.test(String(question || ''));
 }
 async function fetchMediaWikiResource(fetcher, url) {
@@ -484,7 +484,7 @@ export async function searchRadarKnowledge(question, preferences = {}, options =
       if (material) return material;
     } catch (_) {}
   }
-  return searchOpenKnowledge(q, fetcher);
+  if (isPersonalOrPrivateQuestion(q)) return null;\n  return searchOpenKnowledge(q, fetcher);
 }
 export function getRadarKnowledgeStats() {
   return {
