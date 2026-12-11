@@ -109,7 +109,7 @@ Para equilíbrio estático de um corpo extenso, devem valer simultaneamente:
 
 Escolha um ponto de rotação que elimine forças desconhecidas do cálculo quando isso simplificar a conta. Defina um sentido de rotação positivo e mantenha a convenção em todos os termos.
 
-**Exemplo autoral.** Uma chave de 0,25 m recebe força perpendicular de 40 N. O torque tem módulo (\tau=0,25\cdot40=10\,\mathrm{N\,m}\). Aplicar a mesma força a 0,10 m do eixo produziria apenas 4 N·m.
+**Exemplo autoral.** Uma chave de 0,25 m recebe força perpendicular de 40 N. O torque tem módulo τ = 0,25 × 40 = 10 N·m. Aplicar a mesma força a 0,10 m do eixo produziria apenas 4 N·m.
 
 ## Método passo a passo para resolver problemas
 
