@@ -69,6 +69,44 @@ Em uma lente convergente, objeto além de `2f` gera imagem real, invertida e men
 
 A **lupa** é uma lente convergente usada com o objeto dentro do foco; a imagem é virtual e ampliada. Para olho relaxado, uma aproximação comum é `M ≈ D/f`, com `D ≈ 25 cm` e `f` em centímetros. Em uma luneta astronômica ajustada para imagem final no infinito, a ampliação angular em módulo é `|M| = f_obj/f_oc`, e a imagem normalmente é invertida. Microscópios combinam objetiva de pequena distância focal com ocular de aumento angular. O olho forma imagem real e invertida na retina; a acomodação altera a distância focal do cristalino.
 
+## Complemento do programa oficial — Huygens, interferência, difração e MHS
+
+### Princípio da superposição e interferência
+
+Quando duas ou mais ondas ocupam a mesma região, a perturbação resultante é a soma algébrica das perturbações individuais. Essa é a ideia central do princípio da superposição. A interferência é construtiva quando as ondas chegam em fase e as amplitudes se reforçam; é destrutiva quando chegam em oposição de fase e tendem a se cancelar.
+
+Para duas fontes coerentes, a diferença de caminho (\Delta d) organiza as condições ideais:
+- construtiva: (\Delta d=m\lambda);
+- destrutiva: (\Delta d=(m+1/2)\lambda);
+
+com (m) inteiro. Coerência significa manter diferença de fase estável. A interferência não destrói energia: redistribui a intensidade no espaço.
+
+### Difração, polarização e princípio de Huygens
+
+A difração é o espalhamento/curvatura da onda ao contornar obstáculos ou atravessar aberturas. O efeito é mais perceptível quando a dimensão da abertura ou do obstáculo é comparável ao comprimento de onda. Por isso, ondas sonoras contornam portas com facilidade, enquanto a luz visível, com comprimento de onda muito menor, exige condições geométricas específicas para difratar de modo evidente.
+
+A polarização seleciona uma direção de vibração e, por isso, é característica de ondas transversais. Ondas longitudinais, como o som no ar, não podem ser polarizadas no mesmo sentido. O princípio de Huygens considera cada ponto de uma frente de onda como origem de ondas secundárias; a nova frente é a envoltória dessas ondas. A construção ajuda a interpretar reflexão, refração e difração.
+
+### Movimento harmônico simples
+
+No MHS, a força restauradora é proporcional e oposta ao deslocamento, de modo que a aceleração aponta para a posição de equilíbrio:
+
+\[
+a=-\omega^2x,\qquad x=A\cos(\omega t+\varphi),\qquad \omega=\frac{2\pi}{T}.
+\]
+
+A amplitude (A) é o afastamento máximo, o período (T) é o tempo de uma oscilação e a fase inicial (\varphi) define a condição no instante escolhido. Para massa (m) presa a mola ideal de constante (k), (T=2\pi\sqrt{m/k}). Para pêndulo simples de comprimento (L), em pequenas oscilações, (T\approx2\pi\sqrt{L/g}). A expressão do pêndulo não vale para grandes amplitudes sem correções.
+
+### Tubos sonoros e ressonância
+
+Em um tubo aberto nas duas extremidades, cabem ventres de deslocamento nas extremidades e os modos permitidos obedecem a (f_n=nv/(2L)), com (n=1,2,3,\ldots). Em um tubo fechado em uma extremidade, há nó de deslocamento no fechamento e ventre na abertura; aparecem apenas harmônicos ímpares:
+
+\[
+f_n=\frac{(2n-1)v}{4L},\qquad n=1,2,3,\ldots
+\]
+
+A ressonância ocorre quando a frequência de excitação coincide ou fica muito próxima de uma frequência natural do sistema, produzindo resposta de maior amplitude. Em tubos sonoros, a condição de contorno define quais frequências podem formar ondas estacionárias. Não confunda o comprimento físico do tubo com o comprimento de onda: as relações dependem de aberto/fechado.
+
 ## Como resolver passo a passo
 
 1. **Classifique a situação:** onda ou raio de luz? som, espelho, lente, aparelho óptico? Identifique o meio e a direção do movimento.
