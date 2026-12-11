@@ -57,7 +57,8 @@ for (const q of questions) {
   const subtopic = normalise(q.subtopic);
   const prompt = normalise(q.prompt);
   assert.ok(!seenSubtopics.has(subtopic), 'Subassunto repetido na V53: ' + q.id);
-  assert.ok(!previousSubtopics.has(subtopic), 'Subassunto já usado em versões anteriores: ' + q.id);
+  const duplicatePreviousSubtopic = previous.find(item => normalise(item.subtopic) === subtopic);
+  assert.ok(!duplicatePreviousSubtopic, 'Subassunto já usado em versões anteriores: ' + q.id + ' (' + q.subtopic + ') colide com ' + (duplicatePreviousSubtopic?.id || 'ID desconhecido') + ' (' + (duplicatePreviousSubtopic?.subtopic || 'sem nome') + ').');
   assert.ok(!seenPrompts.has(prompt), 'Enunciado duplicado na V53: ' + q.id);
   assert.ok(!previousPrompts.has(prompt), 'Enunciado já usado em versões anteriores: ' + q.id);
   seenSubtopics.add(subtopic);
