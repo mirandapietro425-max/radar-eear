@@ -70,15 +70,11 @@ Superfícies equipotenciais reúnem pontos de mesmo potencial. O deslocamento de
 
 O fluxo elétrico mede a componente do campo que atravessa uma superfície. Para campo uniforme e superfície plana:
 
-\[
-\Phi_E=EA\cos\theta,
-\]
+`Φ_E = EA cos θ`
 
 com (\theta) entre o campo e a normal à superfície. A Lei de Gauss relaciona o fluxo total através de uma superfície fechada à carga líquida interna:
 
-\[
-\oint\vec E\cdot d\vec A=\frac{Q_{int}}{\varepsilon_0}.
-\]
+`∮ E⃗ · dA⃗ = Q_interno / ε₀`
 
 A lei é geral, mas facilita calcular o campo diretamente quando há simetria adequada, por exemplo esférica, cilíndrica ou plana. Não confunda carga externa à superfície gaussiana com carga interna: a primeira pode produzir campo na superfície, mas não entra em (Q_{int}).
 
@@ -86,9 +82,7 @@ A lei é geral, mas facilita calcular o campo diretamente quando há simetria ad
 
 A capacitância mede a capacidade de armazenar carga por diferença de potencial:
 
-\[
-C=\frac{Q}{U}.
-\]
+`C = Q/U`
 
 No capacitor de placas paralelas ideal, desprezando efeitos de borda, (C=\varepsilon A/d): aumenta com a área das placas e com a permissividade do material entre elas, e diminui quando a distância entre as placas aumenta. A energia armazenada pode ser escrita como (E_C=CU^2/2=QU/2=Q^2/(2C)).
 
@@ -112,9 +106,7 @@ Um condutor retilíneo de comprimento (L), percorrido por corrente (I) em campo 
 
 Um transformador ideal opera com fluxo magnético variável e corrente alternada. Para os enrolamentos primário e secundário:
 
-\[
-\frac{U_s}{U_p}=\frac{N_s}{N_p},\qquad U_pI_p\approx U_sI_s.
-\]
+`U_s/U_p = N_s/N_p; U_p · I_p ≈ U_s · I_s`
 
 Mais espiras no secundário elevam a tensão; menos espiras reduzem-na. Transformadores ideais não aumentam potência: a tensão muda em contrapartida à corrente.
 
