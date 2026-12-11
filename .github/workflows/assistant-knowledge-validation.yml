@@ -27,3 +27,5 @@ jobs:
         run: npm run build
       - name: Assistant smoke test
         run: npm run test:assistant
+      - name: Knowledge retrieval smoke test
+        run: npm run test:knowledge
