@@ -157,12 +157,12 @@ const englishV53: V53Spec[] = [
     'will be / uses'
   ],1,'The second conditional describes an unreal or unlikely present/future situation: if + past simple (often “were”), followed by would + base verb.','avançada','form the second conditional for a hypothetical present situation','Confuse a hypothetical present with a real future condition or a past counterfactual.','Identify whether the condition is real and likely, hypothetical, or contrary to a past fact.','english-intermediate'],
 
-  ['en-pronouns','Inglês','Pronouns and determiners','possessive pronoun without a following noun','Choose the correct word: “This maintenance manual is ___; the other copy belongs to the supervisor.”',[
-    'my',
-    'mine',
-    'me',
-    'myself'
-  ],1,'“Mine” is a possessive pronoun and can stand alone. “My” is a possessive determiner and must precede a noun, as in “my manual”.','intermediária','distinguish possessive pronouns from possessive determiners','Use a possessive determiner without a noun or confuse possession with a reflexive pronoun.','After the blank, check whether a noun follows; if it does not, a possessive pronoun may be required.','english-basic'],
+  ['en-pronouns','Inglês','Pronouns and determiners','comparative adjective with more for a longer adjective','Complete the comparison: “The new inspection procedure is ___ than the previous one.”',[
+    'reliable',
+    'reliabler',
+    'more reliable',
+    'most reliable'
+  ],2,'For many longer adjectives, the comparative is formed with “more” + adjective + “than”: “more reliable than”. “Most reliable” is a superlative and does not fit the comparison of two procedures.','intermediária','form the comparative of a longer adjective with more and than','Add -er to an adjective that normally forms its comparative with more, or use the superlative when comparing two items.','Identify the number of items being compared and choose comparative or superlative form.','english-basic'],
   ['en-pronouns','Inglês','Pronouns and determiners','which as an interrogative determiner in a limited choice','The trainee can select one of two instruments. Complete the question: “___ instrument has the most recent calibration label?”',[
     'What',
     'Which',
