@@ -109,7 +109,7 @@ const expectedAnswers = new Map([
   ['technical collocations with make take and conduct', 'take / make / conduct'],
   ['zero conditional for a general scientific result', 'boils'],
   ['second conditional for an unreal present situation', 'were / would use'],
-  ['possessive pronoun without a following noun', 'mine'],
+  ['comparative adjective with more for a longer adjective', 'more reliable'],
   ['which as an interrogative determiner in a limited choice', 'Which'],
   ['could for a polite request', 'Could you check the pressure gauge, please?'],
   ['might for cautious possibility', 'The system might have a fault.'],
