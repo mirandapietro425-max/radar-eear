@@ -71,6 +71,8 @@ A **lupa** é uma lente convergente usada com o objeto dentro do foco; a imagem 
 
 ## Complemento do programa oficial — Huygens, interferência, difração e MHS
 
+![Ondas em fase se reforçam; ondas iguais em oposição de fase se cancelam idealmente.](/assets/concepts/physics-wave-interference.svg)
+
 ### Princípio da superposição e interferência
 
 Quando duas ou mais ondas ocupam a mesma região, a perturbação resultante é a soma algébrica das perturbações individuais. Essa é a ideia central do princípio da superposição. A interferência é construtiva quando as ondas chegam em fase e as amplitudes se reforçam; é destrutiva quando chegam em oposição de fase e tendem a se cancelar.
