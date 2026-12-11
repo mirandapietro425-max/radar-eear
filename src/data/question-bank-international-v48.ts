@@ -256,15 +256,15 @@ const specs: QuestionSpec[] = [
     "Português",
     "Regência e crase",
     "regência de assistir no sentido de presenciar",
-    "Complete conforme a regência tradicional: “Os candidatos ___ à demonstração técnica e depois ___ ao instrutor.”",
+    "Complete corretamente: “Os candidatos ___ à demonstração técnica.”",
     [
-      "assistiram / agradeceram",
-      "assistiram / agradeceram",
-      "assistiram a / agradeceram",
-      "assistiram à / agradeceram"
+      "assistiram",
+      "assistiram a",
+      "assistiam-se",
+      "assistiram na"
     ],
-    3,
-    "No sentido de presenciar, “assistir” rege preposição “a”; como “demonstração” admite artigo feminino, ocorre crase. “Agradecer” pode reger objeto indireto de pessoa e objeto direto de coisa, mas a frase apresentada não exige a preposição no segundo espaço.",
+    0,
+    "No sentido de presenciar, “assistir” rege a preposição “a”; ela se combina com o artigo feminino de “demonstração”, formando “à demonstração”. A lacuna recebe apenas a forma verbal “assistiram”, pois a preposição e o artigo já aparecem depois dela.",
     "avançada",
     "aplicar regência verbal e crase em contexto",
     "Confundir assistir no sentido de ajudar com assistir no sentido de presenciar.",
