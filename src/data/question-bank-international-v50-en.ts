@@ -217,7 +217,7 @@ const specs: V50QuestionSpec[] = [
     "Choose the grammatically correct sentence about the duration of the inspection:",
     [
       "The alarm rang during three minutes.",
-      "The crew waited during the whole afternoon.",
+      "The crew waited during two hours.",
       "The inspection lasted for two hours.",
       "The inspection lasted during two hours."
     ],
