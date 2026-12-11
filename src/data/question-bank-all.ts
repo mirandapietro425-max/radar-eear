@@ -1,14 +1,14 @@
-import { questions } from '../experience-data';
-import type { RadarQuestion } from './question-bank';
-import { generatedQuestions } from './question-bank';
-import { extendedQuestions } from './question-bank-extended';
-import { deepQuestions } from './question-bank-v26-deep';
-import { v43Questions } from './question-bank-v43';
-import { v45Questions } from './question-bank-v45';
-import { internationalQuestionsV46 } from './question-bank-international-v46';
-import { internationalQuestionsV47 } from './question-bank-international-v47';
-import { internationalQuestionsV48 } from './question-bank-international-v48';
-import { internationalQuestionsV49 } from './question-bank-international-v49';
+import { questions } from '../experience-data.ts';
+import type { RadarQuestion } from './question-bank.ts';
+import { generatedQuestions } from './question-bank.ts';
+import { extendedQuestions } from './question-bank-extended.ts';
+import { deepQuestions } from './question-bank-v26-deep.ts';
+import { v43Questions } from './question-bank-v43.ts';
+import { v45Questions } from './question-bank-v45.ts';
+import { internationalQuestionsV46 } from './question-bank-international-v46.ts';
+import { internationalQuestionsV47 } from './question-bank-international-v47.ts';
+import { internationalQuestionsV48 } from './question-bank-international-v48.ts';
+import { internationalQuestionsV49 } from './question-bank-international-v49.ts';
 
 /**
  * Fonte única para qualquer fluxo de prática do RADAR.
