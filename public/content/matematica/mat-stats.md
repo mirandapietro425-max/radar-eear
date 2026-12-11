@@ -90,6 +90,28 @@ Em um grupo, 18 pessoas estudam inglês, 12 estudam espanhol e 5 estudam as duas
 
 Uma peça vem da linha A com probabilidade 0,6 e da linha B com 0,4. As taxas de falha são 0,02 e 0,05. A falha total é `0,6·0,02 + 0,4·0,05 = 0,032`, ou 3,2%. Se uma peça falhou, a chance de vir de B é `0,4·0,05/0,032 = 0,625`, isto é, 62,5%. A taxa de falha sozinha não é `P(B|falha)`; é `P(falha|B)`, e Bayes faz a inversão.
 
+## Complemento de teoria — distribuição de frequências e gráficos
+
+### Frequência absoluta, relativa e acumulada
+
+A frequência absoluta de uma categoria é a quantidade de observações nela. A frequência relativa é a fração ou porcentagem do total: fᵣ = f/N. A frequência acumulada soma as frequências até determinada categoria, respeitando a ordem definida. A frequência relativa acumulada é a fração do total que não ultrapassa aquele limite.
+
+A soma das frequências absolutas é N; a soma das frequências relativas é 1 (ou 100%). A última frequência acumulada deve ser N, e a última frequência relativa acumulada deve ser 1 (ou 100%). Esses controles detectam erro de contagem.
+
+### Dados agrupados em classes
+
+Quando há muitos valores, eles podem ser organizados em intervalos. Uma classe é definida por limites inferior e superior; a amplitude da classe é a diferença entre esses limites. Classes devem ser coerentes, sem sobreposição ou lacunas indevidas. Para dados agrupados, a média é aproximada usando o ponto médio de cada classe como representante, ponderado pela frequência: média aproximada = soma(ponto médio × frequência)/N.
+
+A aproximação perde detalhe porque não sabemos onde cada observação se encontra dentro do intervalo. Por isso, não se deve tratar a média agrupada como valor exato dos dados originais.
+
+### Histograma e polígono de frequência
+
+O histograma representa a distribuição por retângulos contíguos: o eixo horizontal contém classes numéricas, e o vertical representa frequência ou densidade de frequência. Quando as classes têm larguras iguais, a altura pode representar diretamente a frequência. Quando as larguras diferem, é necessário ajustar a altura para que a **área** do retângulo represente a frequência; comparar apenas alturas pode distorcer a leitura.
+
+O polígono de frequência liga os pontos correspondentes ao centro de cada classe e à sua frequência. Ele facilita comparar formatos de distribuição e visualizar concentração, assimetria e dispersão. Não confunda polígono de frequência com gráfico de frequência acumulada: este último não volta para valores menores e termina no total (ou em 100%).
+
+**Exemplo autoral.** Em uma turma de 40 estudantes, 8 estão na classe de 0 a 2 horas, 14 na classe de 2 a 4 horas, 12 na classe de 4 a 6 horas e 6 na classe de 6 a 8 horas. As frequências relativas são 20%, 35%, 30% e 15%. As acumuladas são 8, 22, 34 e 40; as relativas acumuladas são 20%, 55%, 85% e 100%. A maior classe em frequência é 2 a 4 horas, mas isso não significa que todos nela estudem exatamente 3 horas.
+
 ## Erros comuns e como corrigi-los
 
 - **Usar a média sem ordenar para achar a mediana:** ordene e conte posições; a média não localiza o termo central.
