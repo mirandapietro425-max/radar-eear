@@ -56,6 +56,60 @@ Uma carga `q` que se move com velocidade `v` em um campo magnético `B` sofre fo
 
 O fluxo magnético através de uma área plana é `Φ = B·A·cos θ`, quando `θ` é o ângulo entre o campo e a normal à área. Pela Lei de Faraday, uma bobina com `N` espiras apresenta força eletromotriz induzida `ε = −N·ΔΦ/Δt`. O sinal de menos é a Lei de Lenz: a corrente induzida cria campo que se opõe à variação do fluxo, não necessariamente ao campo original. O fluxo pode variar por mudança de `B`, da área, do ângulo ou de qualquer combinação desses fatores.
 
+## Complemento do programa oficial — eletrostática, capacitores e circuitos reais
+
+### Eletrização, condutores, isolantes e blindagem
+
+Um corpo pode ser eletrizado por atrito, contato ou indução. No atrito, há transferência de elétrons entre materiais; no contato, cargas se redistribuem entre corpos condutores; na indução, a presença de um corpo carregado provoca separação de cargas sem contato direto, podendo haver aterramento para deixar carga líquida no indutor oposta. A carga total de um sistema isolado se conserva.
+
+Em equilíbrio eletrostático, o campo elétrico no interior do material de um condutor é nulo, e o excesso de carga fica na superfície. O campo imediatamente externo é perpendicular à superfície. A concentração de carga tende a ser maior em regiões pontiagudas, o chamado poder das pontas. Uma blindagem condutora protege seu interior contra campos eletrostáticos externos quando está em equilíbrio; é o princípio da gaiola de Faraday.
+
+Superfícies equipotenciais reúnem pontos de mesmo potencial. O deslocamento de uma carga ao longo de uma equipotencial não altera sua energia potencial elétrica, portanto o trabalho do campo nesse percurso é nulo. As linhas de campo elétrico cruzam superfícies equipotenciais perpendicularmente.
+
+### Lei de Gauss e fluxo elétrico
+
+O fluxo elétrico mede a componente do campo que atravessa uma superfície. Para campo uniforme e superfície plana:
+
+`Φ_E = EA cos θ`
+
+com (\theta) entre o campo e a normal à superfície. A Lei de Gauss relaciona o fluxo total através de uma superfície fechada à carga líquida interna:
+
+`∮ E⃗ · dA⃗ = Q_interno / ε₀`
+
+A lei é geral, mas facilita calcular o campo diretamente quando há simetria adequada, por exemplo esférica, cilíndrica ou plana. Não confunda carga externa à superfície gaussiana com carga interna: a primeira pode produzir campo na superfície, mas não entra em (Q_{int}).
+
+### Capacidade elétrica e capacitores
+
+A capacitância mede a capacidade de armazenar carga por diferença de potencial:
+
+`C = Q/U`
+
+No capacitor de placas paralelas ideal, desprezando efeitos de borda, (C=\varepsilon A/d): aumenta com a área das placas e com a permissividade do material entre elas, e diminui quando a distância entre as placas aumenta. A energia armazenada pode ser escrita como (E_C=CU^2/2=QU/2=Q^2/(2C)).
+
+Em paralelo, todos os capacitores têm a mesma tensão e as capacitâncias se somam. Em série, a carga tem o mesmo módulo em cada capacitor ideal e os inversos das capacitâncias se somam. Atenção: as regras de associação de capacitores são diferentes das regras de resistores.
+
+### Ponte de Wheatstone, geradores, receptores e instrumentos
+
+Uma ponte de Wheatstone está equilibrada quando a corrente no ramo central é nula. Na disposição usual com quatro resistores (R_1,R_2,R_3,R_4), a condição é (R_1/R_2=R_3/R_4). Antes de aplicar a proporção, desenhe o circuito e identifique os pares de braços, pois uma leitura invertida altera a relação.
+
+Um gerador real pode ser modelado por força eletromotriz (\varepsilon) e resistência interna (r). Fornecendo corrente, sua tensão terminal é (U=\varepsilon-rI). Um receptor, como um motor idealizado, apresenta força contraeletromotriz (\varepsilon') e resistência interna (r'), com (U=\varepsilon'+r'I) no modelo usual. A distinção depende do sentido da transferência de energia.
+
+O amperímetro é ligado em série e deve ter resistência interna muito pequena; o voltímetro é ligado em paralelo e deve ter resistência interna muito grande. A ligação incorreta pode alterar o circuito e produzir leitura inválida.
+
+### Corrente alternada, campo magnético e transformadores
+
+A corrente contínua mantém o sentido ao longo do tempo; a corrente alternada muda de sentido periodicamente. Para uma senoide ideal, os valores eficazes são (I_{ef}=I_{máx}/\sqrt2) e (U_{ef}=U_{máx}/\sqrt2), equivalentes aos valores contínuos que produziriam a mesma potência média em um resistor.
+
+A Lei de Biot–Savart descreve a contribuição de cada elemento de corrente para o campo magnético; a Lei de Ampère relaciona a circulação do campo ao redor de um caminho fechado à corrente total atravessada. Em situações de simetria, a Lei de Ampère permite obter expressões simples. Para um fio retilíneo longo, (B=\mu_0I/(2\pi r)); para o centro de uma espira circular de (N) voltas e raio (R), (B=\mu_0NI/(2R)), no modelo ideal.
+
+Um condutor retilíneo de comprimento (L), percorrido por corrente (I) em campo uniforme (B), sofre força de módulo (F=BIL\,\mathrm{sen}\,\theta). Eletroímãs usam corrente em bobinas para produzir campo magnético; o núcleo ferromagnético pode intensificá-lo.
+
+Um transformador ideal opera com fluxo magnético variável e corrente alternada. Para os enrolamentos primário e secundário:
+
+`U_s/U_p = N_s/N_p; U_p · I_p ≈ U_s · I_s`
+
+Mais espiras no secundário elevam a tensão; menos espiras reduzem-na. Transformadores ideais não aumentam potência: a tensão muda em contrapartida à corrente.
+
 ## Explicação aprofundada: método passo a passo
 
 1. **Identifique o sistema.** Liste cargas, fontes, resistores, fios, ímãs, bobinas e o que o problema pede. Desenhe um esquema simples se o circuito ou a geometria não forem evidentes.

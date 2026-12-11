@@ -27,6 +27,8 @@ A estratégia geral é: (1) desenhar ou decompor o sólido; (2) nomear raio, di�
 - **Seção:** figura obtida pelo corte de um sólido por um plano. Um corte paralelo à base de um cone ou pirâmide produz uma figura semelhante à base (um círculo ou um polígono semelhante); um corte perpendicular pode produzir retângulos, triângulos ou outras figuras, dependendo da posição.
 - **Sólido composto:** união ou diferença de sólidos simples. Divida em partes, calcule cada medida e some ou subtraia apenas regiões que pertencem ao sólido final.
 
+![Prisma, cilindro e cone em perspectiva: as dimensões h e r determinam suas áreas e volumes.](/assets/concepts/math-spatial-geometry.svg)
+
 ## Explicação aprofundada passo a passo
 
 ### 1. Modelar e uniformizar unidades

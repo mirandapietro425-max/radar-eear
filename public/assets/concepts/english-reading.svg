@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Leitura estratégica em inglês</title><desc id="d">Painel editorial autoral com fragmento técnico em inglês, linhas de leitura e marcações de ideia principal, evidência e inferência.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091821"/><stop offset="1" stop-color="#21313a"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8db6b4" stroke-opacity=".09"/></pattern></defs>
+<rect width="1200" height="675" rx="28" fill="url(#bg)"/><rect width="1200" height="675" rx="28" fill="url(#grid)"/>
+<g font-family="Arial,sans-serif"><text x="75" y="85" font-size="17" fill="#e0ba7d" letter-spacing="5">RADAR / LANGUAGE BRIEFING</text><text x="75" y="141" font-size="43" fill="#edf1e9" font-weight="700">Read for evidence.</text><text x="75" y="178" font-size="19" fill="#a2b8b5">Skimming · scanning · inference · reference</text></g>
+<rect x="80" y="232" width="640" height="300" rx="18" fill="#f0eadf"/>
+<g font-family="Georgia,serif" fill="#24343a"><text x="116" y="278" font-size="14" letter-spacing="3" fill="#6e8180">TECHNICAL NOTE / 01</text><text x="116" y="330" font-size="27">Reliable instruments depend</text><text x="116" y="368" font-size="27">on regular calibration.</text><text x="116" y="416" font-size="19" fill="#55726f">A small measurement error may affect</text><text x="116" y="446" font-size="19" fill="#55726f">the final decision, even when the device</text><text x="116" y="476" font-size="19" fill="#55726f">appears to be operating normally.</text></g>
+<g stroke-width="7" stroke-linecap="round"><path d="M112 338H452" stroke="#d2a45d"/><path d="M112 424H638" stroke="#78bbb5"/></g>
+<g transform="translate(790 242)" font-family="Arial,sans-serif">
+ <rect width="330" height="92" rx="14" fill="#0c1b25" stroke="#526c70"/><text x="22" y="35" font-size="13" fill="#9ab8b5" letter-spacing="2">01 / MAIN IDEA</text><text x="22" y="66" font-size="20" fill="#f0d09b">What is the text about?</text>
+ <rect y="112" width="330" height="92" rx="14" fill="#0c1b25" stroke="#526c70"/><text x="22" y="147" font-size="13" fill="#9ab8b5" letter-spacing="2">02 / EVIDENCE</text><text x="22" y="178" font-size="20" fill="#83cbc3">Which sentence proves it?</text>
+ <rect y="224" width="330" height="92" rx="14" fill="#0c1b25" stroke="#526c70"/><text x="22" y="259" font-size="13" fill="#9ab8b5" letter-spacing="2">03 / INFERENCE</text><text x="22" y="290" font-size="20" fill="#e6b4a9">What follows logically?</text>
+</g>
+<text x="82" y="590" font-family="Arial,sans-serif" font-size="15" fill="#9cb6b2">DO NOT TRANSLATE EVERY WORD — LOCATE THE EVIDENCE THAT ANSWERS THE QUESTION.</text>
+</svg>

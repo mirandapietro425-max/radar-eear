@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Análise sintática em composição editorial</title><desc id="d">Frase de exemplo organizada em sujeito, verbo e complemento, com tipografia editorial e marcações coloridas.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111b20"/><stop offset="1" stop-color="#2b2924"/></linearGradient><pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#d3b988" stroke-opacity=".08" fill="none"/></pattern></defs>
+<rect width="1200" height="675" rx="28" fill="url(#bg)"/><rect width="1200" height="675" rx="28" fill="url(#p)"/>
+<g font-family="Georgia,serif"><text x="78" y="90" font-family="Arial" font-size="16" fill="#d6b47a" letter-spacing="5">RADAR / OFICINA DA LINGUAGEM</text><text x="78" y="154" font-size="50" fill="#eee8dc">A estrutura revela o sentido.</text></g>
+<rect x="78" y="218" width="1040" height="220" rx="18" fill="#f0e9dc"/>
+<g font-family="Georgia,serif" font-size="43"><text x="133" y="326" fill="#254b56">A equipe</text><text x="355" y="326" fill="#a66a35">analisou</text><text x="586" y="326" fill="#426f61">o relatório</text><text x="855" y="326" fill="#8d6a80">com atenção.</text></g>
+<g font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2"><text x="151" y="378" fill="#254b56">SUJEITO</text><text x="382" y="378" fill="#a66a35">VERBO</text><text x="638" y="378" fill="#426f61">OBJETO DIRETO</text><text x="894" y="378" fill="#8d6a80">ADJUNTO</text></g>
+<g stroke-width="3" fill="none"><path d="M132 350H302" stroke="#254b56"/><path d="M355 350H547" stroke="#a66a35"/><path d="M586 350H822" stroke="#426f61"/><path d="M855 350H1075" stroke="#8d6a80"/></g>
+<g font-family="Arial,sans-serif"><text x="80" y="500" font-size="16" fill="#a7b2aa" letter-spacing="3">LEITURA EM CAMADAS</text><text x="80" y="544" font-size="24" fill="#e9e2d5">Classe gramatical ≠ função sintática.</text><text x="80" y="580" font-size="17" fill="#aab6ae">A análise depende da relação que cada termo estabelece no período.</text></g>
+<path d="M930 500H1115" stroke="#d7b77c" stroke-width="2"/><circle cx="930" cy="500" r="5" fill="#d7b77c"/>
+</svg>

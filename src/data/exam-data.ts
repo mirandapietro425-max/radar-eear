@@ -7,9 +7,9 @@ export const examEditions = [
     inscriptionStart:'2026-06-11T10:00:00-03:00',
     inscriptionEnd:'2026-07-02T15:00:00-03:00',
     fee:'R$ 100,00',
-    source:'https://ingresso.eear.fab.mil.br/?concurso=CFS+2+2027',
+    source:'https://ingresso.eear.fab.mil.br/SOO/home/processa_home.php?pagina=1&sigla_conc=CFS+2+2027',
     status:'prova-realizada-aguardando-resultado',
-    note:'Provas escritas realizadas em 22/11/2026 (inscrições de 11/06/2026 a 02/07/2026). Acompanhe gabaritos e resultado na fonte oficial: as datas das próximas fases podem ser alteradas.'
+    note:'Prova escrita realizada em 22/11/2026. Na consulta de 10/12/2026, o portal oficial indicava gabaritos oficiais e resultados provisórios para 11/12/2026; confira possíveis atualizações na própria EEAR.'
   },
   {
     id:'cfs-1-2027',
@@ -33,21 +33,25 @@ export const editorialSubjects = [
   {id:'fisica',name:'Física',image:'/assets/subjects/fisica.svg',topics:['fundamentos','mecânica','gravitação','fluidos','calor','termodinâmica','ondas','óptica','eletricidade','eletromagnetismo','radiação']},
 ] as const;
 
-export type ExamPhase = { id:string; label:string; start:string; end?:string };
+export type ExamPhase = { id:string; label:string; start:string; end?:string; note?:string };
 /**
  * Fases posteriores à prova escrita do CFS 2/2027.
- * Fonte das datas: calendário divulgado pelo Estratégia Militares (não é a fonte oficial);
- * confirme sempre no site da EEAR, pois o cronograma pode ser alterado.
+ * Fonte primária: portal oficial EEAR e alteração publicada pela DIRENS/CENDOC.
+ * A página HTML da alteração apresenta divergência na identificação de anexo;
+ * confira o BCA e o portal oficial antes de tomar providências.
  */
-export const examTimelines:Record<string,{source:string;phases:ExamPhase[]}> = {
+export const examTimelines:Record<string,{source:string;amendmentSource:string;calendarNote:string;phases:ExamPhase[]}> = {
   'cfs-2-2027':{
-    source:'https://militares.estrategia.com/portal/?p=103095',
+    source:'https://ingresso.eear.fab.mil.br/SOO/home/processa_home.php?pagina=1&sigla_conc=CFS+2+2027',
+    amendmentSource:'https://www.sislaer.fab.mil.br/TerminalWebCENDOC/VisualizadorHtml?codigoArquivo=51259&tipoMidia=0',
+    calendarNote:'Calendário consultado no portal EEAR e na alteração publicada pela DIRENS em novembro de 2026. A página HTML do CENDOC tem divergência na identificação do anexo; confirme datas e convocação no BCA e no portal oficial antes de se deslocar ou tomar providências.',
     phases:[
       {id:'gab-prov',label:'Gabaritos provisórios',start:'2026-11-24T00:00:00-03:00'},
       {id:'gab-oficial',label:'Gabaritos oficiais e resultado provisório',start:'2026-12-11T00:00:00-03:00'},
       {id:'resultado',label:'Resultado das provas',start:'2027-01-07T00:00:00-03:00'},
       {id:'conv',label:'Convocação para a Concentração Intermediária',start:'2027-01-15T00:00:00-03:00'},
       {id:'saude',label:'Inspeção de saúde e exame psicológico',start:'2027-02-16T00:00:00-03:00',end:'2027-02-26T23:59:00-03:00'},
+      {id:'saude-recurso',label:'Período indicado para INSPSAU em grau de recurso',start:'2027-03-29T00:00:00-03:00',end:'2027-04-02T23:59:00-03:00',note:'Data constante da atualização consultada no CENDOC; confirmar publicação correspondente no BCA e o chamamento individual.'},
       {id:'taf',label:'Teste de Avaliação do Condicionamento Físico',start:'2027-04-26T00:00:00-03:00',end:'2027-04-30T23:59:00-03:00'},
       {id:'hetero',label:'Procedimento de heteroidentificação',start:'2027-05-19T00:00:00-03:00'},
       {id:'matricula',label:'Concentração final, matrícula e início do curso',start:'2027-06-27T00:00:00-03:00'}

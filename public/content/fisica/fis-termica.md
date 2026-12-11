@@ -84,6 +84,40 @@ A segunda lei não é apenas uma fórmula: ela impõe direção aos processos. C
 
 A entropia quantifica, entre outras interpretações, a dispersão de energia e a irreversibilidade. Para uma transferência reversível de calor, `ΔS = Qrev/T`. Em um processo espontâneo envolvendo sistema e vizinhança, `ΔStotal ≥ 0`; a igualdade caracteriza o limite reversível, e o valor positivo indica irreversibilidade.
 
+![Fluxo de calor e trabalho em uma máquina térmica idealizada.](/assets/concepts/physics-thermo-engine.svg)
+
+## Complemento do programa oficial — matéria, radiação e física moderna
+
+### Modelos atômicos e propriedades dos materiais
+
+Os modelos atômicos representam tentativas históricas de explicar a estrutura da matéria. O modelo de Dalton descreve átomos como unidades da matéria; Thomson introduz elétrons em uma estrutura positiva; Rutherford evidencia um núcleo pequeno e denso; Bohr organiza elétrons em níveis de energia quantizados para explicar espectros do hidrogênio. Modelos posteriores, de natureza quântica, substituem órbitas clássicas por estados e distribuições de probabilidade.
+
+As propriedades térmicas, elétricas e magnéticas dos materiais dependem da organização e da interação de seus constituintes. Materiais condutores permitem movimento mais livre de cargas; isolantes dificultam essa movimentação; materiais ferromagnéticos podem apresentar alinhamento de domínios magnéticos. A temperatura pode alterar resistividade, dimensões e comportamento magnético.
+
+### Espectro eletromagnético e energia dos fótons
+
+O espectro eletromagnético inclui ondas de rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X e raios gama. Todas são ondas eletromagnéticas; diferem em frequência, comprimento de onda e energia. No vácuo, propagam-se à velocidade (c\), e:
+
+`c = λf; E = hf = hc/λ`
+
+Frequência maior significa fóton de maior energia e comprimento de onda menor. A luz visível é apenas uma pequena faixa do espectro. Tecnologias associadas incluem comunicação por rádio, aquecimento por micro-ondas, sensores infravermelhos, fotocélulas, iluminação, radiografias e radioterapia. A radiação pode ser refletida, absorvida ou transmitida conforme o material e a frequência.
+
+### Emissão, transmissão, fotocélulas e radiografias
+
+Átomos e moléculas podem emitir ou absorver fótons em transições entre estados de energia. Um espectro de emissão apresenta frequências características dos elementos e funciona como uma assinatura do material. Fotocélulas convertem energia luminosa em sinal ou corrente elétrica; em dispositivos fotoelétricos, a frequência da luz precisa superar um limiar associado ao material para liberar elétrons.
+
+Raios X atravessam tecidos de modo diferente conforme densidade e composição, permitindo formar imagens radiográficas. A proteção depende de reduzir exposição, aumentar distância e usar blindagem adequada ao tipo de radiação. Monitores e telas, por sua vez, transformam sinais elétricos em emissão ou modulação de luz; não confunda emissão de luz com transmissão de luz ambiente.
+
+### Radioatividade e transformações nucleares
+
+Núcleos instáveis podem sofrer decaimento radioativo. Na emissão alfa, o núcleo perde dois prótons e dois nêutrons; na emissão beta, ocorre transformação nuclear com emissão de partícula beta; na emissão gama, o núcleo libera energia em forma de fóton, sem alterar número atômico ou número de massa. Em qualquer equação nuclear, conserve a soma dos números de massa e dos números atômicos.
+
+A meia-vida é o intervalo necessário para que metade dos núcleos radioativos de uma amostra decaia:
+
+`N(t) = N₀ · (1/2)^(t/T½)`
+
+Após duas meias-vidas resta um quarto da quantidade inicial; após três, um oitavo. A meia-vida não depende da quantidade inicial da amostra. Diferencie atividade (taxa de desintegrações) da quantidade de núcleos ainda não desintegrados.
+
 ## Exemplos autorais resolvidos ou comentados
 
 ### Exemplo 1 — escala termométrica

@@ -87,6 +87,63 @@ A divisão sintética (Briot–Ruffini) é prática quando o divisor é `x-r`: o
 
 Para `P(x)=x³-2x+5`, o resto da divisão por `x-2` é `P(2)=8-4+5=9`. Como o resto não é zero, `x-2` não é fator. Esse teste evita executar uma divisão completa desnecessária.
 
+## Complemento do programa oficial — matrizes, determinantes e números complexos
+
+### 6. Matrizes e determinantes
+
+Uma matriz é uma tabela retangular de elementos organizada em linhas e colunas. Uma matriz de ordem (m \times n) possui (m) linhas e (n) colunas. A igualdade entre matrizes exige mesma ordem e igualdade dos elementos correspondentes.
+
+- **Adição e subtração:** só são definidas entre matrizes da mesma ordem; operam-se elementos correspondentes.
+- **Multiplicação por escalar:** cada elemento é multiplicado pelo número real.
+- **Produto de matrizes:** se (A) tem ordem (m \times n) e (B) tem ordem (n \times p), o produto (AB) existe e tem ordem (m \times p). Cada elemento é obtido pelo produto escalar de uma linha de (A) por uma coluna de (B). Em geral, (AB \ne BA).
+- **Transposta:** troca linhas por colunas; se (A) é (m \times n), (A^T) é (n \times m).
+
+Para uma matriz quadrada de ordem 2,
+
+`det(A) = ad − bc`
+
+O determinante de ordem 3 pode ser calculado pela regra de Sarrus ou por expansão de cofatores. A regra de Sarrus vale apenas para ordem 3, não deve ser generalizada para matrizes maiores. Uma matriz quadrada é singular quando seu determinante é zero; nesse caso, não possui inversa.
+
+Em sistemas lineares, a matriz dos coeficientes organiza as relações entre incógnitas. Para um sistema quadrado, determinante não nulo garante solução única. A Regra de Cramer pode ser usada quando o determinante da matriz dos coeficientes é diferente de zero: cada incógnita é a razão entre o determinante obtido ao substituir sua coluna pelo vetor independente e o determinante principal.
+
+**Exemplo autoral.** Para (A=\begin{pmatrix}2&1\\3&4\end{pmatrix}), temos `\det A=2·4-1·3=5`. Como o resultado não é zero, a matriz é invertível e um sistema associado pode ter solução única.
+
+### 7. Números complexos e plano de Argand–Gauss
+
+Um número complexo tem forma algébrica (z=a+bi), em que (a,b\in\mathbb R) e (i^2=-1). A parte real é (a), e a parte imaginária é (b). A igualdade de dois complexos exige igualdade das duas partes.
+
+As potências de (i) repetem um ciclo de quatro: (i, -1, -i, 1). Para simplificar (i^n), divida o expoente por 4 e use o resto. O conjugado de (z=a+bi) é `\bar z=a-bi`; o produto (z\bar z=a^2+b^2) é real e não negativo.
+
+Adição e subtração operam partes reais e imaginárias separadamente. Na multiplicação, aplique a distributiva e substitua (i^2) por (-1). Para dividir por (c+di\), multiplique numerador e denominador pelo conjugado (c-di\), evitando deixar (i) no denominador.
+
+No plano de Argand–Gauss, o eixo horizontal representa a parte real e o vertical, a parte imaginária. O módulo é a distância à origem:
+
+`|z| = √(a² + b²)`
+
+O argumento é o ângulo medido a partir do eixo real positivo, respeitando o quadrante. Na forma trigonométrica,
+
+`z = r(cos θ + i sen θ), r = |z|`
+
+Na multiplicação de complexos em forma trigonométrica, multiplicam-se os módulos e somam-se os argumentos; na divisão, dividem-se os módulos e subtraem-se os argumentos, desde que o divisor seja não nulo.
+
+### 8. Equações polinomiais, multiplicidade e relações de Girard
+
+Um polinômio é uma soma finita de termos (a_kx^k), com expoentes inteiros não negativos. Seu grau é o maior expoente cujo coeficiente é diferente de zero. O valor numérico (P(c)) é obtido substituindo (x) por (c).
+
+O teorema do resto afirma que o resto da divisão de (P(x)) por (x-a) é (P(a)). Portanto, (a) é raiz se, e somente se, (P(a)=0), o que também significa que (x-a) é fator. O teorema da decomposição permite escrever um polinômio como produto de fatores lineares quando todas as raízes estão disponíveis no conjunto numérico considerado.
+
+O Teorema Fundamental da Álgebra garante que todo polinômio não constante de grau (n) possui exatamente (n) raízes complexas, contando multiplicidades. Se os coeficientes forem reais, raízes não reais aparecem em pares conjugados. Multiplicidade indica quantas vezes o mesmo fator linear aparece na decomposição.
+
+Para (P(x)=a_nx^n+\cdots+a_0), com (a_n\ne0), as relações de Girard conectam coeficientes e raízes. Para o segundo grau (ax^2+bx+c), se as raízes são (r_1,r_2):
+
+`r₁ + r₂ = −b/a; r₁r₂ = c/a`
+
+Para o terceiro grau (ax^3+bx^2+cx+d):
+
+`r₁ + r₂ + r₃ = −b/a; r₁r₂ + r₁r₃ + r₂r₃ = c/a; r₁r₂r₃ = −d/a`
+
+**Exemplo autoral.** Em (x^3-6x^2+11x-6=0), a soma das raízes deve ser 6, a soma dos produtos dois a dois deve ser 11 e o produto deve ser 6. Os valores (1,2,3) satisfazem simultaneamente essas relações. Elas verificam uma fatoração, mas não substituem a demonstração de que os valores são raízes.
+
 ## Fórmulas e regras de consulta rápida
 
 1. Distributiva: `a(b+c)=ab+ac`.

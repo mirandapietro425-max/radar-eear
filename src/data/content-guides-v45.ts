@@ -5,7 +5,8 @@ export const contentGuidesV45 = [
     "subject": "Física",
     "title": "Física: Cinemática",
     "guidePath": "/content/fisica/fis-cinematica.md",
-    "image": "/assets/content/fis-cinematica.jpg",
+    "image": "/assets/concepts/physics-flight.svg",
+    "imageAlt": "Aeronave em vista superior, trajetória e vetores de movimento",
     "questionCount": 15
   },
   {
@@ -23,7 +24,8 @@ export const contentGuidesV45 = [
     "subject": "Física",
     "title": "Física: Eletricidade e magnetismo",
     "guidePath": "/content/fisica/fis-eletrica.md",
-    "image": "/assets/content/fis-eletrica.jpg",
+    "image": "/assets/concepts/physics-electric.svg",
+    "imageAlt": "Linhas de campo elétrico e circuito resistivo esquemático",
     "questionCount": 15
   },
   {
@@ -95,7 +97,8 @@ export const contentGuidesV45 = [
     "subject": "Inglês",
     "title": "Inglês: Reading",
     "guidePath": "/content/ingles/en-reading.md",
-    "image": "/assets/content/en-reading.jpg",
+    "image": "/assets/concepts/english-reading.svg",
+    "imageAlt": "Texto técnico em inglês destacado por ideia principal, evidência e inferência",
     "questionCount": 15
   },
   {
@@ -131,7 +134,8 @@ export const contentGuidesV45 = [
     "subject": "Matemática",
     "title": "Matemática: Álgebra",
     "guidePath": "/content/matematica/mat-algebra.md",
-    "image": "/assets/content/mat-algebra.jpg",
+    "image": "/assets/concepts/math-complex-plane.svg",
+    "imageAlt": "Plano de Argand-Gauss com número complexo, conjugado, módulo e argumento",
     "questionCount": 15
   },
   {
@@ -158,7 +162,8 @@ export const contentGuidesV45 = [
     "subject": "Matemática",
     "title": "Matemática: Progressões e funções",
     "guidePath": "/content/matematica/mat-progressions.md",
-    "image": "/assets/content/mat-progressions.jpg",
+    "image": "/assets/concepts/math-functions.svg",
+    "imageAlt": "Gráficos cartesianos de funções afim, quadrática e exponencial",
     "questionCount": 15
   },
   {
@@ -248,7 +253,8 @@ export const contentGuidesV45 = [
     "subject": "Português",
     "title": "Português: Sintaxe",
     "guidePath": "/content/portugues/pt-sintaxe.md",
-    "image": "/assets/content/pt-sintaxe.jpg",
+    "image": "/assets/concepts/portuguese-syntax.svg",
+    "imageAlt": "Frase de exemplo segmentada em sujeito, verbo, objeto e adjunto",
     "questionCount": 15
   }
 ] as const;

@@ -47,6 +47,8 @@ Um arco de comprimento igual ao raio subtende 1 radiano. Portanto, \(180^\circ=\
 
 No círculo unitário, o eixo horizontal fornece o cosseno e o vertical fornece o seno. Os sinais seguem os quadrantes: I: seno e cosseno positivos; II: seno positivo e cosseno negativo; III: ambos negativos; IV: seno negativo e cosseno positivo. A tangente tem o sinal do quociente e não é definida nos pontos em que o cosseno zera.
 
+![No círculo unitário, a coordenada horizontal é cos θ e a vertical é sen θ.](/assets/concepts/math-unit-circle.svg)
+
 ### 3. Identidades e simetrias
 
 A identidade fundamental é

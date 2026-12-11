@@ -93,6 +93,16 @@ A **ênclise** (pronome depois do verbo) é a colocação tradicional em início
 
 A **mesóclise** (pronome no interior do verbo) aparece, em registro muito formal, com futuro do presente ou futuro do pretérito quando não há palavra atrativa: “Entregar-lhe-ei o documento”; “Convidar-me-iam para a reunião.” Se houver atrator, a próclise prevalece: “Não lhe entregarei o documento.” Nunca escolha a posição apenas pelo som: procure primeiro um atrator e observe o tempo verbal.
 
+## Complemento do programa oficial — orações reduzidas
+
+Orações subordinadas reduzidas não apresentam conjunção subordinativa ou pronome relativo introdutor e têm o verbo em uma forma nominal: infinitivo, gerúndio ou particípio. A classificação depende da relação sintática e semântica que a oração estabelece no período, não apenas da forma verbal.
+
+- **Reduzida de infinitivo:** *Ao terminar a revisão, o candidato conferiu os cálculos.* A oração destacada equivale a uma construção desenvolvida temporal: *Quando terminou a revisão...*
+- **Reduzida de gerúndio:** *Estudando com regularidade, ela consolidou o conteúdo.* A relação pode ser causal, temporal ou condicional conforme o contexto.
+- **Reduzida de particípio:** *Concluída a etapa, a equipe divulgou o resultado.* A forma participial pode expressar circunstância temporal ou condição.
+
+Para analisar, localize a forma nominal, identifique o verbo ao qual a oração se relaciona, teste uma versão desenvolvida sem alterar o sentido e determine a função da oração. Não conclua que toda oração com gerúndio é adverbial de modo: a relação depende do contexto.
+
 ## Exemplos autorais resolvidos ou comentados
 
 ### Exemplo 1 — sujeito e predicação
