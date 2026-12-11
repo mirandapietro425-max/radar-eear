@@ -2,14 +2,15 @@
 
 **Escopo e cautela.** Este relatório é uma calibração qualitativa para autoria de questões similares. Resume temas, comandos, raciocínios e distratores em palavras próprias; não reproduz enunciados, alternativas ou soluções de provas. “Recorrente” significa compatível com o programa oficial e com a leitura de acervos públicos, não uma contagem estatística auditada de itens. Quando não há confirmação específica por item, a observação é marcada como orientação geral.
 
-## 1. Padrão de prova e edital
+## 1. Edição de referência, programa oficial e formato
 
-- **Edital de referência.** O edital oficial mais recente localizado foi o **IE EA CFS 1/2027**, disponibilizado pela FAB em 13/02/2026: [edital oficial em PDF](https://www.fab.mil.br/cabine/concursos/IE%20EA%20CFS%201%202027_11_02_2026.pdf) [1]. Não foi localizado, na pesquisa, edital oficial posterior do CFS.
-- **Prova escrita.** O padrão reportado para o CFS é uma prova objetiva de **96 questões**, quatro alternativas, com **24 questões por disciplina** (Português, Inglês, Matemática e Física) e **4h20** de duração; não há redação. A distribuição e o tempo são corroborados por fonte institucional de preparação e por divulgação da correção do CFS 1/2026 [5] [8].
-- **Inglês por opção.** Para as especialidades aeronavegantes/não aeronavegantes, o nível é básico; para Controle de Tráfego Aéreo (BCT), intermediário [5] [8]. A diferença deve orientar o banco de questões: leitura e gramática mais direta no básico; no intermediário, discurso, conectores e estruturas compostas podem exigir mais integração.
-- **Escolaridade e nível.** A FAB descreve o CFS como formação de nível médio, em quatro semestres, com instruções nos campos geral, militar e técnico-especializado [2] [3]. Portanto, a referência pedagógica é o ensino médio, com aplicação de conceitos e leitura de dados, não uma prova universitária.
-- **Programa oficial.** O Anexo III do edital [1] é a fonte primária para o conteúdo. A listagem institucional consultada organiza Português em textos, fonologia, morfologia, classes, pontuação, sintaxe, concordância, regência/crase/colocação, discurso e figuras; Inglês em compreensão, classes, determinantes, verbos/tempos, voz passiva, phrasal verbs, tags, discurso e marcadores; Matemática em funções, equações, sequências, geometria, trigonometria, matrizes, combinatória/probabilidade, estatística, complexos e polinômios; Física em fundamentos, cinemática, dinâmica, estática, fluidos, termologia, gravitação, eletricidade, magnetismo, ondas e óptica [6].
-- **Leitura do estilo.** O acervo oficial de provas/gabaritos mostra séries de modelos e códigos de prova ao longo de vários concursos [4]. Acervos institucionais recomendam observar comandos, aplicação, análise e tempo, mas não substituem o edital [7] [9]. As inferências abaixo combinam essas fontes e permanecem deliberadamente não literais.
+- **Edição de referência.** O material foi alinhado ao **IE EA CFS 2/2027**, aprovado pela Portaria DIRENS/1DCR nº 1.068, de 13/05/2026, e disponibilizado no portal oficial da EEAR. A prova escrita foi realizada em **22/11/2026**. Acompanhar comunicados e resultados no [portal oficial do exame](https://ingresso.eear.fab.mil.br/SOO/home/processa_home.php?pagina=1&sigla_conc=CFS+2+2027).
+- **Anexo correto.** O conteúdo programático das quatro disciplinas consta no **Anexo IV** das Instruções Específicas do CFS 2/2027. O Anexo IV lista especialidades; não deve ser citado como fonte do programa de matérias.
+- **Alteração posterior.** A Portaria DIRENS/1DCR nº 1.117, de 18/11/2026, foi publicada no registro do CENDOC em 26/11/2026. Ela altera disposições documentais e de inspeção e apresenta calendário atualizado. Não substitui o conteúdo programático do Anexo IV. A visualização HTML do CENDOC apresenta divergência entre o anexo citado no artigo e o título do anexo reproduzido; para validade jurídica, o BCA prevalece.
+- **Formato da prova.** O edital define questões objetivas com quatro alternativas e uma única resposta correta. A prova compreende Português, Inglês, Matemática e Física. Para a Opção 1, Inglês é de nível básico; para a Opção 2 (BCT), Inglês é de nível intermediário. A distribuição histórica de 24 questões por disciplina e duração de 4h20 é apresentada como padrão de referência de ciclos anteriores, não como contagem estatística independente desta edição.
+- **Escolaridade e nível.** O CFS é formação de nível médio. Os materiais do RADAR devem exigir aplicação, leitura de dados, interpretação e raciocínio compatíveis com o programa, evitando aprofundamento universitário sem justificativa.
+- **Cobertura editorial.** A matriz de temas foi confrontada com os itens 1.1 a 5.8 do Anexo IV. Os complementos desta versão dão tratamento explícito a tópicos antes pouco desenvolvidos: matrizes/determinantes, números complexos e Girard; Lei de Hooke, impulso, colisões e torque; capacitores, Gauss, medidores, transformadores; interferência, difração, Huygens, MHS e tubos sonoros; matéria e radiação; question tags, tag answers, modos verbais e afixos. A cobertura é editorial e não constitui certificação oficial nem medição de incidência.
+- **Leitura do estilo.** A análise de provas públicas serve para calibrar comandos, aplicação, interpretação de esquemas e distratores. Ela não autoriza copiar questões protegidas. As observações por subtema abaixo continuam qualitativas; não há percentuais de recorrência auditados para cada tópico.
 
 ## 2. Por conteúdo
 
@@ -95,7 +96,7 @@
 - **Subtemas:** discurso direto/indireto; backshift; pronomes e advérbios de tempo; question tags; gerúndio/infinitivo; período composto [1] [6].
 - **Enunciado típico:** escolher transformação equivalente, completar relato ou reconhecer a relação entre fala original e reportada; tende a ser mais pertinente ao nível BCT/intermediário [5].
 - **Armadilhas/distratores:** esquecer mudança de pessoa, tempo ou expressão temporal; errar a polaridade da tag, a ordem indireta ou a seleção gerund/infinitive.
-- **Raciocínio:** análise/aplicação integrada. Sem evidência pública específica para “advanced usage” como bloco; trate os itens como orientação geral dentro do Anexo III.
+- **Raciocínio:** análise/aplicação integrada. Sem evidência pública específica para “advanced usage” como bloco; trate os itens como orientação geral dentro do Anexo IV.
 
 ### mat-algebra — Álgebra
 - **Subtemas:** equações/inequações e sistemas; polinômios; números complexos; matrizes e determinantes; modelagem algébrica [1] [6].
@@ -161,7 +162,7 @@
 - **Subtemas:** densidade e pressão; hidrostática; Pascal; empuxo/Arquimedes; vazão, continuidade e, quando previsto, Bernoulli [1] [6].
 - **Enunciado típico:** vasos comunicantes, prensa, corpo imerso ou escoamento para determinar pressão, força, volume deslocado ou velocidade.
 - **Armadilhas/distratores:** misturar pressão absoluta e manométrica; usar massa específica errada ou confundir área de seção com volume/vazão.
-- **Raciocínio:** aplicação/análise de conservação e equilíbrio. A presença relativa de Bernoulli não foi confirmada publicamente; marque-o como orientação geral e confira o Anexo III aplicável.
+- **Raciocínio:** aplicação/análise de conservação e equilíbrio. A presença relativa de Bernoulli não foi confirmada publicamente; marque-o como orientação geral e confira o Anexo IV aplicável.
 
 ### fis-termica — Calor e termodinâmica
 - **Subtemas:** escalas e dilatação; calor sensível/latente; mudanças de fase; calorimetria; gases e princípios básicos da termodinâmica [1] [6].
@@ -183,13 +184,12 @@
 
 ## 3. Fontes
 
-1. **Oficial — FAB, IE EA CFS 1/2027 (edital, PDF):** https://www.fab.mil.br/cabine/concursos/IE%20EA%20CFS%201%202027_11_02_2026.pdf — sustenta o edital mais recente localizado, regras das provas escritas e o Anexo III do conteúdo programático.
-2. **Oficial — FAB, Processo seletivo para ingresso na EEAR:** https://www.fab.mil.br/admissao/militares-de-carreira/eear/ — sustenta duração, escolaridade, finalidade e organização geral do CFS.
-3. **Oficial — EEAR, Curso de Formação de Sargentos:** https://www2.fab.mil.br/eear/index.php/2015-06-02-14-12-40?view=article&layout=edit&id=147 — sustenta quatro semestres, regime de internato e campos de formação.
-4. **Oficial — EEAR, Provas anteriores/gabaritos:** https://ingresso.eear.fab.mil.br/SOO/home/provas_anteriores.php?sigla_conc=%25 — sustenta a existência do acervo público por concursos, códigos e anos, útil para observar modelos sem redistribuir cadernos.
-5. **Institucional — Eixo Expert, Como é a prova da EEAR:** https://eixoexpert.com/como-e-a-prova-da-eear/ — corrobora 96 questões, quatro alternativas, 24 por disciplina, 4h20, nível médio e níveis de Inglês.
-6. **Institucional — Eixo Expert, Conteúdo programático EEAR:** https://eixoexpert.com/conteudo-programatico-da-eear/ — organiza, em linguagem de preparação, os tópicos de Português, Inglês, Matemática e Física do edital.
-7. **Institucional — Eixo Expert, Provas anteriores:** https://eixoexpert.com/eear-provas-anteriores/ — sustenta a observação de que acervos permitem calibrar comandos, aplicação/análise e gestão de tempo; usado apenas como apoio metodológico.
-8. **Institucional — Estratégia Militares, Gabarito EEAR 2026.1:** https://militares.estrategia.com/portal/eventos/gabarito-eear-2026-1-confira-a-correcao-ao-vivo/ — corrobora prova objetiva de 96 questões, 4h20, modelos de prova e diferença de nível de Inglês para BCT.
-9. **Institucional — Cursos Azambuja, Provas e gabaritos EEAR:** https://www.cursosazambuja.com.br/provas-e-gabaritos-cursos-azambuja/325/escola-de-especialistas-de-aeronautica-eear — confirma a existência de acervo organizado por ciclos/anos; não foi usado para copiar itens.
-10. **Institucional — UniPre, Concurso EEAR 2026.1:** https://cursounipre.com.br/concurso-eear-2026-1-edital-vagas-e-inscricoes/ — apoio secundário para disciplinas, duração e etapas do ciclo 2026.1; prevalece o edital oficial em caso de divergência.
+1. **Oficial — EEAR, IE EA CFS 2/2027 (PDF):** https://ingresso.eear.fab.mil.br/SOO/editais/CFS%202%202027/ie_21%2005%202026%2014%2012%2022.pdf — fonte primária do processo e do Anexo IV (conteúdo programático).
+2. **Oficial — CENDOC/SISLAER, Portaria DIRENS/1DCR nº 1.117, de 18/11/2026:** https://www.sislaer.fab.mil.br/TerminalWebCENDOC/VisualizadorHtml?codigoArquivo=51259&tipoMidia=0 — alteração documental e calendário consultado; conferir publicação no BCA.
+3. **Oficial — Portal de ingresso EEAR, CFS 2/2027:** https://ingresso.eear.fab.mil.br/SOO/home/processa_home.php?pagina=1&sigla_conc=CFS+2+2027 — status, provas, gabaritos e comunicados da edição.
+4. **Oficial — FAB, Processo seletivo para ingresso na EEAR:** https://www.fab.mil.br/admissao/militares-de-carreira/eear/ — informações institucionais gerais sobre o CFS.
+5. **Oficial — EEAR, Provas anteriores/gabaritos:** https://ingresso.eear.fab.mil.br/SOO/home/provas_anteriores.php?sigla_conc=%25 — acervo público usado para observar modelos e comandos; não redistribuir cadernos protegidos.
+6. **Institucional — Eixo Expert, Como é a prova da EEAR:** https://eixoexpert.com/como-e-a-prova-da-eear/ — referência secundária para contexto histórico de formato, tempo e organização; o edital oficial prevalece.
+7. **Institucional — Eixo Expert, Conteúdo programático EEAR:** https://eixoexpert.com/conteudo-programatico-da-eear/ — organização secundária dos tópicos; usar apenas para navegação e comparação, não como fonte normativa.
+8. **Institucional — Estratégia Militares, Gabarito EEAR 2026.1:** https://militares.estrategia.com/portal/eventos/gabarito-eear-2026-1-confira-a-correcao-ao-vivo/ — apoio secundário para contexto de prova e calibração de linguagem.
+
