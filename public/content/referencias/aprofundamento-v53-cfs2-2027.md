@@ -12,7 +12,7 @@ O Anexo IV das Instruções Específicas separa os conteúdos de Inglês por op�
 
 A V53 marca cada questão de Inglês com um escopo técnico próprio: \`english-basic\` ou \`english-intermediate\`. Isso permite que o estudante selecione o programa correspondente. A classificação “intermediária” ou “avançada” que aparece no cartão da questão é uma graduação didática interna e não substitui o nível oficial de Inglês definido no edital.
 
-Quando a prática estiver filtrada por nível, o sistema mantém os itens gerais anteriores, sem escopo específico, e acrescenta somente os itens V53 compatíveis com a opção selecionada. “Todos os níveis” é um modo de exploração, não uma terceira opção de prova.
+Quando a prática estiver filtrada por Opção 1 ou Opção 2/BCT, o sistema mostra somente questões que tenham sido explicitamente classificadas naquele escopo. O banco anterior tem itens de Inglês sem classificação oficial segura; eles permanecem em “Todos os níveis”, junto com os itens das duas opções. “Todos os níveis” é um modo de exploração, não uma terceira opção de prova.
 
 Fonte normativa: [Instruções Específicas CFS 2/2027 — Anexo IV](https://ingresso.eear.fab.mil.br/SOO/editais/CFS%202%202027/ie_21%2005%202026%2014%2012%2022.pdf?concurso=CFS+2+2027). Consulte também o [portal oficial EEAR](https://ingresso.eear.fab.mil.br/SOO/home/processa_home.php?pagina=1&sigla_conc=CFS+2+2027) para retificações e resultados atualizados.
 
