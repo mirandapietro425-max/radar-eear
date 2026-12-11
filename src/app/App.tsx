@@ -982,7 +982,7 @@ function KnowledgeAreaPage({kind,state,update}:{kind:'science'|'prehistory'|'cul
 function V25PageHeroSafe({cfg}:{cfg:{title:string;kicker:string;img:string;desc:string}}){return <section className="v25-hero surface"><div className="v25-hero-copy"><div className="eyebrow accent-text">{cfg.kicker}</div><h1>{cfg.title}</h1><p>{cfg.desc}</p></div><EntityMedia src={cfg.img} alt={cfg.title} className="v25-hero-media" caption="Imagem editorial do Radar" source="Radar EEAR" license="Autoral do projeto"/></section>}
 
 function formatGuideMath(source:string){
-  let value=source.replace(/\\\\/g,' ; ').replace(/&/g,' ');
+  let value=source.replace(/\\\\/g,' ; ').replace(/\\&/g,'&');
   value=value.replace(/\\left|\\right/g,'').replace(/\\,/g,' ').replace(/\\;/g,' ').replace(/\\!/g,'');
   value=value.replace(/\\begin\{pmatrix\}|\\begin\{bmatrix\}/g,'[').replace(/\\end\{pmatrix\}|\\end\{bmatrix\}/g,']');
   value=value.replace(/\\begin\{cases\}/g,'{').replace(/\\end\{cases\}/g,'}');
