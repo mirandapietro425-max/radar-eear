@@ -49,6 +49,8 @@ em que `n` é o índice de refração, `i` o ângulo no primeiro meio e `r` no s
 
 Quando a luz vai de um meio mais refringente para outro menos refringente, pode haver **reflexão interna total**. Ela exige incidência acima do ângulo crítico, definido por `sen θ_c = n_2/n_1` (`n_1 > n_2`), além da direção correta da passagem.
 
+![Diagramas de reflexão, refração e convergência em lente delgada.](/assets/concepts/physics-optics-rays.svg)
+
 ### 4. Espelhos
 
 No espelho plano, a imagem é virtual, direita, do mesmo tamanho e simétrica: fica à mesma distância atrás do espelho que o objeto está à frente. A distância objeto-imagem é o dobro da distância do objeto ao plano refletor.
