@@ -69,7 +69,7 @@ export function recommendNext(args:{events:LearningEvent[]; reviews:Record<strin
   const resumeTime=resume?validTimestamp(resume.last_activity_at||resume.started_at):0;
   const resumeAgeDays=resumeTime?(nowMs-resumeTime)/86400000:Infinity;
   const resumeRoute=String(resume?.route||'').trim();
-  const safeResumeRoute=resumeRoute.startsWith('/')&&!resumeRoute.startsWith('//')&&!/^https?:/i.test(resumeRoute)&&!/[\\r\\n]/.test(resumeRoute);
+  const safeResumeRoute=resumeRoute.startsWith('/')&&!resumeRoute.startsWith('//')&&!/^https?:/i.test(resumeRoute)&&!/[\r\n]/.test(resumeRoute);
   const resumable=Boolean(
     resume&&['started','active','paused'].includes(resume.status)&&
     resumeAgeDays<=30&&safeResumeRoute
@@ -104,7 +104,7 @@ export function recommendNext(args:{events:LearningEvent[]; reviews:Record<strin
     const doubt=e.meta?.marked_doubt===true;
     // Erro tem maior peso; dúvida e baixa confiança antecipam uma revisão sem
     // transformar uma única resposta correta e insegura em diagnóstico definitivo.
-    const signal=Math.min(1.5,(correct?0:1)+(doubt?.4:0)+(confidence===1?.45:confidence===2?.2:0));
+    const signal=Math.min(1.5,(correct?0:1)+(doubt ? 0.4 : 0)+(confidence===1 ? 0.45 : confidence===2 ? 0.2 : 0));
     x.total++;
     if(!correct)x.wrong++;
     x.risk+=signal;
@@ -117,7 +117,7 @@ export function recommendNext(args:{events:LearningEvent[]; reviews:Record<strin
     candidateMap.set(key,x);
   }
 
-  const normalize=(value:string)=>String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim();
+  const normalize=(value:string)=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
   const preferences=(args.preferredSubjects||[]).map(normalize);
   const currentSubject=normalize(args.currentSubject||'');
   const candidates=[...candidateMap.values()].filter(x=>{
@@ -131,11 +131,11 @@ export function recommendNext(args:{events:LearningEvent[]; reviews:Record<strin
     const recentRisk=x.recentTotal?x.recentRisk/x.recentTotal:0;
     const ageDays=Math.max(0,(nowMs-x.last)/86400000);
     const recency=Math.max(0,1-ageDays/14);
-    const preference=preferences.includes(normalize(x.subject))||preferences.includes(normalize(x.subject).replace(/\\s+/g,''))?1:0;
+    const preference=preferences.includes(normalize(x.subject))||preferences.includes(normalize(x.subject).replace(/\s+/g,''))?1:0;
     const examRaw=Number(args.examRelevance?.[x.topic]??.5);
     const exam=Math.max(0,Math.min(1,Number.isFinite(examRaw)?examRaw:.5));
     const timeFit=Math.min(1,availableMinutes/20);
-    const repetitionPenalty=currentSubject&&currentSubject===normalize(x.subject)?.1:0;
+    const repetitionPenalty=currentSubject&&currentSubject===normalize(x.subject) ? 0.1 : 0;
     const score=(meanRisk*(.65+.35*recency))+(recentRisk*.8)+(recency*.2)+(exam*.25)+(preference*.15)+(timeFit*.15)-repetitionPenalty;
     return {...x,meanRisk,recentRisk,score};
   }).sort((a,b)=>b.score-a.score||b.last-a.last)[0];
@@ -153,13 +153,13 @@ export function recommendNext(args:{events:LearningEvent[]; reviews:Record<strin
 
   const preferred=(args.preferredSubjects||[])[0];
   if(preferred&&studiedToday<Math.min(goalMinutes,20)){
-    const slug=normalize(preferred).replace(/\\s+/g,'-');
+    const slug=normalize(preferred).replace(/\s+/g,'-');
     return {type:'lesson',reason:'daily_goal_fit',title:`Começar ${preferred}`,detail:`Ainda há espaço na meta diária e essa matéria está entre suas preferidas.`,href:`/estudar/${slug}`,score:.6};
   }
   if(sessions.length===0&&attempts.length===0){
     const minutes=Math.max(5,Math.min(availableMinutes||goalMinutes,goalMinutes));
     const starter=preferred||'Matemática';
-    const slug=normalize(starter).replace(/\\s+/g,'-');
+    const slug=normalize(starter).replace(/\s+/g,'-');
     return {type:'lesson',reason:'first_session',title:`Começar ${starter}`,detail:`Primeiro bloco de ${minutes} min para gerar seus primeiros dados reais.`,href:`/estudar/${slug}`,score:.55};
   }
   return {type:'lesson',reason:'coverage',title:'Abrir uma nova frente',detail:'Escolha um tópico ainda não estudado para ampliar a cobertura do ciclo.',href:'/ciclo',score:.45};
