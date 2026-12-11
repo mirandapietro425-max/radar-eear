@@ -171,3 +171,12 @@
 .ps-photo-grid figcaption button{display:grid;place-items:center;width:25px;height:25px;border:1px solid rgba(153,178,195,.16);border-radius:8px;background:#0a1721;color:#a8bdc8}
 .ps-error{margin:0;color:#f19b91;font-size:10px}
 @media(max-width:640px){.ps-timer{grid-template-columns:1fr}.ps-timer-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ps-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.ps-photo-grid img{height:88px}}
+
+
+/* December reading cards have a separate explicit action for every chapter. */
+.ps-page .ps-plan-day{grid-template-columns:18px 1fr}
+.ps-page .ps-plan-check{display:grid;grid-column:1/-1;grid-template-columns:18px 1fr;gap:4px 8px;align-content:start}
+.ps-page .ps-plan-check input{grid-row:1/4;align-self:start}
+.ps-page .ps-plan-open{display:flex;grid-column:2;gap:5px;flex-wrap:wrap;margin-top:5px}
+.ps-page .ps-plan-open a{display:inline-flex;align-items:center;padding:5px 7px;border:1px solid rgba(233,196,106,.24);border-radius:7px;color:#e5ce8b;font-size:9px}
+.ps-page .ps-plan-open a:hover{background:rgba(233,196,106,.1);border-color:rgba(233,196,106,.55)}
