@@ -75,6 +75,66 @@ const SOURCES = Object.freeze([
     provenance: 'Site oficial The Chosen; consultado em 2026-12-10.',
     note: 'Usar para conferir títulos, temporadas e disponibilidade. Não copiar roteiros, legendas ou diálogos; separar sempre a dramatização do texto bíblico.'
   },
+  {
+    id: 'eear:cfs2-2027:official',
+    name: 'EEAR/FAB · portal oficial do CFS 2/2027',
+    url: 'https://ingresso.eear.fab.mil.br/SOO/home/processa_home.php?pagina=1&sigla_conc=CFS+2+2027',
+    subjects: ['EEAR', 'CFS 2/2027', 'Português', 'Inglês', 'Matemática', 'Física', 'gabaritos oficiais', 'fichas de questionamento'],
+    terms: ['eear', 'cfs 2 2027', 'gabarito oficial', 'ficha de questionamento', 'prova codigo 61', 'prova codigo 88', 'anexo iv'],
+    access: 'consulta pública ao portal oficial',
+    provenance: 'Portal oficial de ingresso EEAR/FAB; verificação em 2026-12-11. A página listava, em 2026-12-10, gabaritos oficiais para códigos 61, 63, 65, 80, 84 e 88 e análises das fichas de questionamento das quatro disciplinas.',
+    note: 'Fonte primária para conferir editais, provas, gabaritos finais, análises das fichas e retificações. O RADAR direciona o estudante ao portal; não presume autorização para republicar provas ou questões integrais.'
+  },
+  {
+    id: 'eear:cfs2-2027:code61-provisional',
+    name: 'EEAR/FAB · prova e gabarito provisório CFS 2/2027 — código 61',
+    url: 'https://ingresso.eear.fab.mil.br/SOO/escolaridade/CFS%202%202027/prova_cfs%202%202027_cod_61_24%2011%202026%2009%2021%2025.pdf?concurso=CFS+2+2027',
+    subjects: ['EEAR', 'CFS 2/2027', 'código 61', 'prova oficial', 'gabarito provisório'],
+    terms: ['codigo 61', 'caderno codigo 61', 'prova eear codigo 61'],
+    access: 'PDF oficial disponibilizado para consulta',
+    provenance: 'Documento oficial EEAR/FAB publicado em 2026-11-24; link conferido em 2026-12-11.',
+    note: 'Link direto para consulta da prova e do gabarito provisório. Para decisões finais, confira o gabarito oficial mais recente no portal do concurso.'
+  },
+  {
+    id: 'eear:cfs2-2027:code88-provisional',
+    name: 'EEAR/FAB · prova e gabarito provisório CFS 2/2027 — código 88',
+    url: 'https://ingresso.eear.fab.mil.br/SOO/escolaridade/CFS%202%202027/prova_cfs%202%202027_cod_88_24%2011%202026%2009%2022%2048.pdf?concurso=CFS+2+2027',
+    subjects: ['EEAR', 'CFS 2/2027', 'código 88', 'BCT', 'prova oficial', 'gabarito provisório'],
+    terms: ['codigo 88', 'caderno codigo 88', 'prova eear codigo 88'],
+    access: 'PDF oficial disponibilizado para consulta',
+    provenance: 'Documento oficial EEAR/FAB publicado em 2026-11-24; link conferido em 2026-12-11.',
+    note: 'Link direto para consulta da prova e do gabarito provisório. Para decisões finais, confira o gabarito oficial mais recente no portal do concurso.'
+  },
+  {
+    id: 'openstax:exercises',
+    name: 'OpenStax · Exercises e direitos por questão',
+    url: 'https://exercises.openstax.org/copyright',
+    subjects: ['Física', 'Matemática', 'exercícios', 'recursos educacionais abertos'],
+    terms: ['openstax', 'openstax exercises', 'physics exercises', 'mathematics exercises'],
+    access: 'consulta pública; licença de cada exercício deve ser verificada individualmente',
+    provenance: 'Página oficial de direitos do OpenStax Exercises; revisão em 2026-12-11.',
+    note: 'A página alerta que os itens podem ter condições diferentes. Os livros OpenStax são em geral CC BY-NC-SA; isso não autoriza presumir uso comercial em site com anúncios. O RADAR mantém link externo e cria itens próprios até validar licença por exercício.'
+  },
+  {
+    id: 'numbas:mathcentre',
+    name: 'Numbas / mathcentre · banco de questões',
+    url: 'https://numbas.mathcentre.ac.uk/',
+    subjects: ['Matemática', 'questões interativas', 'banco de exercícios'],
+    terms: ['numbas', 'mathcentre', 'mathematical questions', 'interactive maths'],
+    access: 'questões públicas; licença definida por recurso',
+    provenance: 'Banco público Numbas e documentação oficial de licenciamento; revisão em 2026-12-11.',
+    note: 'A licença é definida por recurso/questão. Reutilize apenas itens individualmente identificados como compatíveis com a finalidade, por exemplo CC BY com atribuição; não trate o catálogo inteiro como se tivesse uma licença uniforme.'
+  },
+  {
+    id: 'oer:commons:catalog',
+    name: 'OER Commons · catálogo de recursos educacionais abertos',
+    url: 'https://www.oercommons.org/',
+    subjects: ['recursos educacionais abertos', 'Matemática', 'Física', 'Língua Portuguesa', 'Inglês'],
+    terms: ['oer commons', 'oer', 'open educational resources', 'recursos educacionais abertos'],
+    access: 'catálogo público; termos e licença variam por recurso',
+    provenance: 'Portal OER Commons; revisão em 2026-12-11.',
+    note: 'Use para descobrir recursos, mas confira autoria, licença, versão e permissões na ficha de cada item antes de copiar, adaptar ou republicar.'
+  },
 ]);
 
 function normalize(value) {
