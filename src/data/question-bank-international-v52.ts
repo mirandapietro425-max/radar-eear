@@ -378,7 +378,19 @@ const physicsV52: V52Spec[] = [
     'Its internal energy remains constant, and the gas absorbs heat equal to the work it performs.',
     'Its temperature decreases while its internal energy remains constant.',
     'The gas performs no work because the temperature is constant.'
-  ],1,'For an ideal gas, internal energy depends only on temperature. In an isothermal process ΔU=0; by the first law, the absorbed heat equals the work done by the gas (Q=W, using the convention ΔU=Q−W).','avançada','interpret the first law for an isothermal ideal-gas process','Assume that constant temperature means zero work or zero heat transfer.','Use ΔU=0 for an ideal gas at constant temperature and then apply the first law with an explicit sign convention.']]
+  ],1,'For an ideal gas, internal energy depends only on temperature. In an isothermal process ΔU=0; by the first law, the absorbed heat equals the work done by the gas (Q=W, using the convention ΔU=Q−W).','avançada','interpret the first law for an isothermal ideal-gas process','Assume that constant temperature means zero work or zero heat transfer.','Use ΔU=0 for an ideal gas at constant temperature and then apply the first law with an explicit sign convention.'],
+  ['fis-ondas','Física','Ondas e óptica','beat frequency from two close sound frequencies','Two tuning forks produce frequencies of 256 Hz and 260 Hz at the same time. What is the beat frequency?',[
+    '2 Hz',
+    '4 Hz',
+    '256 Hz',
+    '516 Hz'
+  ],1,'The beat frequency is the absolute difference between the two frequencies: f_b=|260−256|=4 Hz. This is the rate of the loudness variation, not the sum or average of the frequencies.','intermediária','calculate beat frequency from two nearby sound frequencies','Add the two frequencies or confuse the beat rate with the carrier frequency.','Use the absolute difference f_b=|f₁−f₂|.'],
+  ['fis-ondas','Física','Ondas e óptica','critical angle for total internal reflection','Light travels from glass with refractive index 1.5 into air with refractive index 1.0. What is the approximate critical angle measured inside the glass? Use sin(θc)=n₂/n₁.',[
+    '30.0°',
+    '41.8°',
+    '48.2°',
+    '60.0°'
+  ],1,'For a glass-to-air transition, sin(θc)=1.0/1.5=2/3. Therefore θc=arcsin(2/3)≈41.8°. Total internal reflection occurs for incidence angles greater than this critical angle.','avançada','calculate the critical angle for total internal reflection','Reverse the refractive-index ratio or use the critical angle when light travels toward a higher-index medium.','Place the higher index in the denominator and calculate arcsin(n_lower/n_higher).']]
 ;
 
 export const internationalQuestionsV52 = [
