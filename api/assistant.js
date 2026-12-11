@@ -19,7 +19,7 @@ function safePath(value) {
 const KNOWLEDGE_SOURCE_HOSTS = new Set([
   'pt.wikipedia.org','pt.wikibooks.org','pluralism.org','quranenc.com',
   'watch.thechosen.tv','support.thechosen.tv','pt.khanacademy.org',
-  'www.gutenberg.org','developers.sefaria.org'
+  'www.gutenberg.org','developers.sefaria.org','www.sed.sc.gov.br','ambiente.educacao.ba.gov.br'
 ]);
 
 function safeKnowledgeUrl(value) {
