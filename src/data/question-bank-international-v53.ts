@@ -261,7 +261,7 @@ const mathematicsV53: V53Spec[] = [
     '64',
     '96',
     '192'
-  ],2,'The general term is aₙ=a₁·qⁿ⁻¹. Therefore a₆=3·2⁵=3·32=96.','avançada','calculate a specified term of a geometric progression','Use five multiplications but forget the initial term, or use n rather than n−1 as the exponent.','Count the number of ratio multiplications between the first term and the requested term.']],
+  ],2,'The general term is aₙ=a₁·qⁿ⁻¹. Therefore a₆=3·2⁵=3·32=96.','avançada','calculate a specified term of a geometric progression','Use five multiplications but forget the initial term, or use n rather than n−1 as the exponent.','Count the number of ratio multiplications between the first term and the requested term.'],
 
   ['mat-spatial','Matemática','Geometria espacial','Euler relation for a convex polyhedron','A convex polyhedron has 6 vertices and 8 faces. How many edges does it have?',[
     '10',
@@ -274,7 +274,7 @@ const mathematicsV53: V53Spec[] = [
     '18π cm³',
     '27π cm³',
     '36π cm³'
-  ],1,'The volume of a hemisphere is half the volume of a sphere: V=(1/2)(4/3·π·3³)=18π cm³.','avançada','calculate the volume of a hemisphere from its radius','Use the full sphere volume or the surface area formula instead of the volume formula.','Calculate the sphere volume first, then divide by two.']],
+  ],1,'The volume of a hemisphere is half the volume of a sphere: V=(1/2)(4/3·π·3³)=18π cm³.','avançada','calculate the volume of a hemisphere from its radius','Use the full sphere volume or the surface area formula instead of the volume formula.','Calculate the sphere volume first, then divide by two.'],
 
   ['mat-stats','Matemática','Estatística e probabilidade','mode from a discrete frequency table','A discrete frequency table lists values 2, 3, 4 and 5 with frequencies 3, 6, 9 and 2, respectively. What is the mode?',[
     '2',
@@ -287,7 +287,7 @@ const mathematicsV53: V53Spec[] = [
     '11.5',
     '11.83 approximately',
     '12.5'
-  ],2,'The weighted sum is 10·2+12·3+15·1=71. The total frequency is 6, so the mean is 71/6≈11.83.','avançada','calculate the arithmetic mean from a frequency table','Average only the distinct values without considering how often each occurs.','Multiply each value by its frequency, add the products and divide by the total frequency.']],
+  ],2,'The weighted sum is 10·2+12·3+15·1=71. The total frequency is 6, so the mean is 71/6≈11.83.','avançada','calculate the arithmetic mean from a frequency table','Average only the distinct values without considering how often each occurs.','Multiply each value by its frequency, add the products and divide by the total frequency.'],
 
   ['mat-trig','Matemática','Trigonometria','half-angle identity in the first quadrant','An angle θ lies in the first quadrant and cosθ=3/5. What is the value of sen(θ/2)?',[
     '√5/5',
@@ -380,7 +380,7 @@ const physicsV53: V53Spec[] = [
     '4.0×10⁻⁶ m³',
     '6.0×10⁻⁶ m³',
     '2.0×10⁻⁵ m³'
-  ],2,'For an isotropic solid, the volumetric coefficient is approximately β=3α=3.0×10⁻⁵ °C⁻¹. Then ΔV=βV₀ΔT=3.0×10⁻⁵·2.0×10⁻³·100=6.0×10⁻⁶ m³.','avançada','relate linear and volumetric expansion coefficients for a solid','Use the linear coefficient directly in the volume formula or omit the factor of three.','For an isotropic solid and small temperature changes, use β≈3α before calculating ΔV.']],
+  ],2,'For an isotropic solid, the volumetric coefficient is approximately β=3α=3.0×10⁻⁵ °C⁻¹. Then ΔV=βV₀ΔT=3.0×10⁻⁵·2.0×10⁻³·100=6.0×10⁻⁶ m³.','avançada','relate linear and volumetric expansion coefficients for a solid','Use the linear coefficient directly in the volume formula or omit the factor of three.','For an isotropic solid and small temperature changes, use β≈3α before calculating ΔV.'],
 
   ['fis-ondas','Física','Ondas e óptica','period of a mass-spring simple harmonic oscillator','A 0.25 kg mass is attached to an ideal spring with stiffness 100 N/m. What is the oscillation period?',[
     '0.10 s',
