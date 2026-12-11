@@ -116,8 +116,8 @@ O second conditional descreve situação hipotética ou improvável no presente/
 
 **Escopo V53:** \`english-intermediate\` — Opção 2/BCT.
 
-### Pronouns — possessive pronouns
-**My** é possessive determiner e acompanha substantivo (*my manual*). **Mine** é possessive pronoun e pode aparecer sozinho (*the manual is mine*). Outros pares: your/yours, her/hers, our/ours e their/theirs.
+### Adjectives — comparative form with more
+Adjetivos mais longos formam com frequência o comparativo com **more + adjective + than**: *more reliable than*. Não confunda o comparativo entre dois itens com o superlativo **the most reliable**, usado para destacar um item em relação a um grupo.
 
 **Escopo V53:** \`english-basic\` — Opção 1.
 
