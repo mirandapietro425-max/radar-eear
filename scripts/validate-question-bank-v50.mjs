@@ -26,7 +26,7 @@ for (const q of internationalQuestionsV50) {
   assert.match(q.source, /Não é questão oficial/);
   assert.ok(q.sourceBasis && q.sourceBasis.length > 80, 'Base de pesquisa/proveniência ausente: ' + q.id);
 
-  const normalized = q.prompt.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/\\s+/g, ' ').trim();
+  const normalized = q.prompt.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
   assert.ok(!prompts.has(normalized), 'Enunciado duplicado na V50: ' + q.id);
   prompts.add(normalized);
   counts.set(q.contentId, (counts.get(q.contentId) || 0) + 1);
