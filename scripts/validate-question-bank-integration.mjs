@@ -82,6 +82,8 @@ assert.match(app, /englishTrack==='all'.*q\.examScope===englishTrack/, 'o modo d
 assert.match(app, /route:`\/simulados\?englishTrack=/, 'retomada de simulado deve preservar a opção de Inglês');
 assert.match(app, /const basePool=ALL_QUESTIONS/, 'filtros de matéria/conteúdo precisam usar o banco completo');
 assert.match(app, /subject==='all'\?ALL_QUESTIONS:ALL_QUESTIONS\.filter/, 'simulados precisam usar o banco completo');
-assert.match(app, /guideQuestions=ALL_QUESTIONS\.filter/, 'contagem nos guias deve ser dinâmica');
+assert.match(app, /const allGuideQuestions=ALL_QUESTIONS\.filter/, 'contagem nos guias deve partir do banco unificado');
+assert.match(app, /const guideQuestions=allGuideQuestions\.filter/, 'contagem do guia deve respeitar o escopo de Inglês selecionado');
+assert.match(app, /&englishTrack=\$\{encodeURIComponent\(englishTrack\)\}/, 'guia deve preservar a opção de Inglês ao abrir questões');
 
 console.log('Question bank integration: PASS · banco unificado · V49 + 56 V50 + 56 V51 + 56 V52 + 56 V53 visíveis · quatro novas questões por guia · filtros e simulados conectados · guias com contagem dinâmica');
