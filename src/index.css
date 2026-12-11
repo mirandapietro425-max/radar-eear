@@ -1557,3 +1557,35 @@ html[data-theme="light"] .x-heat>small{color:#647a80}
   .guide-reading h2{font-size:24px}
   .guide-reading h3{font-size:19px}
 }
+
+
+/* V58 — contextual diagrams inside the study narrative */
+.guide-inline-figure{
+  width:min(100%,980px);
+  margin:28px auto 34px;
+  padding:clamp(10px,1.6vw,18px);
+  border:1px solid rgba(126,177,177,.2);
+  border-radius:18px;
+  background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(4,13,20,.38));
+  box-shadow:0 16px 38px rgba(0,0,0,.16);
+}
+.guide-inline-figure img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16/9;
+  object-fit:contain;
+  border-radius:11px;
+  background:#08151e;
+}
+.guide-inline-figure figcaption{
+  margin:11px 4px 2px;
+  color:var(--text-muted,#94aaa4);
+  font-size:12px;
+  line-height:1.55;
+  text-align:center;
+}
+@media(max-width:620px){
+  .guide-inline-figure{margin:18px auto 24px;padding:8px;border-radius:13px}
+  .guide-inline-figure figcaption{font-size:11px}
+}
