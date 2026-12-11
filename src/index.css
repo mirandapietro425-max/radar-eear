@@ -1604,3 +1604,17 @@ html[data-theme="light"] .x-heat>small{color:#647a80}
 .x-countdown-note{
   line-height:1.65;
 }
+
+
+/* V49 — visible attribution for adapted open-licensed questions */
+.question-source-note{
+  margin-top:10px;
+  padding:10px 12px;
+  border:1px solid rgba(126,177,177,.18);
+  border-radius:10px;
+  color:var(--text-muted,#94aaa4);
+  font-size:11px;
+  line-height:1.55;
+}
+.question-source-note p{margin:0 0 5px}
+.question-source-note a{color:var(--accent,#8bcfc3);text-decoration:underline;text-underline-offset:2px}
