@@ -99,20 +99,20 @@ const specs: V51QuestionSpec[] = [
     "mat-geometria",
     "Matemática",
     "Geometria plana",
-    "inscribed and central angles subtending the same arc",
-    "A central angle intercepts an arc of 124°. An inscribed angle intercepting the same arc measures:",
+    "area of a circular sector from its central angle",
+    "A sector of a circle has radius 6 cm and a central angle of 120°. What is the area of the sector?",
     [
-      "31°",
-      "62°",
-      "124°",
-      "248°"
+      "6π cm²",
+      "12π cm²",
+      "18π cm²",
+      "36π cm²"
     ],
     1,
-    "An inscribed angle measures half the central angle that subtends the same arc. Therefore 124°/2=62°.",
+    "A 120° sector represents one third of the full circle. Its area is (120/360)×π×6²=12π cm².",
     "avançada",
-    "apply the relationship between central and inscribed angles",
-    "Assume the two angles have the same measure.",
-    "For the same intercepted arc, divide the central angle by two."
+    "calculate sector area as a fraction of the full circle",
+    "Multiply the full circle area by an incorrect fraction of 360°.",
+    "Convert the central angle to a fraction of 360° and multiply by πr²."
   ],
   [
     "mat-progressions",
@@ -194,20 +194,20 @@ const specs: V51QuestionSpec[] = [
     "mat-stats",
     "Matemática",
     "Estatística e probabilidade",
-    "combinations for selecting two representatives",
-    "A group has 5 candidates, and two representatives must be selected for identical duties. How many different pairs can be formed?",
+    "permutations for assigning two different roles",
+    "A group has 5 candidates. One coordinator and one deputy must be selected, and the positions are different. How many assignments are possible?",
     [
       "5",
       "10",
       "20",
       "25"
     ],
-    1,
-    "Because the two roles are identical, order does not matter. The number of pairs is C(5,2)=5!/(2!3!)=10.",
+    2,
+    "Because coordinator and deputy are different positions, order matters. There are 5 choices for coordinator and 4 remaining choices for deputy: 5×4=20 assignments.",
     "intermediária",
-    "use combinations when order does not matter",
-    "Use permutations and count each pair twice.",
-    "Determine whether exchanging the two selected people creates a new outcome."
+    "use permutations when positions are distinct",
+    "Treat the two roles as identical and count unordered pairs.",
+    "Check whether exchanging the people assigned to the two positions creates a different outcome."
   ],
   [
     "mat-stats",
