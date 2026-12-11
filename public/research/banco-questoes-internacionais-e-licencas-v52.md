@@ -9,10 +9,10 @@
 A V52 contém **56 questões novas**, distribuídas em quatro disciplinas e 28 módulos. Cada módulo recebe exatamente uma questão intermediária e uma avançada (14 questões por disciplina). A versão foi integrada ao banco unificado usado pelo hub, pelos filtros e pelos simulados.
 
 A rodada inclui:
-- Português: pressuposição aspectual, distinção entre dado e avaliação, plural de compostos, vocativo, aposto, concordância com meio/obrigado, regência de preferir/simpatizar, catacrese, paronomásia e hiato.
-- Inglês: quantificadores e limites de evidência, raise/rise, borrow/lend, past perfect continuous, future continuous, one/ones, indefinite pronouns, be supposed to, had better, as soon as, so as to, say/tell e warn.
+- Português: pressuposição aspectual, distinção entre dado e avaliação, plural de compostos, vocativo, aposto, concordância percentual e obrigado, regência de preferir/simpatizar, catacrese, paronomásia e hiato.
+- Inglês: quantificadores e limites de evidência, raise/rise, borrow/lend, past perfect continuous, future continuous, one/ones, indefinite pronouns, be supposed to, had better, as soon as, so as to, say/tell e offer.
 - Matemática: produto de complexos, inversa de matriz 2×2, ponto médio, reta por dois pontos, Teorema de Tales, área de trapézio, máximo de função quadrática, crescimento composto, prisma, tetraedro regular, esperança, coeficiente de variação, período/amplitude e imagem de função cosseno.
-- Física: lançamento oblíquo, soma vetorial de velocidades, normal em elevador, terceira lei de Newton, campo de carga puntiforme, energia do capacitor, conservação de energia, trabalho centrípeto, manômetro em U, vasos comunicantes, Carnot, processo isotérmico e batimentos/óptica.
+- Física: lançamento oblíquo, soma vetorial de velocidades, normal em elevador, terceira lei de Newton, potencial de carga puntiforme, energia do capacitor, conservação de energia, trabalho centrípeto, manômetro em U, vasos comunicantes, Carnot, processo isotérmico e batimentos/óptica.
 
 O material de teoria correspondente está no arquivo public/content/referencias/aprofundamento-v52-cfs2-2027.md e é recuperável pela camada RAG da IA do RADAR. Não substitui os 28 guias principais.
 
