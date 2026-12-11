@@ -70,7 +70,7 @@ const specs: V50QuestionSpec[] = [
       "5 m"
     ],
     1,
-    "The centre of mass is x_cm=(2·0+3·5)/(2+3)=15/5=3 m.",
+    "The centre of mass is x_cm=(2·0+3·5)/(2+3)=15/5=3 m. The weighted average lies closer to the heavier mass.",
     "avançada",
     "calculate a one-dimensional centre of mass using weighted positions",
     "Take the simple midpoint despite the unequal masses.",
