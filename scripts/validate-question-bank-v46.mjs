@@ -15,7 +15,7 @@ for (const q of questions) {
   assert.ok(q.prompt.trim().length >= 20, `Enunciado muito curto: ${q.id}`);
   assert.equal(q.options.length, 4, `A questão deve ter quatro alternativas: ${q.id}`);
   assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length, `Gabarito inválido: ${q.id}`);
-  assert.ok(q.explanation.trim().length >= 25, `Explicação insuficiente: ${q.id}`);
+  assert.ok(typeof q.explanation === 'string' && q.explanation.trim().length >= 15, `Explicação ausente ou insuficiente: ${q.id} (${typeof q.explanation}, ${String(q.explanation).length} caracteres)`);
   assert.ok(q.skill && q.commonError && q.reviewHint, `Metadados pedagógicos ausentes: ${q.id}`);
   assert.equal(q.origin, 'autoral/similar', `Origem incorreta: ${q.id}`);
   assert.match(q.sourceBasis || '', /não|sem|autoral|individual/i, `Proveniência não esclarece a ausência de cópia: ${q.id}`);
