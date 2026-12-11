@@ -65,9 +65,10 @@ function normalizeHistory(value) {
   if (!Array.isArray(value)) return [];
   return value.slice(-MAX_HISTORY_ITEMS).map(item => {
     if (!item || typeof item !== 'object' || Array.isArray(item)) return null;
+    if (item.role !== 'assistant' && item.role !== 'user') return null;
     const content = shortText(item.content, MAX_HISTORY_CHARS);
     if (!content) return null;
-    return { role: item.role === 'assistant' ? 'assistant' : 'user', content };
+    return { role: item.role, content };
   }).filter(Boolean);
 }
 
