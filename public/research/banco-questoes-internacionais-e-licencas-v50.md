@@ -26,7 +26,7 @@ A V50 acrescenta exatamente duas questões a cada guia: uma intermediária e uma
 | pt-sintaxe | oração reduzida de particípio temporal | oração reduzida de infinitivo temporal |
 | pt-concordancia | concordância em “uma das que” | expressão partitiva e núcleo do sujeito |
 | pt-regencia | regência de obedecer | regência de aspirar em sentidos diferentes |
-| pt-semantica | metonímia institucional | paradoxo e antítese |
+| pt-semantica | metonímia institucional | oxímoro e antítese |
 | pt-ortografia | mal e mau | seção, sessão e cessão |
 | en-reading | inferência com qualificação contrastiva | limite de evidência e condições não testadas |
 | en-vocabulary | phrasal verb “account for” | falso cognato “eventually” |
