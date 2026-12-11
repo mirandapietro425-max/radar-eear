@@ -120,7 +120,7 @@ export function recommendNext(args:{events:LearningEvent[]; reviews:Record<strin
   const normalize=(value:string)=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
   const preferences=(args.preferredSubjects||[]).map(normalize);
   const currentSubject=normalize(args.currentSubject||'');
-  const candidates=[...candidateMap.values()].filter(x=>{
+  const weakness=[...candidateMap.values()].filter(x=>{
     const meanRisk=x.total?x.risk/x.total:0;
     const recentRisk=x.recentTotal?x.recentRisk/x.recentTotal:0;
     // Com pouca amostra, só um erro ou sinal combinado recente gera sugestão
@@ -140,15 +140,13 @@ export function recommendNext(args:{events:LearningEvent[]; reviews:Record<strin
     return {...x,meanRisk,recentRisk,score};
   }).sort((a,b)=>b.score-a.score||b.last-a.last)[0];
 
-  if(candidates){
-    const href=candidates.contentId
-      ?`/questoes?subject=${encodeURIComponent(candidates.subject)}&contentId=${encodeURIComponent(candidates.contentId)}`
-      :`/questoes?subject=${encodeURIComponent(candidates.subject)}&topic=${encodeURIComponent(candidates.topic)}`;
-    const early=candidates.total<3;
+  if(weakness){
+    const href=weakness.contentId?`/questoes?subject=${encodeURIComponent(weakness.subject)}&contentId=${encodeURIComponent(weakness.contentId)}`:`/questoes?subject=${encodeURIComponent(weakness.subject)}&topic=${encodeURIComponent(weakness.topic)}`;
+    const early=weakness.total<3;
     const detail=early
-      ?`Há um sinal inicial de dificuldade ou insegurança em ${candidates.topic}. A amostra ainda é pequena; faça mais questões para confirmar.`
-      :`${candidates.wrong} erro${candidates.wrong!==1?'s':''} em ${candidates.total} tentativas; este tema merece reforço.`;
-    return {type:'questions',reason:early?'early_signal':'weakness',title:`Reforçar ${candidates.topic}`,detail,href,score:Math.min(1,candidates.score/2.5)};
+      ?`Há um sinal inicial de dificuldade ou insegurança em ${weakness.topic}. A amostra ainda é pequena; faça mais questões para confirmar.`
+      :`${weakness.wrong} erro${weakness.wrong!==1?'s':''} em ${weakness.total} tentativas; este tema merece reforço.`;
+    return {type:'questions',reason:early?'early_signal':'weakness',title:`Reforçar ${weakness.topic}`,detail,href,score:Math.min(1,weakness.score/2.5)};
   }
 
   const preferred=(args.preferredSubjects||[])[0];
