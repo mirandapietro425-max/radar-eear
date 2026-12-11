@@ -9,7 +9,7 @@ export const examEditions = [
     fee:'R$ 100,00',
     source:'https://ingresso.eear.fab.mil.br/SOO/home/processa_home.php?pagina=1&sigla_conc=CFS+2+2027',
     status:'prova-realizada-aguardando-resultado',
-    note:'Provas escritas realizadas em 22/11/2026 (inscrições de 11/06/2026 a 02/07/2026). Acompanhe gabaritos e resultado na fonte oficial: as datas das próximas fases podem ser alteradas.'
+    note:'Prova escrita realizada em 22/11/2026. Na consulta de 10/12/2026, o portal oficial indicava gabaritos oficiais e resultados provisórios para 11/12/2026; confira possíveis atualizações na própria EEAR.'
   },
   {
     id:'cfs-1-2027',
