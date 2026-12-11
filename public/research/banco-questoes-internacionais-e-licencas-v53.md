@@ -30,7 +30,7 @@ Na prática por módulos e nos simulados, o filtro pode mostrar Opção 1, Opç�
 Modalização epistêmica e graus de certeza; alusão intertextual; particípios abundantes; derivação parassintética; complemento nominal; oração consecutiva; concordância com pronomes de tratamento e sujeito composto posposto; regência de favorável; crase em horários; prosopopeia; gradação; tritongo/hiato e proparoxítonas.
 
 ### Inglês
-Para Opção 1/básico: obrigação versus recomendação em leitura; sufixos -less e -ful; zero conditional; possessive pronouns; pedidos com could; otherwise; artigo definido em contexto especificado.
+Para Opção 1/básico: obrigação versus recomendação em leitura; sufixos -less e -ful; zero conditional; comparativo de adjetivos longos; pedidos com could; otherwise; artigo definido em contexto especificado.
 
 Para Opção 2/BCT/intermediário: conclusão qualificada em texto técnico; collocations técnicas; second conditional; which em conjunto limitado; might para possibilidade cautelosa; furthermore; admit + gerund.
 
