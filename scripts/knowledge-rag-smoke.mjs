@@ -54,6 +54,18 @@ const cases = [
     expectedContent: /movimento|velocidade/i,
     expectedSource: '/content/fisica/fis-cinematica.md',
   },
+  {
+    question: 'Explica a terceira lei de Kepler e a relação entre raio orbital e período',
+    expectedTitle: /Aprofundamento V53/i,
+    expectedContent: /T²∝r³|terceira lei de Kepler/i,
+    expectedSource: '/content/referencias/aprofundamento-v53-cfs2-2027.md',
+  },
+  {
+    question: 'Explica a catacrese em língua portuguesa e como reconhecer a catacrese',
+    expectedTitle: /Aprofundamento V52/i,
+    expectedContent: /Catacrese é uma extensão convencional/i,
+    expectedSource: '/content/referencias/aprofundamento-v52-cfs2-2027.md',
+  },
 ];
 
 for (const testCase of cases) {

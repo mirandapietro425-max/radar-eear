@@ -58,7 +58,7 @@ ok('logout-clears-local',app.includes('clearLocalSnapshot()')&&app.includes('cle
 ok('backup-keeps-account',app.includes('const safeCandidate=')&&app.includes('account:state.account'),'backup import preserves active account');
 ok('bible-history',app.includes('const goChapter=(next:number)=>')&&app.includes('history.pushState({radarChapter:n}')&&app.includes('onPopState=()=>setChapter(readChapterFromUrl())'),'Bible chapters support browser back/forward');
 ok('question-search-specific',app.includes('x.contentId?`&contentId=${encodeURIComponent(x.contentId)}`'),'search result keeps question module');
-ok('question-practice-specific',app.includes('function questionPracticePath')&&app.includes('const direct=contentId?v45Questions.find'),'practice path stays module-specific');
+ok('question-practice-specific',app.includes('function questionPracticePath')&&app.includes('const direct=contentId?ALL_QUESTIONS.find'),'practice path stays module-specific while using the unified bank');
 ok('timer-module-isolation',app.includes('contentId?:string')&&app.includes('state.timer.contentId===contentId')&&app.includes('contentId:contentId||undefined')&&!app.includes('storedTimer?.sessionId||state.activeSessionId||uid()'),'timer state is isolated per content module');
 ok('timer-resume-route-specific',app.includes("route:`/estudar/foco?subject=")&&app.includes('contentId?`&contentId=${encodeURIComponent(contentId)}`:\'\'') ,'focus resume keeps exact contentId route');
 ok('focus-notes-isolated',app.includes('focus:${subject}:${contentId||topic}')&&app.includes('legacyFocusNoteKey'),'focus notes do not collide across subjects/modules');
