@@ -233,7 +233,7 @@ const specs: V51QuestionSpec[] = [
     "Português",
     "Ortografia e recursos expressivos",
     "distinção entre senão e se não",
-    "Complete corretamente: “___ houver autorização, o acesso será bloqueado; não será permitido ___ apresentar a credencial.”",
+    "Complete corretamente: “___ houver autorização, o acesso será bloqueado; revise o cadastro, ___ a pendência persistirá.”",
     [
       "Senão / se não",
       "Se não / senão",
@@ -241,11 +241,11 @@ const specs: V51QuestionSpec[] = [
       "Senão / senão"
     ],
     1,
-    "“Se não” introduz uma condição negativa: caso não haja autorização. “Senão”, na segunda lacuna, tem sentido de “a não ser” ou “exceto”: não será permitido senão apresentar a credencial.",
+    "“Se não” introduz uma condição negativa: caso não haja autorização. “Senão”, na segunda lacuna, significa “caso contrário”: revise o cadastro, caso contrário a pendência persistirá.",
     "intermediária",
     "distinguir senão e se não pelo valor sintático e semântico",
-    "Escolher a grafia apenas pelo som, sem analisar se há condição ou exceção.",
-    "Teste “caso não” na primeira lacuna e “a não ser” na segunda."
+    "Confundir a condição negativa “se não” com a consequência alternativa “senão”.",
+    "Teste “caso não” na primeira lacuna e “caso contrário” na segunda."
   ],
   [
     "pt-ortografia",
