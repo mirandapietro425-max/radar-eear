@@ -252,7 +252,7 @@ const specs: V49QuestionSpec[] = [
     "Português",
     "Ortografia e recursos expressivos",
     "há e a em tempo decorrido e futuro",
-    "Assinale a alternativa correta:",
+    "Considerando as expressões que indicam tempo decorrido e tempo futuro, assinale a frase em que “há” e “a” foram empregados corretamente:",
     [
       "A inspeção ocorreu a três dias e será retomada há duas horas.",
       "A inspeção ocorreu há três dias e será retomada daqui a duas horas.",
