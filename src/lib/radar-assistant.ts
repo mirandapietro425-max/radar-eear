@@ -15,6 +15,7 @@ import { v43Questions } from '../data/question-bank-v43';
 import { v45Questions } from '../data/question-bank-v45';
 import { contentGuidesV45 } from '../data/content-guides-v45';
 import { libraryV45 } from '../data/library-v45';
+import { searchRadarKnowledge } from './knowledge/radar-knowledge';
 
 type RouteAction = { type:'navigate'; path:string; label?:string } | { type:'search'; query:string; label?:string };
 
@@ -25,7 +26,8 @@ export type AssistantContext = {
 };
 
 export type AssistantHint = { kind:string; title:string; path:string; id?:string };
-export type AssistantResult = { reply:string; action?:RouteAction; source:'local'|'ai'|'error' };
+export type AssistantReference = { title:string; url:string };
+export type AssistantResult = { reply:string; action?:RouteAction; source:'local'|'ai'|'error'; reference?:AssistantReference };
 
 const normalize=(value:string)=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 const allQuestions=Array.from(new Map([...questions,...generatedQuestions,...extendedQuestions,...deepQuestions,...v43Questions,...v45Questions].map((q:any)=>[q.id,q])).values());
@@ -158,21 +160,60 @@ function actionFor(message:string, context:AssistantContext):AssistantResult|und
   return undefined;
 }
 
+function safeKnowledgeUrl(value:string):string|undefined{
+  const raw=String(value||'').trim();
+  if(raw.startsWith('/content/')||raw.startsWith('/questions/')) return raw;
+  try{
+    const url=new URL(raw);
+    const allowed=['pt.wikipedia.org','pt.wikibooks.org','pluralism.org','quranenc.com','watch.thechosen.tv','support.thechosen.tv','pt.khanacademy.org','www.gutenberg.org','developers.sefaria.org','www.sed.sc.gov.br','ambiente.educacao.ba.gov.br'];
+    return url.protocol==='https:'&&allowed.includes(url.hostname)?url.toString():undefined;
+  }catch{return undefined}
+}
+
+async function retrieveAssistantKnowledge(message:string){
+  if(message.trim().length<4)return null;
+  try{
+    const material=await searchRadarKnowledge(message,{}, {
+      fetch:(input:any,init:any={})=>{
+        const controller=new AbortController();
+        const timer=window.setTimeout(()=>controller.abort(),3500);
+        return fetch(input,{...init,signal:controller.signal}).finally(()=>window.clearTimeout(timer));
+      }
+    });
+    if(!material||typeof material.summary!=='string'||material.summary.length<40)return null;
+    return {
+      title:String(material.title||'Material de estudo').slice(0,180),
+      summary:String(material.summary||'').slice(0,1800),
+      example:String(material.example||'').slice(0,700),
+      detail:String(material.detail||'').slice(0,900),
+      source:String(material.source||material.title||'Fonte do RADAR').slice(0,220),
+      sourceUrl:safeKnowledgeUrl(material.sourceUrl)||''
+    };
+  }catch{return null}
+}
+
+function localKnowledgeReply(knowledge:any):string{
+  return [knowledge.title,knowledge.summary,knowledge.example?('Exemplo: '+knowledge.example):'',knowledge.detail].filter(Boolean).join('\n\n');
+}
+
 export async function askAssistant(message:string, context:AssistantContext, history:Array<{role:'user'|'assistant';content:string}>):Promise<AssistantResult>{
   const local=actionFor(message,context); if(local)return local;
   const hints=getAssistantHints(message,context);
+  const knowledge=await retrieveAssistantKnowledge(message);
+  const reference=knowledge?.sourceUrl?{title:knowledge.source,url:knowledge.sourceUrl}:undefined;
   try{
-    const response=await fetch('/api/assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,context,hints,history})});
+    const response=await fetch('/api/assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,context,hints,history,knowledge})});
     const data=await response.json().catch(()=>({}));
     if(!response.ok) throw new Error(data?.message||'Assistente IA indisponível.');
     const action=data.action?.type==='navigate'&&typeof data.action.path==='string'?data.action:undefined;
-    return {source:'ai',reply:String(data.reply||data.message||'Não consegui responder agora.'),action};
+    const serverReference=data.reference&&typeof data.reference.url==='string'&&typeof data.reference.title==='string'?data.reference:reference;
+    return {source:'ai',reply:String(data.reply||data.message||'Não consegui responder agora.'),action,reference:serverReference};
   }catch{
+    if(knowledge)return {source:'local',reply:localKnowledgeReply(knowledge),reference};
     if(hints[0]) return {source:'local',reply:`Encontrei “${hints[0].title}”. Posso abrir isso para você.`,action:{type:'navigate',path:hints[0].path}};
     return {source:'error',reply:'Posso continuar ajudando pela navegação do RADAR. Tente, por exemplo, “abrir Física”, “me leva para o Atlas”, “encontrar um livro” ou “quero questões difíceis”.'};
   }
 }
-
 export async function getAssistantStatus(){
   try{const r=await fetch('/api/assistant',{method:'GET'});if(!r.ok)return {configured:false};return await r.json();}catch{return {configured:false};}
 }

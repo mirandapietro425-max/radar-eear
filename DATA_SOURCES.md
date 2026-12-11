@@ -19,3 +19,10 @@
 - Referências externas podem ser PhET e GeoGebra quando apropriado. O Radar não copia conteúdo proprietário; usa integração/referência.
 
 Data de verificação das fontes web desta rodada: 2026-09-26.
+
+
+## Religiões e audiovisual
+- Harvard University, The Pluralism Project — visão introdutória dos cinco pilares do Islã: https://pluralism.org/five-pillars-islam
+- QuranEnc — documentação da API de traduções do Alcorão: https://quranenc.com/en/home/api/terms. A API documenta traduções disponíveis, mas a licença precisa ser conferida por tradução/edição antes de reproduzir o texto.
+- The Chosen — catálogo e episódios oficiais: https://watch.thechosen.tv/ e central de ajuda: https://support.thechosen.tv/en-US/articles/episode-%26-season-information-89005. O RADAR usa apenas links e material de estudo autoral, não roteiros ou legendas.
+- As notas de estudo sobre Islã e The Chosen em `public/content/` são textos autorais, com referências para conferência. Não são transcrições das fontes citadas.

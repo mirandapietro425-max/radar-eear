@@ -1,0 +1,31 @@
+name: RADAR assistant knowledge validation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches:
+      - feature/radar-assistant-knowledge-base
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Build and typecheck
+        run: npm run build
+      - name: Assistant smoke test
+        run: npm run test:assistant
+      - name: Knowledge retrieval smoke test
+        run: npm run test:knowledge

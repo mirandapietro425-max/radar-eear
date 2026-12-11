@@ -812,3 +812,9 @@ button.author-chip{appearance:none;-webkit-appearance:none}
 .review-row.x-row{grid-template-columns:1fr}
 .review-row.x-row small{font-size:.78rem;opacity:.75;color:inherit}
 .review-row.x-row .button-row{margin-top:6px}
+
+
+/* Fontes consultadas pela camada RAG do Assistente */
+.radar-msg-source{display:inline-flex;align-items:center;gap:5px;margin-top:6px;color:#c5aa70;font-size:9px;line-height:1.45;text-decoration:none}
+.radar-msg-source:hover{text-decoration:underline;color:#f1dcae}
+.radar-assistant-page-answer .radar-msg-source{font-size:10px}
