@@ -114,6 +114,28 @@ Na causativa, observe o complemento:
 
 Compare *The captain made the crew check the ropes* (o capitão obrigou a tripulação a conferir) com *The captain got the crew to check the ropes* (o capitão conseguiu/persuadiu a tripulação). Em uma questão, a intenção expressa pelo verbo costuma ser a pista decisiva.
 
+## Complemento do programa oficial — question tags, respostas curtas e modos verbais
+
+### Question tags e tag answers
+
+Uma *question tag* é uma pergunta curta acrescentada ao final de uma afirmação para confirmar informação, pedir concordância ou demonstrar expectativa. A regra prototípica combina polaridades opostas: frase afirmativa + tag negativa; frase negativa + tag afirmativa.
+
+- *You are ready, aren't you?*
+- *She doesn't work here, does she?*
+- *They arrived early, didn't they?*
+
+A tag retoma o auxiliar da oração principal. Se não houver auxiliar, use a forma adequada de *do/does/did*. Com *I am*, a forma convencional é *aren't I?*. Com *Let's*, use *shall we?*. Com imperativos, podem ocorrer *will you?* ou *won't you?*, conforme a intenção.
+
+As respostas curtas (*tag answers*) confirmam ou negam a proposição, não simplesmente a forma gramatical da pergunta. Em *You didn't call, did you?*, responder *No, I didn't* confirma que a ligação não aconteceu; *Yes, I did* indica que aconteceu.
+
+### Imperativo, subjuntivo e voz reflexiva
+
+O imperativo usa a forma-base do verbo para instruções, ordens e convites: *Check the data.* A negativa é formada por *do not/don't*: *Don't open the panel.* O sujeito *you* normalmente fica implícito. *Let's + verbo-base* propõe uma ação conjunta.
+
+O subjuntivo inglês aparece em construções formais após expressões de recomendação, exigência ou importância: *The instructor suggested that he be present.* Observe a forma-base *be*, inclusive na terceira pessoa do singular. Em outras construções, *should* pode aparecer: *They recommended that she should attend.*
+
+A voz reflexiva ocorre quando o sujeito realiza e recebe a ação, normalmente com pronome reflexivo (*myself, yourself, himself, herself, itself, ourselves, yourselves, themselves*): *The technician prepared himself.* O pronome deve concordar com o sujeito. Não confunda uso reflexivo com uso enfático: em *The captain herself checked the list*, *herself* enfatiza quem realizou a ação, não funciona como objeto.
+
 ## Regras e fórmulas de consulta rápida
 
 | Função | Estrutura | Exemplo autoral |
