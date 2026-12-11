@@ -97,5 +97,102 @@ const specs: V49QuestionSpec[] = [
     "Find the event that happened first in relation to the past reference point."
   ]
 
+,
+  [
+    "en-tenses",
+    "Inglês",
+    "Verb tenses",
+    "present perfect with unfinished time period",
+    "Choose the correct sentence if the reporting period is still in progress:",
+    [
+      "The unit completed four inspections so far this week.",
+      "The unit has completed four inspections so far this week.",
+      "The unit had complete four inspections so far this week.",
+      "The unit is completed four inspections so far this week."
+    ],
+    1,
+    "“So far this week” refers to a period that is not necessarily over, which commonly takes the present perfect for accumulated results.",
+    "intermediária",
+    "choose present perfect with an unfinished period",
+    "Use simple past because a quantity of events is stated.",
+    "Ask whether the time period mentioned has already ended."
+  ],
+  [
+    "en-pronouns",
+    "Inglês",
+    "Pronouns and determiners",
+    "few versus little with countability",
+    "Complete: “There is ___ evidence to support the claim, and only ___ reports contain the required signatures.”",
+    [
+      "few / little",
+      "little / a few",
+      "many / much",
+      "a little / much"
+    ],
+    1,
+    "“Evidence” is uncountable and takes “little”; “reports” is countable plural and takes “a few”.",
+    "intermediária",
+    "choose quantifiers based on noun countability",
+    "Treat few and little as interchangeable.",
+    "Classify each noun as countable or uncountable before choosing."
+  ],
+  [
+    "en-pronouns",
+    "Inglês",
+    "Pronouns and determiners",
+    "relative pronoun after a preposition",
+    "Choose the correct formal completion: “The officer to ___ the documents were delivered confirmed receipt.”",
+    [
+      "who",
+      "whom",
+      "whose",
+      "which"
+    ],
+    1,
+    "After the preposition “to”, the objective form for a person is “whom”.",
+    "avançada",
+    "use an objective relative pronoun after a preposition",
+    "Choose who because it is common in subject position.",
+    "Rephrase as “the documents were delivered to him”; the object corresponds to whom."
+  ],
+  [
+    "en-modals",
+    "Inglês",
+    "Modals and passive voice",
+    "must not versus do not have to",
+    "The regulation forbids the use of personal devices in the restricted area. The correct paraphrase is:",
+    [
+      "Personnel do not have to use personal devices.",
+      "Personnel must not use personal devices.",
+      "Personnel might not use personal devices.",
+      "Personnel should have used personal devices."
+    ],
+    1,
+    "“Must not” expresses prohibition. “Do not have to” means an action is not required, not that it is forbidden.",
+    "intermediária",
+    "distinguish prohibition from lack of obligation",
+    "Treat must not and do not have to as synonyms.",
+    "Ask whether the rule forbids the action or merely makes it optional."
+  ],
+  [
+    "en-modals",
+    "Inglês",
+    "Modals and passive voice",
+    "modal perfect deduction about the past",
+    "The hangar is empty, the lights are off, and the last shift has signed out. The team ___ already.",
+    [
+      "must have left",
+      "must leave",
+      "should leaving",
+      "can to leave"
+    ],
+    0,
+    "“Must have + past participle” expresses a strong deduction about a past event.",
+    "avançada",
+    "use modal perfect for a past deduction",
+    "Use a simple modal when the inference is about a completed action.",
+    "For a past deduction, use modal + have + past participle."
+  ]
+
 ];
 export const englishV49 = makeV49Set('en', specs);
