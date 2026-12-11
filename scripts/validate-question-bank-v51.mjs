@@ -74,7 +74,7 @@ for (const subject of ['Português', 'Inglês', 'Matemática', 'Física']) {
 }
 
 const expectedAnswers = new Map([
-  ['comparação de taxas em texto com dados', 'O setor B apresenta metade da taxa de falhas do setor A por 100 horas de operação, apesar de registrar mais falhas no total.'],
+  ['comparação de taxas em texto com dados', 'O setor B apresenta metade da taxa de falhas do setor A por 100 horas de operação.'],
   ['derivação imprópria por substantivação', 'derivação imprópria, pois uma forma verbal passa a exercer função nominal sem alteração formal'],
   ['partícula se como índice de indeterminação e pronome apassivador', 'pronome apassivador e índice de indeterminação do sujeito'],
   ['distinção entre acerca de a cerca de e há cerca de', 'acerca / a cerca de / há cerca de'],
