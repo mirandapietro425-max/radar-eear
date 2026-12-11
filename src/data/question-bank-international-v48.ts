@@ -617,7 +617,7 @@ const specs: QuestionSpec[] = [
     "Inglês",
     "Pronouns and determiners",
     "either neither and agreement",
-    "Choose the correct sentence:",
+    "Choose the sentence that follows standard formal agreement when referring to two available explanations:",
     [
       "Neither of the two explanations are convincing.",
       "Either of the routes lead to the same gate.",
