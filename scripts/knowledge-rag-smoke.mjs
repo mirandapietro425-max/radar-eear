@@ -65,6 +65,17 @@ for (const testCase of cases) {
   console.log(`PASS: ${testCase.question} -> ${result.title}`);
 }
 
+let outboundRequests = 0;
+const privateResult = await knowledge.searchRadarKnowledge('Como recuperar minha senha e consultar meu CPF?', {}, {
+  fetch: async () => {
+    outboundRequests += 1;
+    return new Response('Não deveria consultar uma fonte externa.', { status: 200 });
+  },
+});
+assert.equal(privateResult, null, 'Perguntas pessoais não devem receber conteúdo externo genérico.');
+assert.equal(outboundRequests, 0, 'Perguntas pessoais não devem ser enviadas a provedores de conhecimento abertos.');
+console.log('PASS: perguntas pessoais não são encaminhadas a fontes abertas');
+
 const stats = knowledge.getRadarKnowledgeStats();
 assert.equal(stats.mode, 'retrieval-with-feedback');
 assert.ok(stats.documents >= 30, 'O catálogo deve manter os documentos existentes do RADAR.');
