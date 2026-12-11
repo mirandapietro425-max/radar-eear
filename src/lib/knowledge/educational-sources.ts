@@ -12,8 +12,8 @@ const SOURCES = Object.freeze([
     subjects: ['matemática', 'ciências', 'português', 'computação', 'economia'],
     terms: ['matematica', 'matemática', 'algebra', 'geometria', 'probabilidade', 'ciencias', 'ciências', 'biologia', 'fisica', 'física', 'quimica', 'química', 'portugues', 'português', 'programacao', 'programação'],
     access: 'gratuito',
-    provenance: 'Página oficial da Khan Academy Brasil; consultada em 2026-11-28.',
-    note: 'Usa exercícios, vídeos e artigos da própria plataforma. O Soso abre a trilha, mas não copia o curso.'
+    provenance: 'Site e termos oficiais da Khan Academy; revisão em 2026-12-11.',
+    note: 'Usar apenas como link externo. Não raspar, copiar, incorporar exercícios ou utilizar conteúdo/dados da plataforma para treinar, testar ou melhorar sistemas de IA sem autorização. Os termos também restringem usos comerciais; publicidade pode caracterizar finalidade comercial.'
   },
   {
     id: 'khan:matematica',
@@ -22,8 +22,8 @@ const SOURCES = Object.freeze([
     subjects: ['matemática', 'educação financeira', 'estatística'],
     terms: ['matematica', 'matemática', 'fracoes', 'frações', 'equacao', 'equação', 'funcoes', 'funções', 'trigonometria', 'estatistica', 'estatística', 'probabilidade', 'pre-calculo', 'pre cálculo'],
     access: 'gratuito',
-    provenance: 'Página oficial de cursos de Matemática da Khan Academy; consultada em 2026-11-28.',
-    note: 'A página organiza cursos por ano e tema, incluindo álgebra, geometria, estatística e pré-cálculo.'
+    provenance: 'Página oficial de Matemática da Khan Academy; revisão em 2026-12-11.',
+    note: 'A página organiza cursos por ano e tema. No RADAR, manter somente o link para a plataforma: não reproduzir vídeos, textos ou exercícios, nem enviar seu conteúdo a sistemas de IA. Verificar autorização específica antes de qualquer uso comercial ou incorporação.'
   },
   {
     id: 'sed-sc:ensino-medio',
