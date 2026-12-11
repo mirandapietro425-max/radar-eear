@@ -1490,3 +1490,70 @@ html[data-theme="light"] .x-diag .x-bar b{color:#72531f}
 html[data-theme="light"] .x-diag .x-weak li,html[data-theme="light"] .x-diag .review-row.x-row{background:#f8f5ee;border-color:#e2dbcf}
 html[data-theme="light"] .x-diag .x-weak li small,html[data-theme="light"] .x-diag .review-row.x-row small{color:#62777d}
 html[data-theme="light"] .x-heat>small{color:#647a80}
+
+
+/* V57 — editorial study plates and readable formula notation */
+.content-guide-hero img[src*="/assets/concepts/"]{
+  display:block;
+  width:100%;
+  height:auto!important;
+  min-height:0!important;
+  aspect-ratio:16/9;
+  object-fit:contain!important;
+  object-position:center;
+  border:1px solid rgba(126,177,177,.24);
+  border-radius:18px;
+  background:#08151e;
+  box-shadow:0 18px 46px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.04);
+}
+.guide-reading{
+  padding:clamp(22px,3vw,42px);
+  border-color:rgba(132,174,170,.17);
+  background:linear-gradient(155deg,rgba(255,255,255,.025),transparent 34%),var(--surface,#0b151e);
+}
+.guide-reading p,.guide-reading li{
+  max-width:88ch;
+  font-size:15px;
+  line-height:1.9;
+  color:var(--text-secondary,#b9c5c0);
+}
+.guide-reading h2{
+  margin:34px 0 14px;
+  padding-bottom:10px;
+  border-bottom:1px solid rgba(216,181,107,.18);
+  color:var(--text-primary,#edf2ec);
+  letter-spacing:-.025em;
+}
+.guide-reading h3{
+  margin:26px 0 10px;
+  color:#e4c48f;
+  letter-spacing:-.015em;
+}
+.guide-reading h4{color:#a9cbc5}
+.guide-reading code{
+  display:inline;
+  padding:.12em .38em;
+  border:1px solid rgba(125,190,185,.17);
+  border-radius:6px;
+  background:rgba(4,13,19,.56);
+  color:#f0d09b;
+  font:500 .93em/1.6 var(--mono,monospace);
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+.guide-reading blockquote{
+  max-width:88ch;
+  margin:18px 0;
+  padding:14px 18px;
+  border-left:3px solid var(--gold,#d8b56b);
+  border-radius:0 12px 12px 0;
+  background:rgba(216,181,107,.055);
+  color:#d8e1da;
+}
+@media(max-width:620px){
+  .content-guide-hero img[src*="/assets/concepts/"]{aspect-ratio:16/9;min-height:0!important}
+  .guide-reading{padding:18px!important}
+  .guide-reading p,.guide-reading li{font-size:14.5px;line-height:1.85}
+  .guide-reading h2{font-size:24px}
+  .guide-reading h3{font-size:19px}
+}
