@@ -488,7 +488,8 @@ export async function searchRadarKnowledge(question, preferences = {}, options =
       if (material) return material;
     } catch (_) {}
   }
-  if (isPersonalOrPrivateQuestion(q)) return null;\n  return searchOpenKnowledge(q, fetcher);
+  if (isPersonalOrPrivateQuestion(q)) return null;
+  return searchOpenKnowledge(q, fetcher);
 }
 export function getRadarKnowledgeStats() {
   return {
