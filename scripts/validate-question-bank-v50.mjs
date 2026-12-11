@@ -46,4 +46,27 @@ for (const subject of ['Português', 'Inglês', 'Matemática', 'Física']) {
   assert.equal(subjects.get(subject), 14, 'V50 deve distribuir 14 questões em ' + subject);
 }
 
+
+const expectedAnswers = new Map([
+  ['determinant and singularity of a two by two matrix', '6'],
+  ['central and inscribed angles subtending the same arc', '76°'],
+  ['number of diagonals in a polygon', '54'],
+  ['inverse of a rational function and excluded value', '(1+2x)/(1−x), x≠1'],
+  ['interquartile range with an explicit median-of-halves convention', '5'],
+  ['law of sines in a non-right triangle', '8√2 cm'],
+  ['Coulomb's law between point charges', '0.60 N'],
+  ['magnetic force on a moving charge', '0.030 N'],
+  ['one-dimensional elastic collision of unequal masses', '−2 m/s and 4 m/s'],
+  ['Bernoulli pressure difference between two flow speeds', '16,000 Pa'],
+  ['linear thermal expansion', '6 mm'],
+  ['work by an ideal gas in an isobaric expansion', '2,000 J'],
+  ['thin converging lens image distance', '15 cm'],
+  ['magnification of a converging lens', '−0.5, inverted and reduced']
+]);
+for (const [subtopic, expected] of expectedAnswers) {
+  const question = internationalQuestionsV50.find(item => item.subtopic === subtopic);
+  assert.ok(question, 'Questão numérica/estrutural ausente: ' + subtopic);
+  assert.equal(question.options[question.answer], expected, 'Gabarito a revisar: ' + subtopic);
+}
+
 console.log('V50 question bank: PASS · 56 itens autorais · 28 módulos · 1 intermediária + 1 avançada por módulo · 14 por disciplina');
