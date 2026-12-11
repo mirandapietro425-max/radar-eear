@@ -147,7 +147,7 @@ const specs: V49QuestionSpec[] = [
       "192π cm³"
     ],
     2,
-    "V=(πh/3)(R²+Rr+r²)=(8π/3)(36+18+9)=168π cm³.",
+    "Use V=(πh/3)(R²+Rr+r²). Substituting h=8, R=6 and r=3 gives V=(8π/3)(36+18+9)=(8π/3)·63=168π cm³.",
     "avançada",
     "apply the volume formula for a cone frustum",
     "Omit the mixed term Rr or use only the difference of squared radii.",
