@@ -27,6 +27,6 @@ export const ALL_QUESTIONS: RadarQuestion[] = Array.from(new Map([
   ...internationalQuestionsV48,
   ...internationalQuestionsV49
 ].map(question => {
-  const normalized = { ...question, origin: question.origin ?? 'original' };
+  const normalized = { ...question, origin: (question as Partial<RadarQuestion>).origin ?? 'original' };
   return [normalized.id, normalized];
 })).values()) as RadarQuestion[];
