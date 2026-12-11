@@ -279,7 +279,7 @@ const mathematicsV52: V52Spec[] = [
     '1.1',
     '1.4',
     '1.8'
-  ],2,'E(X)=Σx·P(X=x)=0·0.2+1·0.5+3·0.3=0.5+0.9=1.4.','intermediária','compute the expected value of a discrete random variable','Average the possible values without weighting them by their probabilities.','Multiply each value by its probability and add the products.'],
+  ],2,'E(X)=Σx·P(X=x)=0·0.2+1·0.5+3·0.3=0.5+0.9=1.4. This weighted sum is the expected value.','intermediária','compute the expected value of a discrete random variable','Average the possible values without weighting them by their probabilities.','Multiply each value by its probability and add the products.'],
   ['mat-stats','Matemática','Estatística e probabilidade','coefficient of variation for relative dispersion','A data set has mean 50 and standard deviation 5. What is its coefficient of variation?',[
     '5%',
     '10%',
@@ -339,7 +339,7 @@ const physicsV52: V52Spec[] = [
     '0.05 J',
     '0.10 J',
     '0.20 J'
-  ],2,'The stored energy is U=½CV²=½·20×10⁻⁶·100²=0.10 J.','avançada','calculate the energy stored in a capacitor from capacitance and voltage','Omit the factor one-half or convert microfarads incorrectly.','Convert capacitance to farads and apply U=½CV².'],
+  ],2,'The stored energy is U=½CV²=½·20×10⁻⁶·100²=0.10 J. This result is measured in joules.','avançada','calculate the energy stored in a capacitor from capacitance and voltage','Omit the factor one-half or convert microfarads incorrectly.','Convert capacitance to farads and apply U=½CV².'],
 
   ['fis-energia','Física','Trabalho, energia e potência','mechanical energy conservation on a frictionless slope','A 2 kg object starts from rest at a height of 5 m and slides down a frictionless track. Take g=10 m/s². What is its speed at the bottom?',[
     '5 m/s',
