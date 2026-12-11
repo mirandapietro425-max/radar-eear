@@ -58,7 +58,7 @@ const SOURCES = Object.freeze([
   {
     id: 'quranenc:api',
     name: 'QuranEnc · documentação oficial da API',
-    url: 'https://quranenc.com/gu/home/api/terms',
+    url: 'https://quranenc.com/en/home/api/terms',
     subjects: ['Alcorão', 'Quran', 'traduções do Alcorão', 'texto árabe'],
     terms: ['alcorão', 'corao', 'quran', 'sura', 'surata', 'aya', 'ayat', 'tradução do alcorão', 'traducao do alcorão', 'isla', 'islã', 'islam'],
     access: 'API pública sem autenticação; licença da tradução deve ser conferida individualmente',
