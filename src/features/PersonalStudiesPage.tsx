@@ -296,7 +296,7 @@ export function PersonalStudiesPage({ events = [] }: { events?: StudyEvent[] }) 
           <span className="ps-plan-date">{new Date(date + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "short" })}</span>
           <b>{reading}</b><small>{theme}</small>
         </label>)}</div>
-        <p className="ps-december-note">No dia 25, Lucas 23–24 apresenta a crucificação e a ressurreição. O plano registra a leitura; não presume que a ressurreição ocorreu em 25 de dezembro.</p>
+        <p className="ps-december-note">No dia 25, Lucas 23–24 apresenta a crucificação e a ressurreição. O plano registra a leitura; não presume que a ressurreição ocorreu em 25 de dezembro. <Link href="/biblia/luke/23" className="text-link">Abrir Lucas 23 <BookOpen size={12}/></Link></p>
       </section>
       <section className="surface ps-bible-browser">
         <div className="ps-section-heading"><div><div className="ps-kicker">CATÁLOGO BÍBLICO</div><h2>Escolha um livro e abra seus capítulos</h2></div><span className="ps-count">66 livros · 1.189 capítulos</span></div>
@@ -317,7 +317,7 @@ export function PersonalStudiesPage({ events = [] }: { events?: StudyEvent[] }) 
         <div><div className="ps-kicker">DIÁRIO DA SÉRIE</div><h2>O que achei de cada episódio?</h2><p>Marque o que já assistiu e guarde sua opinião, cena favorita, aprendizados e referências bíblicas.</p></div>
         <div className="ps-chosen-number"><b>{Object.values(personal.episodeReviews).filter((item) => item.watched).length}</b><span>assistidos</span></div>
       </section>
-      <div className="ps-season-selector">{chosenSeasons.map((item) => <button type="button" key={item.season} className={season === item.season ? "active" : ""} onClick={() => setSeason(item.season)}>Temporada {item.season}<small>{item.episodes.filter((_, index) => personal.episodeReviews["s" + item.season + "e" + (index + 1)]?.watched).length}/8</small></button>)}</div>
+      <div className="ps-season-selector">{chosenSeasons.map((item) => <button type="button" key={item.season} className={season === item.season ? "active" : ""} onClick={() => setSeason(item.season)}>Temporada {item.season}<small>{item.episodes.filter((_, index) => personal.episodeReviews["s" + item.season + "e" + (index + 1)]?.watched).length}/{item.season === 6 ? item.episodes.length : 8}</small></button>)}</div>
       {season === 6 && <p className="ps-muted">A temporada 6 tem seis episódios lançados até 6 de dezembro de 2026. A disponibilidade pode variar conforme a plataforma e a região; a conclusão cinematográfica está prevista para 2027.</p>}
       <div className="ps-episodes">{currentSeason.episodes.map((title, index) => {
         const episodeId = "s" + season + "e" + (index + 1);
