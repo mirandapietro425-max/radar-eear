@@ -174,6 +174,28 @@ A terceira lei não afirma que todos os planetas têm o mesmo período; afirma q
 
 **Exemplo autoral.** Se o raio de uma órbita circular é multiplicado por 4, a velocidade orbital passa a metade, pois v ∝ 1/√r. O período, pela terceira lei, é multiplicado por 8, pois T ∝ r^(3/2). Esse tipo de escala permite comparar órbitas sem calcular G ou a massa central.
 
+## Complemento de teoria — gravitação e leis de Kepler
+
+### Campo gravitacional e velocidade orbital
+
+A força gravitacional entre massas M e m separadas por distância r entre seus centros é F = G M m/r². O campo gravitacional produzido por M tem módulo g = GM/r² e aponta para o centro da massa que o produz. A aceleração gravitacional diminui com o quadrado da distância: ao dobrar r, o valor passa a um quarto.
+
+Em órbita circular, a gravidade fornece a força centrípeta:
+
+GMm/r² = mv²/r.
+
+Cancelando a massa do satélite, obtém-se v = √(GM/r). A velocidade orbital depende da massa central e do raio da órbita, não da massa do satélite. Quanto maior o raio, menor a velocidade orbital. Esse resultado vale para órbita circular ideal e massa central muito maior que a do satélite.
+
+### Três leis de Kepler
+
+1. **Lei das órbitas:** os planetas descrevem elipses, com o Sol em um dos focos. A órbita circular é um caso particular de excentricidade nula.
+2. **Lei das áreas:** o segmento que liga planeta e Sol varre áreas iguais em tempos iguais. O planeta move-se mais rápido quando está mais próximo do Sol (periélio) e mais devagar quando está mais distante (afélio).
+3. **Lei dos períodos:** para corpos que orbitam a mesma massa central, o quadrado do período é proporcional ao cubo do semieixo maior: T²/a³ = constante. Para órbita circular, o semieixo maior é o raio.
+
+A terceira lei não afirma que todos os planetas têm o mesmo período; afirma que a razão T²/a³ é a mesma para órbitas em torno da mesma massa central, no modelo ideal.
+
+**Exemplo autoral.** Se o raio de uma órbita circular é multiplicado por 4, a velocidade orbital passa a metade, pois v ∝ 1/√r. O período, pela terceira lei, é multiplicado por 8, pois T ∝ r^(3/2). Esse tipo de escala permite comparar órbitas sem calcular G ou a massa central.
+
 ## Erros comuns e como corrigi-los
 
 - **Confundir massa e peso:** massa permanece em kg; peso é força em N. Escreva primeiro `P = mg` e confira a unidade.
