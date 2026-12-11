@@ -1,4 +1,5 @@
 import { questions } from '../experience-data';
+import type { RadarQuestion } from './question-bank';
 import { generatedQuestions } from './question-bank';
 import { extendedQuestions } from './question-bank-extended';
 import { deepQuestions } from './question-bank-v26-deep';
@@ -14,7 +15,7 @@ import { internationalQuestionsV49 } from './question-bank-international-v49';
  * A ordem preserva a precedência histórica; IDs repetidos mantêm a última
  * definição, como acontecia no agregador anterior de App.tsx.
  */
-export const ALL_QUESTIONS = Array.from(new Map([
+export const ALL_QUESTIONS: RadarQuestion[] = Array.from(new Map([
   ...questions,
   ...generatedQuestions,
   ...extendedQuestions,
@@ -25,4 +26,7 @@ export const ALL_QUESTIONS = Array.from(new Map([
   ...internationalQuestionsV47,
   ...internationalQuestionsV48,
   ...internationalQuestionsV49
-].map(question => [question.id, question])).values());
+].map(question => {
+  const normalized = { ...question, origin: question.origin ?? 'original' };
+  return [normalized.id, normalized];
+})).values()) as RadarQuestion[];
