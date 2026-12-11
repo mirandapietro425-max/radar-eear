@@ -70,19 +70,15 @@ Perto da superfície de um astro, `g = GM/R²`; a uma distância `r` do centro, 
 
 Para uma mola ideal dentro do regime elástico, a força restauradora é proporcional à deformação e aponta em sentido oposto a ela:
 
-\[
-F_e=-kx,
-\]
+`Fₑ = −kx`
 
 em que (k) é a constante elástica, em N/m, e (x) é a deformação em relação ao comprimento natural. O sinal negativo expressa o sentido restaurador. Em módulo, (F_e=k|x|). A energia potencial elástica armazenada é (E_{pe}=kx^2/2). Não use a lei de Hooke fora do intervalo em que a mola se comporta aproximadamente de forma linear.
 
 ### Quantidade de movimento, impulso e conservação
 
-A quantidade de movimento linear de um corpo é \(\vec p=m\vec v\). O impulso de uma força resultante em um intervalo é a variação da quantidade de movimento:
+A quantidade de movimento linear de um corpo é `p⃗=mv⃗`. O impulso de uma força resultante em um intervalo é a variação da quantidade de movimento:
 
-\[
-\vec I=\vec F_{méd}\,\Delta t=\Delta\vec p.
-\]
+`I⃗ = F⃗_médio · Δt = Δp⃗`
 
 Em um gráfico força-tempo, a área algébrica representa o impulso. Uma força grande aplicada por pouco tempo pode produzir a mesma variação de momento que uma força menor atuando por mais tempo.
 
@@ -94,9 +90,7 @@ Se a resultante externa sobre um sistema é nula ou o impulso externo é desprez
 
 Para partículas em uma dimensão, a posição do centro de massa é:
 
-\[
-x_{CM}=\frac{m_1x_1+m_2x_2+\cdots+m_nx_n}{m_1+m_2+\cdots+m_n}.
-\]
+`x_CM = (m₁x₁ + m₂x₂ + ... + mₙxₙ) / (m₁ + m₂ + ... + mₙ)`
 
 O centro de massa é uma média ponderada pelas massas, não necessariamente o centro geométrico. Em um campo gravitacional praticamente uniforme, o centro de gravidade coincide aproximadamente com o centro de massa. Em problemas de equilíbrio, a estabilidade depende também da posição da linha de ação do peso em relação à base de apoio.
 
@@ -104,16 +98,14 @@ O centro de massa é uma média ponderada pelas massas, não necessariamente o c
 
 O momento de uma força em relação a um ponto mede sua capacidade de produzir rotação:
 
-\[
-\tau=rF\,\mathrm{sen}\,\theta=F d_\perp,
-\]
+`τ = rF sen θ = F · d⊥`
 
 em que (r) é a distância do ponto de referência ao ponto de aplicação, (\theta) é o ângulo entre o vetor posição e a força e (d_\perp) é o braço de alavanca perpendicular. A unidade é N·m. Uma força aplicada na direção do braço tem torque nulo; uma força perpendicular produz o maior módulo para aquele (r).
 
 Para equilíbrio estático de um corpo extenso, devem valer simultaneamente:
 
-- \(\sum\vec F=\vec 0\): não há aceleração translacional;
-- \(\sum\tau=0\): não há aceleração angular em torno do eixo escolhido.
+- `\sumF⃗=\vec 0`: não há aceleração translacional;
+- `\sum\tau=0`: não há aceleração angular em torno do eixo escolhido.
 
 Escolha um ponto de rotação que elimine forças desconhecidas do cálculo quando isso simplificar a conta. Defina um sentido de rotação positivo e mantenha a convenção em todos os termos.
 
