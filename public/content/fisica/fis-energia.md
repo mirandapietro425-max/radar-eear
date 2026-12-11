@@ -116,6 +116,34 @@ Um carrinho de `2 kg`, a `6 m/s`, colide com outro de `4 kg` em repouso e ambos 
 
 A energia cinética final não é igual à inicial, pois a colisão é perfeitamente inelástica. O momento, porém, conserva-se se o impulso externo durante o choque for desprezível.
 
+## Complemento de teoria — colisões, impulso e conservação
+
+### Colisões em uma dimensão
+
+Durante uma colisão de curta duração, as forças internas entre os corpos podem ser muito grandes, mas formam pares de ação e reação. Se o impulso externo sobre o sistema for desprezível, a quantidade de movimento total antes e depois é a mesma:
+
+m₁v₁ + m₂v₂ = m₁v₁' + m₂v₂'.
+
+O sinal das velocidades indica o sentido escolhido como positivo. Não use apenas os módulos: um corpo que se move para a esquerda deve receber velocidade negativa se a direita foi escolhida positiva.
+
+Na colisão **elástica**, conservam-se o momento linear e a energia cinética total. Na **inelástica**, conserva-se o momento linear (para sistema isolado), mas parte da energia cinética transforma-se em deformação, calor, som ou energia interna. Na perfeitamente inelástica, os corpos permanecem unidos e compartilham velocidade final:
+
+v_f = (m₁v₁ + m₂v₂)/(m₁ + m₂).
+
+Essa expressão é uma aplicação direta da conservação do momento, não da conservação da energia cinética.
+
+### Coeficiente de restituição
+
+Em uma colisão unidimensional, o coeficiente de restituição e compara a rapidez relativa de afastamento à de aproximação: e = (velocidade relativa após)/(velocidade relativa antes), usando módulos e sentidos coerentes. No modelo ideal, e = 1 caracteriza colisão elástica; e = 0, colisão perfeitamente inelástica; valores intermediários indicam perda parcial de energia cinética. Não confunda o coeficiente com a fração de energia conservada: a relação entre eles depende das massas e da situação.
+
+**Exemplo autoral.** Um carrinho de 2 kg a 4 m/s colide e fica preso a outro de 2 kg inicialmente parado. Pela conservação do momento, 2·4 + 2·0 = (2+2)v_f, logo v_f = 2 m/s. Antes, a energia cinética era 16 J; depois, ½·4·2² = 8 J. O momento foi conservado, mas a energia cinética caiu 8 J.
+
+### Impulso em força variável
+
+Quando a força varia no tempo, o impulso corresponde à área algébrica sob o gráfico F × t. Áreas acima do eixo do tempo são positivas e abaixo, negativas. Em um intervalo, a força média satisfaz F_méd = impulso/Δt. Um mesmo impulso pode resultar de uma força pequena aplicada por mais tempo ou de uma força maior por intervalo curto.
+
+Em segurança e frenagem, aumentar o tempo de desaceleração pode reduzir a força média para a mesma variação de momento. Isso ajuda a interpretar airbags, zonas deformáveis e amortecimento sem afirmar que a energia desaparece: parte dela é transferida ou dissipada em outras formas.
+
 ## Erros comuns e como corrigi-los
 
 - **Usar `W = Fd` sem ângulo:** considere `cos θ` e use a componente paralela ao deslocamento.
