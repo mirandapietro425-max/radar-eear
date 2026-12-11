@@ -13,6 +13,8 @@ export function ExamCountdown({ compact = false }: { compact?: boolean }) {
   let title = '';
   let detail = '';
   let source = '';
+  let amendmentSource = '';
+  let calendarNote = '';
 
   if (s.kind === 'exam-ahead') {
     big = String(s.days); unit = s.days === 1 ? 'dia' : 'dias';
@@ -23,6 +25,8 @@ export function ExamCountdown({ compact = false }: { compact?: boolean }) {
     big = 'Hoje'; title = `Dia da prova do ${s.edition.label}`; detail = 'Boa prova! Confira local e horário na fonte oficial.'; source = s.edition.source;
   } else if (s.kind === 'post-exam') {
     source = examTimelines[s.edition.id]?.source ?? s.edition.source;
+    amendmentSource = examTimelines[s.edition.id]?.amendmentSource ?? '';
+    calendarNote = examTimelines[s.edition.id]?.calendarNote ?? '';
     if (s.next) {
       const oneDay = !s.next.phase.end; // evento de um dia só: "Hoje"; intervalo em curso: "Agora"
       big = s.next.ongoing ? (oneDay ? 'Hoje' : 'Agora') : String(s.next.days);
@@ -53,10 +57,14 @@ export function ExamCountdown({ compact = false }: { compact?: boolean }) {
             A prova do <b>{s.edition.label}</b> já foi realizada. A <b>próxima edição ainda não tem datas divulgadas</b> — o Radar não estima datas.
             {ref && <> Como referência histórica, no {ref.label} as inscrições abriram em {fmtDate(ref.inscriptionStart)} e a prova foi em {fmtDate(ref.examDate)}.</>}
           </p>
+          {calendarNote && <p className="x-countdown-note">{calendarNote}</p>}
           {!compact && s.upcoming.length > 0 && (
             <ol className="x-phase-list">
               {s.upcoming.map((p) => (
-                <li key={p.id}><time>{fmtDate(p.start)}{p.end ? ` → ${fmtDate(p.end)}` : ''}</time><span>{p.label}</span></li>
+                <li key={p.id}>
+                  <time>{fmtDate(p.start)}{p.end ? ` → ${fmtDate(p.end)}` : ''}</time>
+                  <span>{p.label}{p.note && <small className="x-phase-note">{p.note}</small>}</span>
+                </li>
               ))}
             </ol>
           )}
@@ -64,7 +72,8 @@ export function ExamCountdown({ compact = false }: { compact?: boolean }) {
       )}
 
       <div className="x-countdown-links">
-        {source && <a className="text-link" href={source} target="_blank" rel="noreferrer">Ver fonte <ExternalLink size={12} aria-hidden="true" /></a>}
+        {source && <a className="text-link" href={source} target="_blank" rel="noreferrer">Ver fonte oficial <ExternalLink size={12} aria-hidden="true" /></a>}
+        {amendmentSource && <a className="text-link" href={amendmentSource} target="_blank" rel="noreferrer">Ver alteração do calendário <ExternalLink size={12} aria-hidden="true" /></a>}
         <Link className="text-link" href="/edital">Edital e provas anteriores</Link>
       </div>
     </section>
