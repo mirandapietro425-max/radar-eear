@@ -10,24 +10,78 @@ const ALLOWED_PREFIXES = [
   '/mapa-do-edital', '/tutor', '/progresso', '/conquistas', '/perfil', '/cronometro', '/edital'
 ];
 
+const MAX_MESSAGE_CHARS = 1200;
+const MAX_HISTORY_ITEMS = 8;
+const MAX_HISTORY_CHARS = 1200;
+const MAX_CONTEXT_CHARS = 180;
+const MAX_HINTS = 8;
+const PROVIDER_TIMEOUT_MS = 15000;
+
 function safePath(value) {
   const path = String(value || '').trim();
   if (!path.startsWith('/') || path.startsWith('//') || /^https?:/i.test(path)) return undefined;
   return ALLOWED_PREFIXES.some(prefix => prefix === '/' ? path === '/' : path === prefix || path.startsWith(prefix));
 }
 
-const KNOWLEDGE_SOURCE_HOSTS = new Set([
-  'pt.wikipedia.org','pt.wikibooks.org','pluralism.org','quranenc.com',
-  'watch.thechosen.tv','support.thechosen.tv','pt.khanacademy.org',
-  'www.gutenberg.org','developers.sefaria.org','www.sed.sc.gov.br','ambiente.educacao.ba.gov.br'
-]);
+function shortText(value, limit) {
+  return typeof value === 'string' ? value.trim().slice(0, limit) : '';
+}
+
+function normalizeContext(value) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return {};
+  const entity = value.entity && typeof value.entity === 'object' && !Array.isArray(value.entity)
+    ? {
+        type: shortText(value.entity.type, 40),
+        id: shortText(value.entity.id, 100),
+        title: shortText(value.entity.title, MAX_CONTEXT_CHARS),
+        subject: shortText(value.entity.subject, 80),
+        placeId: shortText(value.entity.placeId, 100)
+      }
+    : undefined;
+  return {
+    path: safePath(value.path) || '/',
+    label: shortText(value.label, 80) || 'RADAR EEAR',
+    ...(entity ? { entity } : {})
+  };
+}
+
+function normalizeHints(value) {
+  if (!Array.isArray(value)) return [];
+  return value.slice(0, MAX_HINTS).map(hint => {
+    if (!hint || typeof hint !== 'object' || Array.isArray(hint)) return null;
+    const path = safePath(hint.path);
+    const title = shortText(hint.title, MAX_CONTEXT_CHARS);
+    if (!path || !title) return null;
+    return {
+      kind: shortText(hint.kind, 40),
+      title,
+      path,
+      id: shortText(hint.id, 100)
+    };
+  }).filter(Boolean);
+}
+
+function normalizeHistory(value) {
+  if (!Array.isArray(value)) return [];
+  return value.slice(-MAX_HISTORY_ITEMS).map(item => {
+    if (!item || typeof item !== 'object' || Array.isArray(item)) return null;
+    const content = shortText(item.content, MAX_HISTORY_CHARS);
+    if (!content) return null;
+    return { role: item.role === 'assistant' ? 'assistant' : 'user', content };
+  }).filter(Boolean);
+}
 
 function safeKnowledgeUrl(value) {
   const raw = String(value || '').trim();
   if (raw.startsWith('/content/') || raw.startsWith('/questions/')) return raw;
   try {
     const url = new URL(raw);
-    return url.protocol === 'https:' && KNOWLEDGE_SOURCE_HOSTS.has(url.hostname) ? url.toString() : undefined;
+    const allowed = new Set([
+      'pt.wikipedia.org','pt.wikibooks.org','pluralism.org','quranenc.com',
+      'watch.thechosen.tv','support.thechosen.tv','pt.khanacademy.org',
+      'www.gutenberg.org','developers.sefaria.org','www.sed.sc.gov.br','ambiente.educacao.ba.gov.br'
+    ]);
+    return url.protocol === 'https:' && allowed.has(url.hostname) ? url.toString() : undefined;
   } catch {
     return undefined;
   }
@@ -35,14 +89,14 @@ function safeKnowledgeUrl(value) {
 
 function normalizeKnowledge(value) {
   if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
-  const summary = typeof value.summary === 'string' ? value.summary.trim().slice(0, 1800) : '';
+  const summary = shortText(value.summary, 1800);
   if (summary.length < 40) return null;
   return {
-    title: typeof value.title === 'string' ? value.title.slice(0, 180) : 'Material de estudo',
+    title: shortText(value.title, 180) || 'Material de estudo',
     summary,
-    example: typeof value.example === 'string' ? value.example.slice(0, 700) : '',
-    detail: typeof value.detail === 'string' ? value.detail.slice(0, 900) : '',
-    source: typeof value.source === 'string' ? value.source.slice(0, 220) : 'Fonte do RADAR',
+    example: shortText(value.example, 700),
+    detail: shortText(value.detail, 900),
+    source: shortText(value.source, 220) || 'Fonte do RADAR',
     sourceUrl: safeKnowledgeUrl(value.sourceUrl) || ''
   };
 }
@@ -53,7 +107,7 @@ function normalizeAction(action) {
   return {
     type: 'navigate',
     path: String(action.path),
-    label: typeof action.label === 'string' ? action.label.slice(0, 80) : 'Abrir'
+    label: shortText(action.label, 80) || 'Abrir'
   };
 }
 
@@ -70,14 +124,17 @@ export default async function handler(req, res) {
   const apiKey = process.env.OPENAI_API_KEY;
   if (!apiKey) return res.status(503).json({ message: 'OPENAI_API_KEY não configurada no servidor.' });
 
-  const body = req.body || {};
-  const message = String(body.message || '').trim();
-  const context = body.context && typeof body.context === 'object' ? body.context : {};
-  const hints = Array.isArray(body.hints) ? body.hints.slice(0, 12) : [];
-  const history = Array.isArray(body.history) ? body.history.slice(-8) : [];
-  const knowledge = normalizeKnowledge(body.knowledge);
+  const body = req.body && typeof req.body === 'object' && !Array.isArray(req.body) ? req.body : {};
+  const message = shortText(body.message, MAX_MESSAGE_CHARS + 1);
   if (!message) return res.status(400).json({ message: 'Mensagem vazia.' });
+  if (message.length > MAX_MESSAGE_CHARS) {
+    return res.status(413).json({ message: 'A mensagem é muito longa. Envie até 1.200 caracteres.' });
+  }
 
+  const context = normalizeContext(body.context);
+  const hints = normalizeHints(body.hints);
+  const history = normalizeHistory(body.history);
+  const knowledge = normalizeKnowledge(body.knowledge);
   const baseUrl = String(process.env.OPENAI_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, '');
   const model = String(process.env.OPENAI_MODEL || 'gpt-4o-mini');
   const system = [
@@ -101,15 +158,18 @@ export default async function handler(req, res) {
 
   const messages = [
     { role: 'system', content: system },
-    ...history.map(m => ({ role: m.role === 'assistant' ? 'assistant' : 'user', content: String(m.content || '') })),
+    ...history,
     { role: 'user', content: message }
   ];
 
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), PROVIDER_TIMEOUT_MS);
   try {
     const response = await fetch(`${baseUrl}/chat/completions`, {
       method: 'POST',
       headers: { 'content-type': 'application/json', authorization: `Bearer ${apiKey}` },
-      body: JSON.stringify({ model, messages, temperature: 0.2, max_tokens: 220 })
+      body: JSON.stringify({ model, messages, temperature: 0.2, max_tokens: 220 }),
+      signal: controller.signal
     });
     const payload = await response.json().catch(() => ({}));
     if (!response.ok) return res.status(response.status).json({ message: payload?.error?.message || 'Falha no provedor de IA.' });
@@ -123,5 +183,7 @@ export default async function handler(req, res) {
     return res.status(200).json({ reply: cleaned.slice(0, 1800) || 'Não consegui formular uma resposta agora.', source: 'ai', reference: knowledge?.sourceUrl ? { title: knowledge.source, url: knowledge.sourceUrl } : undefined });
   } catch {
     return res.status(502).json({ message: 'Não foi possível falar com o provedor de IA agora.' });
+  } finally {
+    clearTimeout(timeout);
   }
 }
