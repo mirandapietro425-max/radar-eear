@@ -146,8 +146,8 @@ O second conditional descreve situação hipotética ou improvável no presente/
 
 **Escopo V53:** \`english-intermediate\` — Opção 2/BCT.
 
-### Reported speech — refuse + to-infinitive
-O verbo **refuse** é seguido de to-infinitive: “The mechanic refused to sign the form.” Não use infinitivo sem “to” nem gerúndio nesse padrão.
+### Articles — definite article with a defining relative clause
+Use **the** when the noun refers to a specific, identifiable person, object or place. A defining relative clause can identify the intended noun: “the hangar where the aircraft was inspected”. The article is not chosen only by the noun's countability; the context determines whether the reference is specific.
 
 **Escopo V53:** \`english-basic\` — Opção 1.
 
