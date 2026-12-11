@@ -17,7 +17,7 @@ O Anexo IV separa Inglês em:
 - **Opção 2 — BCT — Intermediário:** programa intermediário para a especialidade de Controle de Tráfego Aéreo.
 
 A V53 registra essa distinção por metadado em cada questão:
-- **english-basic:** 7 questões — uma em cada módulo de Inglês.
+- **english-basic:** 7 questões — uma em cada módulo de Inglês, incluindo artigo definido em referência identificável.
 - **english-intermediate:** 7 questões — uma em cada módulo de Inglês.
 
 A classificação editorial de dificuldade (intermediária ou avançada) é independente da categoria oficial de Inglês. Por isso, uma questão avançada da coleção english-basic não altera o nível básico prescrito para a Opção 1.
@@ -30,7 +30,7 @@ Na prática por módulos e nos simulados, o filtro pode mostrar Opção 1, Opç�
 Modalização epistêmica e graus de certeza; alusão intertextual; particípios abundantes; derivação parassintética; complemento nominal; oração consecutiva; concordância com pronomes de tratamento e sujeito composto posposto; regência de favorável; crase em horários; prosopopeia; gradação; tritongo/hiato e proparoxítonas.
 
 ### Inglês
-Para Opção 1/básico: obrigação versus recomendação em leitura; sufixos -less e -ful; zero conditional; possessive pronouns; pedidos com could; otherwise; refuse + to-infinitive.
+Para Opção 1/básico: obrigação versus recomendação em leitura; sufixos -less e -ful; zero conditional; possessive pronouns; pedidos com could; otherwise; artigo definido em contexto especificado.
 
 Para Opção 2/BCT/intermediário: conclusão qualificada em texto técnico; collocations técnicas; second conditional; which em conjunto limitado; might para possibilidade cautelosa; furthermore; admit + gerund.
 
