@@ -66,3 +66,6 @@ O assistente também consulta uma camada de recuperação de conhecimento adapta
 - Isso é **RAG (recuperação + contexto)**, não fine-tuning nem treinamento permanente dos pesos do modelo. Novos materiais entram por revisão editorial da base.
 
 O conteúdo da série The Chosen é protegido: o RADAR guarda orientação de estudo e links oficiais, não roteiros, legendas ou diálogos. Para traduções bíblicas e do Alcorão, os direitos devem ser verificados por edição/tradutor.
+
+
+A validação automatizada desta implementação está definida em `.github/workflows/assistant-knowledge-validation.yml`.
