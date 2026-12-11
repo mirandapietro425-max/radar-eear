@@ -1,4 +1,4 @@
-import { makeV49Set, type V49QuestionSpec } from './question-bank-v49-utils';
+import { makeV49Set, type V49QuestionSpec } from './question-bank-v49-utils.ts';
 const specs: V49QuestionSpec[] = [
   [
     "pt-leitura",
