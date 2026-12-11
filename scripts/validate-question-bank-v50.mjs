@@ -54,7 +54,7 @@ const expectedAnswers = new Map([
   ['inverse of a rational function and excluded value', '(1+2x)/(1−x), x≠1'],
   ['interquartile range with an explicit median-of-halves convention', '5'],
   ['law of sines in a non-right triangle', '8√2 cm'],
-  ['Coulomb's law between point charges', '0.60 N'],
+  ["Coulomb's law between point charges", "0.60 N"],
   ['magnetic force on a moving charge', '0.030 N'],
   ['one-dimensional elastic collision of unequal masses', '−2 m/s and 4 m/s'],
   ['Bernoulli pressure difference between two flow speeds', '16,000 Pa'],
