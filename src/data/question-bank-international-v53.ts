@@ -70,12 +70,12 @@ const portugueseV53: V53Spec[] = [
     'analisarás / devolverás',
     'analisarão / devolverão'
   ],1,'Pronomes de tratamento, inclusive “Vossa Senhoria”, exigem verbo na terceira pessoa gramatical. Mesmo quando o interlocutor é uma única pessoa, não se usa a segunda pessoa verbal.','intermediária','aplicar a concordância de verbos com pronomes de tratamento','Fazer o verbo concordar com a pessoa real a quem se fala, e não com a forma gramatical do pronome.','Memorize que Vossa Senhoria e Vossa Excelência levam verbo na terceira pessoa: Vossa Senhoria encaminhará.'],
-  ['pt-concordancia','Português','Concordância','concordância com sujeito composto posposto','Assinale a frase em que a concordância verbal está adequada:',[
-    'Foi revisado o relatório técnico e as planilhas.',
-    'Foi revisados o relatório técnico e as planilhas.',
-    'Foram revisados o relatório técnico e as planilhas.',
-    'Foram revisado o relatório técnico e as planilhas.'
-  ],2,'O sujeito composto “o relatório técnico e as planilhas” está posposto ao verbo e exige, na construção apresentada, concordância no plural: “foram revisados”. O particípio também concorda com o conjunto nominal.','avançada','estabelecer concordância verbal e nominal com sujeito composto posposto','Fazer o verbo concordar apenas com o primeiro núcleo que aparece depois dele.','Localize todos os núcleos do sujeito e confira tanto a flexão do verbo quanto a do particípio.'],
+  ['pt-concordancia','Português','Concordância','concordância verbal e nominal com sujeito composto anteposto','Assinale a frase em que a concordância verbal e nominal está integralmente adequada:',[
+    'O relatório técnico e as planilhas foi revisado.',
+    'O relatório técnico e as planilhas foram revisada.',
+    'O relatório técnico e as planilhas foram revisados.',
+    'O relatório técnico e as planilhas foi revisados.'
+  ],2,'O sujeito composto aparece antes do verbo e possui dois núcleos: “relatório” e “planilhas”. Por isso, o verbo fica no plural (“foram”) e o particípio concorda com o conjunto no masculino plural (“revisados”).','avançada','estabelecer concordância verbal e nominal com sujeito composto posposto','Fazer o verbo concordar apenas com o primeiro núcleo que aparece depois dele.','Localize todos os núcleos do sujeito e confira tanto a flexão do verbo quanto a do particípio.'],
 
   ['pt-regencia','Português','Regência e crase','regência nominal do adjetivo favorável','Complete de acordo com a regência nominal: “A comissão emitiu parecer favorável ___ revisão do procedimento.”',[
     'a',
@@ -196,12 +196,12 @@ const englishV53: V53Spec[] = [
     'Otherwise'
   ],1,'“Furthermore” adds another point of support. “Nevertheless” signals contrast, “instead” signals replacement, and “otherwise” introduces a consequence or alternative condition.','avançada','interpret additive discourse markers in a technical argument','Confuse addition with contrast or consequence.','Identify the logical relation between the sentences before choosing the connector.','english-intermediate'],
 
-  ['en-reported','Inglês','Reported speech and advanced usage','definite article with a defining relative clause','Choose the correct article: “The technicians returned to ___ hangar where the aircraft had been inspected earlier.”',[
+  ['en-reported','Inglês','Reported speech and advanced usage','definite article with a previously identified location','Choose the correct article: “The team had booked hangar 3 for the inspection. After the briefing, the technicians returned to ___ hangar to finish the work.”',[
     'a',
     'an',
     'the',
     'no article'
-  ],2,'The defining relative clause “where the aircraft had been inspected earlier” identifies a particular hangar. The definite article “the” is therefore required before the singular countable noun.','intermediária','use the definite article before a specific noun identified by a defining relative clause','Choose an indefinite article even though the relative clause identifies a particular, recoverable place.','Use “the” when the context identifies which specific person, object or place is meant.','english-basic'],
+  ],2,'The first sentence identifies a specific location: hangar 3. The later reference points back to that same known hangar, so the definite article “the” is required.','intermediária','use the definite article when referring back to a location already identified','Choose an indefinite article even though the location was identified earlier in the context.','Check whether the location is being introduced for the first time or refers back to a specific place already mentioned.','english-basic'],
   ['en-reported','Inglês','Reported speech and advanced usage','admit followed by a gerund in reported speech','The technician said: “I ignored the warning yesterday.” Choose the correct report:',[
     'The technician admitted to ignore the warning.',
     'The technician admitted ignoring the warning.',
