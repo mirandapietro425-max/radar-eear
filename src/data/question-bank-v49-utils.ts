@@ -40,10 +40,11 @@ export function makeV49Set(prefix: string, specs: V49QuestionSpec[]): RadarQuest
     return {
       id: 'int-v49-' + prefix + '-' + (index + 1),
       subject, topic, subtopic, prompt, options, answer, explanation, difficulty,
-      origin: src ? 'curated' : 'autoral/similar',
+      origin: src ? 'curated' as const : 'autoral/similar' as const,
       source: src
         ? 'Questão adaptada e traduzida de “' + src.title + '”, de ' + src.author + ', Numbas, CC BY 4.0 (' + src.url + '). Dados e formulação foram alterados. Não é questão oficial da EEAR.'
         : 'Questão original do RADAR EEAR, redigida com base no programa do CFS 2/2027 e em fontes pedagógicas abertas consultadas como referência; enunciado, dados, alternativas e resolução são próprios. Não é questão oficial da EEAR.',
+      sourceUrl: src?.url,
       sourceBasis: src ? src.basis : 'Elaboração autoral RADAR EEAR. Pesquisa de escopo e nível em materiais didáticos abertos e no programa oficial; não houve cópia nem adaptação de enunciado protegido. Fontes e links externos estão documentados no relatório V49.',
       skill, commonError,
       whyWrong: 'As alternativas incorretas representam erros plausíveis de interpretação, procedimento, sinal, unidade, domínio ou regra gramatical. A explicação identifica a condição decisiva para a resposta correta.',
