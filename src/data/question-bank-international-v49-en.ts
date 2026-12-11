@@ -200,7 +200,7 @@ const specs: V49QuestionSpec[] = [
     "Inglês",
     "Connectors and prepositions",
     "although versus despite",
-    "Choose the grammatically correct sentence:",
+    "Choose the sentence that is grammatically correct in standard written English:",
     [
       "Despite the weather was poor, the trial continued.",
       "Although the weather was poor, the trial continued.",
