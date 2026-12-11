@@ -134,6 +134,49 @@ Resolver `2^{x+1}=16` equivale a reconhecer `16=2^4`; logo `x+1=4` e `x=3`. Se a
 
 Se `f(u)=u²+1` e `g(x)=x-3`, então `(f∘g)(x)=(x-3)²+1`, enquanto `(g∘f)(x)=x²-2`. Com `f(u)=√u`, a composição `f∘g` exigiria `g(x)≥0`.
 
+## Complemento de teoria — classificação de funções, módulo e logaritmos
+
+### Injetora, sobrejetora e bijetora
+
+Uma função é **injetora** quando elementos diferentes do domínio têm imagens diferentes. Em termos gráficos, qualquer reta horizontal corta o gráfico no máximo uma vez. É **sobrejetora** quando todo elemento do contradomínio é imagem de pelo menos um elemento do domínio. É **bijetora** quando é simultaneamente injetora e sobrejetora; nesse caso, cada elemento do contradomínio corresponde a exatamente um elemento do domínio e existe função inversa.
+
+A classificação depende do domínio e do contradomínio declarados. A expressão f(x) = x², por exemplo, não é injetora em ℝ porque f(−2) = f(2), mas se o domínio for [0,∞) e o contradomínio também [0,∞), ela se torna bijetora. Não classifique uma função apenas olhando a fórmula: confira os conjuntos indicados.
+
+### Função modular
+
+A função modular básica é f(x) = |x|. Sua definição por partes é f(x) = x, se x ≥ 0, e f(x) = −x, se x < 0. O gráfico tem formato de V, vértice na origem, domínio ℝ e imagem [0,∞).
+
+Para resolver uma equação com módulo, lembre que |A| = k:
+- se k < 0, não há solução;
+- se k = 0, A = 0;
+- se k > 0, A = k ou A = −k.
+
+Para inequações, interprete a distância: |x − a| < r significa que a distância entre x e a é menor que r, portanto a − r < x < a + r. Já |x − a| > r representa os valores fora desse intervalo. Se houver outras expressões dentro do módulo, determine os intervalos em que o sinal muda antes de retirar as barras.
+
+**Exemplo autoral.** |2x − 6| = 4 equivale a 2x − 6 = 4 ou 2x − 6 = −4. As soluções são x = 5 e x = 1. Ambas devem ser substituídas na equação inicial para confirmar.
+
+### Função logarítmica e propriedades
+
+A função f(x) = logₐ x é definida para x > 0, com a > 0 e a ≠ 1. É crescente se a > 1 e decrescente se 0 < a < 1. Seu gráfico cruza o eixo x em x = 1, pois logₐ1 = 0; não cruza o eixo y porque x = 0 não pertence ao domínio.
+
+O logaritmo responde à pergunta: “a que expoente devo elevar a base para obter o argumento?” Assim, log₂8 = 3 porque 2³ = 8. As propriedades fundamentais são:
+- logₐ(xy) = logₐx + logₐy;
+- logₐ(x/y) = logₐx − logₐy;
+- logₐ(xʳ) = r logₐx;
+- mudança de base: logₐx = log_bx/log_ba.
+
+Todas as propriedades exigem argumentos positivos e bases válidas. A soma de logaritmos só pode ser transformada em logaritmo de produto quando a base é a mesma. Não se pode distribuir logaritmo sobre soma: logₐ(x + y) não é, em geral, logₐx + logₐy.
+
+**Exemplo autoral.** log₃(x − 1) = 2 exige primeiro x − 1 > 0. Pela definição, x − 1 = 3² = 9, logo x = 10, que satisfaz o domínio. A condição de existência faz parte da solução.
+
+### Composição e inversa: leitura algébrica e gráfica
+
+A composição (f ∘ g)(x) significa f(g(x)): aplique primeiro g e depois f. O domínio da composição contém os valores x do domínio de g para os quais g(x) também pertence ao domínio de f. Em geral, f ∘ g não é igual a g ∘ f.
+
+A função inversa desfaz o efeito da função original. Para encontrá-la, escreva y = f(x), troque x por y e isole y. Isso só define uma função inversa no domínio escolhido se a função for bijetora entre os conjuntos declarados. Graficamente, os gráficos de f e f⁻¹ são simétricos em relação à reta y = x.
+
+**Exemplo autoral.** Se f(x) = 2x + 3, então y = 2x + 3; trocando as letras, x = 2y + 3, logo y = (x − 3)/2. Portanto f⁻¹(x) = (x − 3)/2. Verifique compondo: f(f⁻¹(x)) = x e f⁻¹(f(x)) = x.
+
 ## Erros comuns e como corrigi-los
 
 - **Confundir `r` com o termo seguinte:** subtraia dois termos consecutivos para achar a diferença; não use automaticamente `a_1`.
