@@ -114,7 +114,7 @@ const expectedAnswers = new Map([
   ['might for cautious possibility', 'The system might have a fault.'],
   ['otherwise to express the consequence of not following an instruction', 'otherwise'],
   ['furthermore as an additive discourse marker', 'Furthermore'],
-  ['refuse followed by a to infinitive', 'The mechanic refused to sign the form.'],
+  ['definite article with a defining relative clause', 'the'],
   ['admit followed by a gerund in reported speech', 'The technician admitted ignoring the warning.'],
   ['injectivity and surjectivity of a real function', 'The function is neither injective nor surjective.'],
   ['domain and image of an absolute value function', 'Domain ℝ and image [0,+∞).'],
