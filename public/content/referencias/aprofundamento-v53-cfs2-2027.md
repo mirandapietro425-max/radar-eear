@@ -53,10 +53,10 @@ Pronomes de tratamento como “Vossa Senhoria” e “Vossa Excelência” exige
 
 **Estratégia:** não use segunda pessoa verbal por causa da interlocução direta.
 
-### Concordância — sujeito composto posposto
-Quando o sujeito composto aparece depois do verbo, a concordância pode ser feita no plural com todos os núcleos: “Foram revisados o relatório e as planilhas”. A ordem verbo-sujeito não elimina os núcleos que determinam a concordância. O particípio em locução passiva concorda com o sujeito paciente.
+### Concordância — sujeito composto anteposto
+Quando o sujeito composto aparece antes do verbo, a concordância verbal no plural fica explícita: “O relatório e as planilhas foram revisados”. O particípio da voz passiva também concorda com o sujeito paciente, considerando o conjunto dos núcleos.
 
-**Estratégia:** localize todos os núcleos do sujeito, mesmo que venham depois do verbo, e confira a flexão do particípio.
+**Estratégia:** localize todos os núcleos do sujeito e confira tanto a flexão verbal quanto a nominal.
 
 ### Regência — adjetivo favorável
 O adjetivo **favorável** rege a preposição **a**: “parecer favorável ao pedido”, “decisão favorável à revisão”. Quando a preposição exigida encontra o artigo feminino “a”, ocorre crase. O adjetivo não rege, nessa construção normativa, “com” ou “por”.
@@ -146,8 +146,8 @@ Adjetivos mais longos formam com frequência o comparativo com **more + adjectiv
 
 **Escopo V53:** \`english-intermediate\` — Opção 2/BCT.
 
-### Articles — definite article with a defining relative clause
-Use **the** when the noun refers to a specific, identifiable person, object or place. A defining relative clause can identify the intended noun: “the hangar where the aircraft was inspected”. The article is not chosen only by the noun's countability; the context determines whether the reference is specific.
+### Articles — definite article with a previously identified location
+Use **the** when a noun refers back to a specific person, object or place already introduced in the context. If a team has booked hangar 3, a later sentence can refer to **the hangar** because the intended location is already identifiable. The article depends on the discourse context, not only on countability.
 
 **Escopo V53:** \`english-basic\` — Opção 1.
 
