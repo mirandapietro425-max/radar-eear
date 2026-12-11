@@ -125,6 +125,44 @@ Simplifique \((1-\cos^2x)/\sin x\). Pela identidade fundamental, o numerador é 
 
 Considere \(g(x)=2\cos(3x)+1\). A amplitude é 2, o período é \(2\pi/3\), a linha média é \(y=1\) e o intervalo de valores é \([-1,3]\). O coeficiente 3 comprime o gráfico horizontalmente; o termo +1 o desloca para cima, mas não aumenta a amplitude.
 
+## Complemento de teoria — fórmulas de adição, bissecção e equações
+
+### Fórmulas de adição e subtração de arcos
+
+As fórmulas permitem calcular razões de uma soma ou diferença sem conhecer diretamente o ângulo resultante:
+
+- sen(a + b) = sen a · cos b + cos a · sen b
+- sen(a − b) = sen a · cos b − cos a · sen b
+- cos(a + b) = cos a · cos b − sen a · sen b
+- cos(a − b) = cos a · cos b + sen a · sen b
+- tg(a ± b) = [tg a ± tg b] / [1 ∓ tg a · tg b], quando os denominadores e tangentes envolvidos estiverem definidos.
+
+Atenção ao sinal: no cosseno, a fórmula da soma usa subtração; a da diferença usa adição. Para conferir, faça um teste simples com b = 0: sen(a + 0) precisa resultar em sen a e cos(a + 0), em cos a.
+
+### Duplicação e bissecção
+
+As fórmulas de duplicação são:
+- sen(2a) = 2 sen a cos a;
+- cos(2a) = cos²a − sen²a = 1 − 2 sen²a = 2 cos²a − 1;
+- tg(2a) = 2 tg a / (1 − tg²a), quando a expressão estiver definida.
+
+As fórmulas de bissecção relacionam o ângulo pela metade:
+- sen²(a/2) = [1 − cos a]/2;
+- cos²(a/2) = [1 + cos a]/2;
+- tg(a/2) = sen a/[1 + cos a] = [1 − cos a]/sen a, em cada forma nos pontos em que o denominador não zera.
+
+Ao extrair raiz quadrada de sen²(a/2) ou cos²(a/2), considere o sinal do seno ou cosseno de acordo com o quadrante. A raiz principal é não negativa; não se pode escolher o sinal apenas por conveniência.
+
+**Exemplo autoral.** Para a = 60°, cos(2a) = cos 120° = −1/2. Pela identidade de duplicação, cos(2a) = 2 cos²60° − 1 = 2·(1/2)² − 1 = −1/2. As duas leituras concordam.
+
+### Equações trigonométricas
+
+No círculo trigonométrico, a equação sen x = sen α possui soluções x = α + 2kπ ou x = π − α + 2kπ. Para cos x = cos α, as soluções são x = 2kπ ± α. Para tg x = tg α, x = α + kπ. Em todos os casos, k é inteiro; depois de escrever a família geral, selecione apenas os valores do intervalo pedido.
+
+Para inequações, localize os pontos em que a igualdade ocorre e analise os sinais nos arcos entre eles. Seno e cosseno variam de −1 a 1; a tangente tem período π e não está definida em x = π/2 + kπ. Desenhar o ciclo costuma ser mais seguro que tentar memorizar uma sequência de sinais.
+
+**Exemplo autoral.** Resolva cos x = 1/2 em [0, 2π). O ângulo de referência é π/3 e o cosseno é positivo nos quadrantes I e IV. Portanto, x = π/3 ou x = 5π/3. A resposta inclui apenas os pontos do intervalo indicado, não todos os valores periódicos.
+
 ## Erros comuns e como corrigi-los
 
 - **Trocar oposto e adjacente:** redesenhe o ângulo e trace mentalmente o lado que fica diretamente em frente a ele.

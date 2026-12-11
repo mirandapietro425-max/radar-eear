@@ -144,6 +144,61 @@ Ajuste marcas de fala, pessoa, tempo e circunstância; a mudança depende do pon
 **Frase:** *Embora estivesse cansada, Joana revisou o texto.*  
 *Embora* introduz concessão: o cansaço era uma circunstância que poderia impedir a ação, mas não a impediu. Substituir por *porque* mudaria a relação para causa e produziria outro sentido; a troca serve como teste de compreensão.
 
+## Complemento de teoria — verbos, locuções e estilística
+
+### Modos, tempos e formas verbais
+
+O verbo organiza a predicação e localiza o processo no tempo. A flexão verbal informa pessoa, número, tempo, modo e, em construções específicas, voz. O **indicativo** apresenta o fato como algo afirmado ou situado no plano da realidade discursiva; o **subjuntivo** apresenta hipótese, desejo, dúvida, possibilidade ou avaliação; o **imperativo** formula ordem, pedido, conselho ou convite.
+
+Compare:
+- “O aluno **resolve** a questão.” — presente do indicativo.
+- “É possível que o aluno **resolva** a questão.” — presente do subjuntivo, exigido pela construção de possibilidade.
+- “**Resolva** a questão com atenção.” — imperativo afirmativo.
+
+Os tempos simples são formados por uma só forma verbal: *estudou*, *estudará*, *estudasse*. Os tempos compostos são formados por um auxiliar, normalmente **ter** ou **haver**, mais o particípio do verbo principal: *tinha estudado*, *haverá concluído*, *teria resolvido*. Não confunda tempo composto com qualquer locução verbal: “está estudando” combina auxiliar e gerúndio para indicar processo em curso, mas não é um tempo composto do mesmo tipo que “tem estudado”.
+
+### Classificação dos verbos e conjugação
+
+- **Regular:** mantém o modelo de conjugação, sem alteração inesperada no radical: *cantar → canto, cantava, cantarei*.
+- **Irregular:** apresenta alteração no radical ou nas terminações em relação ao modelo: *fazer → faço; dizer → digo*.
+- **Defectivo:** não apresenta todas as formas tradicionalmente previstas ou tem uso restrito em determinadas pessoas e tempos. A lacuna não deve ser preenchida por analogia automática.
+- **Abundante:** apresenta mais de uma forma para alguma flexão, frequentemente dois particípios: *aceitado/aceito*, *entregado/entregue*, *elegido/eleito*.
+
+Em muitos usos escolares, formas regulares do particípio aparecem com **ter/haver** (*tinha aceitado*) e formas curtas com **ser/estar** (*foi aceito*), mas há variação e exceções de uso consagrado. A análise deve observar o contexto e a norma de referência, não transformar a tendência em regra sem exceção.
+
+### Voz ativa, passiva e reflexiva
+
+Na voz ativa, o sujeito é agente da ação: “A equipe **revisou** o relatório.” Na passiva analítica, o objeto direto da ativa passa a sujeito paciente: “O relatório **foi revisado** pela equipe.” A estrutura mais comum é **ser + particípio**, com concordância do particípio com o sujeito paciente.
+
+A passiva sintética usa verbo transitivo direto ou direto e indireto acompanhado da partícula apassivadora **se**: “Publicaram-se os resultados.” O verbo concorda com o sujeito paciente (“os resultados”). Já em “Precisa-se de revisores”, o verbo fica na terceira pessoa do singular: o **se** indetermina o sujeito, pois o verbo exige preposição. Não classifique todo “se” como reflexivo.
+
+Na voz reflexiva, o sujeito pratica e recebe a ação: “A candidata preparou-se.” Na construção recíproca, mais de um sujeito pratica a ação um sobre o outro: “Os colegas cumprimentaram-se.” O contexto define se o pronome tem valor reflexivo, recíproco, apassivador ou indeterminador.
+
+### Classes e locuções: adjetiva e adverbial
+
+Uma locução adjetiva é um grupo de palavras, geralmente preposição + substantivo, que caracteriza outro nome: “relatório **de laboratório**” equivale, conforme o contexto, a “relatório **laboratorial**”. Uma locução adverbial modifica verbo, adjetivo, advérbio ou a oração: “respondeu **com cuidado**” (modo), “chegou **à noite**” (tempo), “estudou **em casa**” (lugar).
+
+A classe não depende apenas da palavra isolada, mas da função no período. Em “O piloto **fala alto**”, *alto* modifica o verbo e funciona como advérbio; em “O piloto é **alto**”, caracteriza o substantivo e funciona como adjetivo.
+
+### Figuras de linguagem: forma e efeito
+
+Figuras de linguagem são recursos expressivos que produzem efeitos de sentido. Para classificá-las, pergunte que relação foi criada e que efeito ela provoca.
+
+- **Metáfora:** aproximação implícita entre campos de sentido: “Aquela explicação foi uma bússola.”
+- **Comparação:** aproximação explícita, normalmente com *como*, *tal qual* ou expressão equivalente: “A explicação foi clara como um mapa.”
+- **Metonímia:** substituição por relação de proximidade: “Leu Machado de Assis” (a obra pelo autor).
+- **Personificação ou prosopopeia:** atribui ação ou característica humana a ser não humano: “O vento sussurrava.”
+- **Hipérbole:** exagero expressivo: “Esperei uma eternidade.”
+- **Eufemismo:** suaviza uma ideia: “Ele partiu” em lugar de “morreu”, conforme o contexto.
+- **Antítese:** aproxima ideias opostas: “entre o silêncio e o ruído”.
+- **Paradoxo:** reúne ideias aparentemente incompatíveis: “um silêncio ensurdecedor”.
+- **Ironia:** produz sentido diferente ou contrário ao literal, geralmente com crítica; depende do contexto e da intenção.
+- **Anáfora:** repetição no início de segmentos: “Estuda hoje, estuda amanhã, estuda sempre.”
+- **Aliteração:** repetição expressiva de sons consonantais; **assonância**, de sons vocálicos.
+- **Onomatopeia:** imitação de som: “tic-tac”, “pum”.
+
+Não confunda figura com simples erro lógico. A questão costuma pedir o efeito da escolha: intensificação, crítica, humor, musicalidade, contraste, condensação ou criação de imagem.
+
 ## Erros comuns e como corrigi-los
 
 1. **Confundir acento tônico com acento gráfico.** Corrija pronunciando a palavra e só depois verificando a norma escrita.

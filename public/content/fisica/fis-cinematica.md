@@ -106,6 +106,50 @@ Suponha que `v` cresça linearmente de `0` a `6 m/s` em `3 s` e permaneça em `6
 
 Uma roda de raio `0,50 m` completa duas voltas por segundo. Então `f = 2 Hz`, `ω = 2π·2 = 4π rad/s` e a rapidez tangencial é `v = ωR = 2π m/s`, aproximadamente `6,28 m/s`. A aceleração centrípeta vale `v²/R = 8π² m/s²`; ela aponta para o centro mesmo quando a rapidez é constante.
 
+## Complemento de teoria — grandezas, vetores e ordem de grandeza
+
+### Notação científica e ordem de grandeza
+
+A notação científica escreve um número como a × 10ⁿ, com 1 ≤ |a| < 10 e n inteiro. Ela facilita comparar escalas, multiplicar grandezas e evitar zeros excessivos. Na multiplicação, multiplicam-se os coeficientes e somam-se os expoentes; na divisão, dividem-se os coeficientes e subtraem-se os expoentes.
+
+A ordem de grandeza é uma potência de dez que representa a escala aproximada de um valor. Ela não é o mesmo que arredondar para um número inteiro: 8 × 10³ está mais próximo, em escala multiplicativa, de 10⁴ do que de 10³. Declare o critério adotado quando uma questão exigir estimativa e use unidades coerentes antes de comparar.
+
+### Componentes de vetores
+
+Uma grandeza vetorial tem módulo, direção e sentido. Para um vetor F que forma ângulo θ com o eixo horizontal positivo, suas componentes são Fₓ = F cos θ e Fᵧ = F sen θ. O sinal depende do quadrante: um componente pode ser negativo mesmo que o módulo do vetor seja positivo.
+
+A resultante é encontrada somando componentes: Rₓ = ΣFₓ e Rᵧ = ΣFᵧ. Seu módulo é R = √(Rₓ² + Rᵧ²), e o ângulo deve ser obtido considerando o quadrante correto. Não some módulos quando as forças não apontam na mesma direção.
+
+**Exemplo autoral.** Uma força de 10 N forma 30° com o eixo x positivo. Então Fₓ = 10 cos 30° = 5√3 N e Fᵧ = 10 sen 30° = 5 N. A resultante de componentes tem módulo √[(5√3)² + 5²] = 10 N, como deve ocorrer ao recompor o mesmo vetor.
+
+### Velocidade relativa
+
+A velocidade relativa de A em relação a B é v⃗A/B = v⃗A − v⃗B. Em movimento na mesma reta e no mesmo sentido, subtrair os módulos pode fornecer a rapidez de aproximação ou afastamento; em sentidos opostos, os módulos se somam. Em duas dimensões, a subtração precisa ser vetorial.
+
+**Exemplo autoral.** Dois veículos seguem na mesma direção a 80 km/h e 65 km/h. A rapidez relativa é 15 km/h. Se seguem em sentidos opostos na mesma estrada, a rapidez de aproximação é 145 km/h. A escolha entre soma e diferença decorre dos sentidos, não apenas dos números.
+
+## Complemento de teoria — grandezas, vetores e ordem de grandeza
+
+### Notação científica e ordem de grandeza
+
+A notação científica escreve um número como a × 10ⁿ, com 1 ≤ |a| < 10 e n inteiro. Ela facilita comparar escalas, multiplicar grandezas e evitar zeros excessivos. Na multiplicação, multiplicam-se os coeficientes e somam-se os expoentes; na divisão, dividem-se os coeficientes e subtraem-se os expoentes.
+
+A ordem de grandeza é uma potência de dez que representa a escala aproximada de um valor. Ela não é o mesmo que arredondar para um número inteiro: 8 × 10³ está mais próximo, em escala multiplicativa, de 10⁴ do que de 10³. Declare o critério adotado quando uma questão exigir estimativa e use unidades coerentes antes de comparar.
+
+### Componentes de vetores
+
+Uma grandeza vetorial tem módulo, direção e sentido. Para um vetor F que forma ângulo θ com o eixo horizontal positivo, suas componentes são Fₓ = F cos θ e Fᵧ = F sen θ. O sinal depende do quadrante: um componente pode ser negativo mesmo que o módulo do vetor seja positivo.
+
+A resultante é encontrada somando componentes: Rₓ = ΣFₓ e Rᵧ = ΣFᵧ. Seu módulo é R = √(Rₓ² + Rᵧ²), e o ângulo deve ser obtido considerando o quadrante correto. Não some módulos quando as forças não apontam na mesma direção.
+
+**Exemplo autoral.** Uma força de 10 N forma 30° com o eixo x positivo. Então Fₓ = 10 cos 30° = 5√3 N e Fᵧ = 10 sen 30° = 5 N. A resultante de componentes tem módulo √[(5√3)² + 5²] = 10 N, como deve ocorrer ao recompor o mesmo vetor.
+
+### Velocidade relativa
+
+A velocidade relativa de A em relação a B é v⃗A/B = v⃗A − v⃗B. Em movimento na mesma reta e no mesmo sentido, subtrair os módulos pode fornecer a rapidez de aproximação ou afastamento; em sentidos opostos, os módulos se somam. Em duas dimensões, a subtração precisa ser vetorial.
+
+**Exemplo autoral.** Dois veículos seguem na mesma direção a 80 km/h e 65 km/h. A rapidez relativa é 15 km/h. Se seguem em sentidos opostos na mesma estrada, a rapidez de aproximação é 145 km/h. A escolha entre soma e diferença decorre dos sentidos, não apenas dos números.
+
 ## Erros comuns e como corrigi-los
 
 1. **Usar distância no lugar de deslocamento:** marque posições inicial e final e calcule `Δx` antes de somar caminhos.

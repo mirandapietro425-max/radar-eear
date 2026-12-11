@@ -139,6 +139,39 @@ A condição pertence ao passado (*had saved*), mas o resultado é presente (*wo
 
 *Lena stopped to check the alarm* significa “Lena parou (o que estava fazendo) para verificar o alarme”. Já *Lena stopped checking the alarm* significa “Lena deixou de verificar o alarme”. A preposição e a forma verbal não são detalhes intercambiáveis: mudam o evento descrito.
 
+## Complemento de teoria — voz reflexiva, ênfase e estrutura complexa
+
+### Active, passive and reflexive voice
+
+Na voz ativa, o sujeito realiza a ação: *The team inspected the equipment.* Na passiva, o foco recai sobre quem ou o que recebe a ação: *The equipment was inspected by the team.* A forma básica usa **be + past participle**; o tempo verbal aparece no auxiliar *be*, não no particípio principal.
+
+Compare:
+- Present simple: *They inspect the runway.* → *The runway is inspected.*
+- Past simple: *They inspected the runway.* → *The runway was inspected.*
+- Present perfect: *They have inspected the runway.* → *The runway has been inspected.*
+- Modal: *They must inspect the runway.* → *The runway must be inspected.*
+
+Use o agente com *by* apenas quando ele for relevante. A passiva é especialmente comum quando o processo ou resultado importa mais do que quem executou a ação.
+
+A voz reflexiva aparece quando sujeito e objeto referem-se à mesma pessoa/coisa: *The mechanic hurt himself.* Não confunda com a passiva: em *The mechanic was hurt*, o sujeito recebe a ação e não há pronome reflexivo.
+
+### Emphatic do
+
+Em afirmações no presente simples e passado simples, **do/does/did** pode ser usado para dar ênfase:
+- *I do understand the rule.* — realmente entendo.
+- *She does check the figures.* — ela de fato confere os números.
+- *They did finish the task.* — eles realmente concluíram a tarefa.
+
+Após o auxiliar enfático, o verbo principal fica na forma-base: *does check*, não *does checks*; *did finish*, não *did finished*. A ênfase costuma ser contrastiva: corrige uma dúvida ou contradiz uma suposição.
+
+### Compound sentences and clauses
+
+Uma frase complexa pode combinar orações coordenadas e subordinadas. A coordenação liga estruturas de mesmo nível: *The weather changed, but the flight continued.* A subordinação integra uma oração à outra: *The flight continued although the weather changed.*
+
+Conectores de causa (*because*), concessão (*although*), condição (*if*), tempo (*when*) e finalidade (*so that*) definem a relação lógica. Não escolha o conector apenas pela tradução isolada: observe o tipo de oração que o segue. *Because* introduz uma oração com sujeito e verbo; *because of* é seguido por substantivo ou grupo nominal.
+
+Na escrita, use vírgulas para separar orações introdutórias longas quando a leitura exigir: *Although the test was difficult, the candidates remained calm.* Evite separar sujeito e verbo por vírgula.
+
 ## Erros comuns e como corrigi-los
 
 1. **Manter a inversão da pergunta:** *She asked where was I.* Corrija para *She asked where I was*. Depois de *asked*, use ordem declarativa.

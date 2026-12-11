@@ -128,6 +128,51 @@ Depois do antecedente, deixe um espaço mental para o papel do relativo. Se o re
 
 6. **Quantificador:** *There is little time, but there are a few alternatives.* *Time* é incontável, por isso recebe *little*; *alternatives* é contável plural, por isso recebe *a few*. A primeira expressão sugere escassez; a segunda reconhece algumas opções disponíveis.
 
+## Complemento de teoria — interrogativos, relativos e quantificadores avançados
+
+### Interrogative pronouns and determiners
+
+As palavras interrogativas podem funcionar como pronome (substituem um nome) ou determinante (acompanham um nome):
+- **Who** pergunta por pessoa na função de sujeito: *Who checked the instrument?*
+- **Whom** é forma objetiva formal: *Whom did you contact?* No uso corrente, *who* também aparece frequentemente na posição objetiva.
+- **Whose** indica posse: *Whose notebook is this?* Pode aparecer sozinho ou antes de um substantivo: *Whose is this? / Whose notebook...*
+- **Which** seleciona entre opções identificáveis: *Which route is shorter?*
+- **What** pergunta por identidade ou informação mais aberta: *What happened? / What subject do you prefer?*
+
+As expressões *how much*, *how many*, *how often*, *how long* e *how far* perguntam, respectivamente, quantidade incontável, quantidade contável, frequência, duração e distância.
+
+### Relative clauses: informação essencial e explicativa
+
+Pronomes relativos retomam um antecedente e conectam orações. **Who** costuma retomar pessoas; **which**, coisas ou animais; **that**, pessoas ou coisas em orações restritivas; **whose**, posse; **where**, lugar; **when**, tempo. **Whom** pode aparecer como objeto, especialmente em registros formais.
+
+Na oração restritiva (*defining relative clause*), a informação identifica qual pessoa ou coisa está sendo mencionada e não se separa por vírgulas: *The technician who repaired the panel is here.* Na explicativa (*non-defining*), a informação é adicional, vem entre vírgulas e normalmente não usa *that*: *The technician, who repaired the panel, is here.*
+
+O pronome relativo pode ser omitido em certas orações restritivas quando funciona como objeto: *The report (that) I read was clear.* Não se omite quando funciona como sujeito: *The report that explains the procedure is clear.*
+
+### Each, every, both, either e neither
+
+- **Each** destaca os elementos individualmente: *Each student has a card.* Normalmente vem com substantivo singular e verbo singular.
+- **Every** considera todos os elementos de um conjunto, um a um: *Every candidate must sign.* Também acompanha substantivo singular.
+- **Both** significa “os dois”: *Both answers are correct.*
+- **Either** indica um dos dois ou qualquer um dos dois: *Either option is acceptable.*
+- **Neither** significa “nenhum dos dois”: *Neither answer is correct.* Em construções formais, o verbo costuma concordar com o núcleo singular.
+
+### Few / a few e little / a little
+
+**Few** e **a few** acompanham substantivos contáveis no plural; **little** e **a little**, incontáveis. A presença do artigo muda a avaliação:
+- *Few candidates arrived early.* — poucos, quase nenhum; tom negativo.
+- *A few candidates arrived early.* — alguns; quantidade pequena, mas existente.
+- *There is little time left.* — quase nenhum tempo.
+- *There is a little time left.* — ainda resta algum tempo.
+
+**Fewer** é usado preferencialmente com contáveis (*fewer mistakes*); **less**, com incontáveis (*less time*). Em medidas, valores e expressões estabelecidas há usos de *less* com números ou unidades; o contexto e a construção importam.
+
+### Reflexive and reciprocal pronouns
+
+*Myself, yourself, himself, herself, itself, ourselves, yourselves, themselves* retomam o sujeito quando a ação recai sobre ele: *The pilot prepared himself.* Também podem dar ênfase: *The commander herself checked the list.* Já *each other* e *one another* indicam reciprocidade: *The two teams helped each other.*
+
+A função evita um erro comum: em “The candidate himself answered”, o pronome é enfático e poderia ser retirado sem destruir a estrutura; em “The candidate blamed himself”, é objeto reflexivo e faz parte da construção.
+
 ## Erros comuns e como corrigi-los
 
 - **Usar *I* depois de preposição:** troque *between you and I* por **between you and me**. Teste a posição isoladamente: dizemos *between me*, não *between I*.
