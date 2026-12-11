@@ -83,6 +83,11 @@
 | Funções | `/assets/concepts/math-functions.svg` | Leitura e comparação de gráficos. |
 | Sintaxe | `/assets/concepts/portuguese-syntax.svg` | Relação entre termos e função sintática. |
 | Reading | `/assets/concepts/english-reading.svg` | Separação entre ideia principal, evidência e inferência. |
+| Geometria espacial | `/assets/concepts/math-spatial-geometry.svg` | Prisma, cilindro e cone; altura e raio. |
+| Trigonometria | `/assets/concepts/math-unit-circle.svg` | Coordenadas do seno e cosseno no círculo unitário. |
+| Interferência | `/assets/concepts/physics-wave-interference.svg` | Superposição construtiva e destrutiva. |
+| Óptica | `/assets/concepts/physics-optics-rays.svg` | Reflexão, refração e convergência em lente. |
+| Termodinâmica | `/assets/concepts/physics-thermo-engine.svg` | Fluxo de calor, trabalho e rendimento. |
 
 Todas são composições SVG autorais do RADAR, identificadas com título/descrição e texto alternativo no cadastro de conteúdos. Não são imagens oficiais da FAB, cartas aeronáuticas nem diagramas certificados. Créditos e limites de uso estão em `ASSET_CREDITS.md`.
 
