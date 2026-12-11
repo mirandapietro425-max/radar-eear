@@ -165,7 +165,7 @@ function safeKnowledgeUrl(value:string):string|undefined{
   if(raw.startsWith('/content/')||raw.startsWith('/questions/')) return raw;
   try{
     const url=new URL(raw);
-    const allowed=['pt.wikipedia.org','pt.wikibooks.org','pluralism.org','quranenc.com','watch.thechosen.tv','support.thechosen.tv','pt.khanacademy.org','www.gutenberg.org','developers.sefaria.org'];
+    const allowed=['pt.wikipedia.org','pt.wikibooks.org','pluralism.org','quranenc.com','watch.thechosen.tv','support.thechosen.tv','pt.khanacademy.org','www.gutenberg.org','developers.sefaria.org','www.sed.sc.gov.br','ambiente.educacao.ba.gov.br'];
     return url.protocol==='https:'&&allowed.includes(url.hostname)?url.toString():undefined;
   }catch{return undefined}
 }
