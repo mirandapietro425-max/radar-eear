@@ -62,12 +62,12 @@ const portugueseV52: V52Spec[] = [
     'adjunto adverbial de tempo.'
   ],1,'A expressão entre vírgulas renomeia e acrescenta uma explicação sobre “a aeronave”. Não é complemento exigido pelo verbo nem chamamento ao interlocutor: é aposto explicativo.','avançada','reconhecer aposto explicativo e sua pontuação','Classificar a expressão como oração subordinada só porque acrescenta uma informação.','Verifique se o segmento pode ser retirado sem romper a estrutura sintática e se ele explica um termo anterior.'],
 
-  ['pt-concordancia','Português','Concordância','meio como advérbio invariável','Assinale a frase correta segundo a norma-padrão:',[
-    'As portas ficaram meias abertas após o teste.',
-    'As portas ficaram meio abertas após o teste.',
-    'As portas ficaram meios abertas após o teste.',
-    'As portas ficaram meia abertas após o teste.'
-  ],1,'“Meio”, quando equivale a “um pouco” e modifica o adjetivo “abertas”, é advérbio e permanece invariável. “Meias” seria possível em outro contexto, como numeral/adjetivo associado a um substantivo feminino.','intermediária','distinguir meio numeral/adjetivo de meio advérbio','Fazer o termo concordar com “portas” sem verificar se ele modifica um adjetivo.','Teste a substituição por “um pouco”: se o sentido for preservado, “meio” funciona como advérbio invariável.'],
+  ['pt-concordancia','Português','Concordância','concordância verbal com porcentagem e núcleo plural','Complete conforme a concordância: “32% dos equipamentos ___ revisados antes da liberação.”',[
+    'foram',
+    'foi',
+    'era',
+    'seria'
+  ],0,'Quando a expressão percentual vem acompanhada de um nome plural, a concordância pode ser feita com esse núcleo: “32% dos equipamentos foram revisados”. A forma plural é adequada nesta construção.','intermediária','estabelecer concordância verbal com expressão percentual e complemento plural','Concordar automaticamente com o número percentual sem observar o substantivo que o acompanha.','Localize o núcleo nominal após “de”: equipamentos está no plural e orienta a concordância desta frase.'],
   ['pt-concordancia','Português','Concordância','concordância de obrigado com o enunciador','Em uma situação formal, uma candidata agradece ao instrutor e diz: “Muito ___ pela orientação.” A forma adequada é:',[
     'obrigado',
     'obrigada',
@@ -94,12 +94,12 @@ const portugueseV52: V52Spec[] = [
     'antítese.',
     'onomatopeia.'
   ],0,'Catacrese é a extensão convencional de um termo para nomear algo que não possui denominação literal específica de uso corrente, como “braço da cadeira” ou “pé da mesa”.','intermediária','reconhecer catacrese em expressões lexicalizadas','Classificar toda transferência de sentido como metáfora expressiva, sem considerar a ausência de termo específico.','Pergunte se a expressão nomeia convencionalmente uma parte/objeto para a qual não há palavra literal usual.'],
-  ['pt-semantica','Português','Semântica e léxico','paronomásia por aproximação sonora','O enunciado publicitário “Quem retifica o plano evita ratificar o erro” explora a semelhança sonora entre “retifica” e “ratificar”, palavras de sentidos diferentes. O recurso expressivo predominante é:',[
+  ['pt-semantica','Português','Semântica e léxico','paronomásia por aproximação sonora','A frase “O cavaleiro cumprimentou o cavalheiro” aproxima palavras de forma sonora semelhante, mas com significados diferentes. O recurso expressivo predominante é:',[
     'paronomásia.',
     'eufemismo.',
     'metonímia.',
     'pleonasmo.'
-  ],0,'Paronomásia aproxima palavras de sonoridade semelhante, mas significados diferentes. O efeito depende do contraste entre “retificar” (corrigir) e “ratificar” (confirmar).','avançada','identificar paronomásia e distinguir parônimos','Confundir semelhança sonora com identidade de significado ou com repetição redundante.','Compare a forma sonora e o significado das palavras aproximadas no enunciado.']],
+  ],0,'Paronomásia aproxima palavras de sonoridade semelhante, mas significados diferentes. “Cavaleiro” designa quem cavalga; “cavalheiro” designa um homem cortês.','avançada','identificar paronomásia e distinguir parônimos','Confundir semelhança sonora com identidade de significado ou com repetição redundante.','Compare a forma sonora e o significado das palavras aproximadas no enunciado.']],
 
   ['pt-ortografia','Português','Ortografia e recursos expressivos','acentuação de hiato com i ou u tônico','Assinale a alternativa em que todas as palavras estão corretamente acentuadas segundo a regra do hiato:',[
     'baú, saída, país.',
@@ -200,12 +200,12 @@ const englishV52: V52Spec[] = [
     'spoke',
     'explained'
   ],1,'“Tell” normally takes a person as its direct object: tell someone something. “Say” does not take the listener directly in the same way; it would be “said to the candidates”.','intermediária','distinguish the complementation patterns of say and tell','Use say directly before a person without the required “to”.','Check whether the listener appears as a direct object (tell someone) or after “to” (say to someone).'],
-  ['en-reported','Inglês','Reported speech and advanced usage','warn plus object plus not to infinitive','The officer said: “Do not enter the restricted area.” Choose the correct reported warning.',[
-    'The officer warned the visitors not to enter the restricted area.',
-    'The officer warned that the visitors do not entered the restricted area.',
-    'The officer said the visitors to not entering the restricted area.',
-    'The officer warned the visitors that not enter the restricted area.'
-  ],0,'The reporting verb “warn” can be followed by an object and a negative infinitive: warn someone not to do something. This structure preserves the prohibition.','avançada','report a warning with an object and a negative infinitive','Use a finite clause with incorrect tense or omit the object required by the pattern.','Use the structure warned + person + not to + base verb.']]
+  ['en-reported','Inglês','Reported speech and advanced usage','reporting verb offer followed by a to infinitive','The technician said: “I can replace the filter for you.” Choose the correct reported statement.',[
+    'The technician offered replacing the filter for the customer.',
+    'The technician offered to replace the filter for the customer.',
+    'The technician offered replace the filter for the customer.',
+    'The technician offered that replace the filter for the customer.'
+  ],1,'The reporting verb “offer” is followed by a to-infinitive when it introduces an action the speaker volunteers to perform: offered to replace.','avançada','report an offer using offer plus to-infinitive','Use a gerund or bare infinitive after “offer” in this reporting pattern.','Remember the pattern offer to do something when a person volunteers to perform an action.']]
 ;
 
 const mathematicsV52: V52Spec[] = [
@@ -328,12 +328,12 @@ const physicsV52: V52Spec[] = [
     'zero force because the wall does not move.'
   ],0,'The interaction forces have equal magnitudes and opposite directions, and act on different bodies. The wall can exert the reaction force even if it remains at rest.','avançada','identify an action–reaction pair and its bodies','Assume that a stationary object cannot exert a reaction force.','Identify the interacting bodies and pair the forces with equal magnitude and opposite direction.']],
 
-  ['fis-eletrica','Física','Eletricidade e magnetismo','electric field magnitude from a point charge','A point charge of 2 μC creates an electric field in vacuum at a point 0.30 m away. Use k=9×10⁹ N·m²/C². What is the field magnitude?',[
-    '2×10⁴ N/C',
-    '2×10⁵ N/C',
-    '6×10⁵ N/C',
-    '2×10⁶ N/C'
-  ],1,'The field magnitude is E=k|Q|/r². Substituting gives E=(9×10⁹)(2×10⁻⁶)/(0.30)²=18×10³/0.09=2×10⁵ N/C.','intermediária','calculate the electric field generated by a point charge','Use the Coulomb-force formula with a test charge or forget to square the distance.','Use E=k|Q|/r² and convert microcoulombs to 10⁻⁶ coulomb.'],
+  ['fis-eletrica','Física','Eletricidade e magnetismo','electric potential of a point charge','A point charge of 2 μC is in vacuum. What is the electric potential at a point 0.30 m away? Use k=9×10⁹ N·m²/C².',[
+    '6×10³ V',
+    '6×10⁴ V',
+    '2×10⁵ V',
+    '6×10⁵ V'
+  ],1,'The potential is V=kQ/r. Substituting gives V=(9×10⁹)(2×10⁻⁶)/0.30=18×10³/0.30=6×10⁴ V. The sign is positive because the source charge is positive.','intermediária','calculate electric potential generated by a point charge','Use the electric-field formula with r squared or forget that potential is a scalar.','Use V=kQ/r, convert μC to coulombs and preserve the sign of the source charge.'],
   ['fis-eletrica','Física','Eletricidade e magnetismo','energy stored in a capacitor','A 20 μF capacitor is charged to 100 V. What energy is stored in the capacitor?',[
     '0.01 J',
     '0.05 J',
