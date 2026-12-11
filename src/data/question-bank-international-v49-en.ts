@@ -194,5 +194,102 @@ const specs: V49QuestionSpec[] = [
     "For a past deduction, use modal + have + past participle."
   ]
 
+,
+  [
+    "en-connectors",
+    "Inglês",
+    "Connectors and prepositions",
+    "although versus despite",
+    "Choose the grammatically correct sentence:",
+    [
+      "Despite the weather was poor, the trial continued.",
+      "Although the weather was poor, the trial continued.",
+      "Despite it was poor weather, the trial continued.",
+      "Although of the poor weather, the trial continued."
+    ],
+    1,
+    "“Although” introduces a finite clause with subject and verb. “Despite” normally takes a noun phrase or gerund.",
+    "intermediária",
+    "distinguish connectors that introduce clauses from prepositions",
+    "Treat although and despite as syntactically identical.",
+    "Check whether a full clause or a noun phrase follows the connector."
+  ],
+  [
+    "en-connectors",
+    "Inglês",
+    "Connectors and prepositions",
+    "unless as a negative condition",
+    "The instruction says: “Do not open the panel unless the power has been disconnected.” This means:",
+    [
+      "Open the panel whenever the power is on.",
+      "Open the panel only if the power has been disconnected.",
+      "The panel must never be opened.",
+      "Disconnecting the power is optional."
+    ],
+    1,
+    "“Unless” means “if not”. The panel must remain closed when the power has not been disconnected.",
+    "intermediária",
+    "interpret a negative condition with unless",
+    "Read unless as if and reverse the condition.",
+    "Rewrite unless as if ... not and test both situations."
+  ],
+  [
+    "en-reported",
+    "Inglês",
+    "Reported speech and advanced usage",
+    "reported question word order",
+    "Change to reported speech: “Where did the technician store the files?” The manager asked:",
+    [
+      "where did the technician store the files.",
+      "where the technician had stored the files.",
+      "where had the technician stored the files.",
+      "where the technician stores the files yesterday."
+    ],
+    1,
+    "Reported questions use statement word order: subject before verb, without auxiliary inversion. A past simple question commonly backshifts to past perfect after a past reporting verb.",
+    "avançada",
+    "convert a direct question into reported speech",
+    "Keep interrogative word order after “asked”.",
+    "Remove inversion and place the subject before the verb."
+  ],
+  [
+    "en-reported",
+    "Inglês",
+    "Reported speech and advanced usage",
+    "question tag after lets",
+    "Choose the correct question tag: “Let’s review the calculations once more, ___?”",
+    [
+      "will we",
+      "shall we",
+      "do we",
+      "aren’t we"
+    ],
+    1,
+    "The conventional tag after “Let’s” is “shall we?”, inviting agreement with a suggestion.",
+    "intermediária",
+    "form a tag question after a suggestion",
+    "Apply a generic tag rule without recognising the fixed construction.",
+    "Remember the pattern: Let’s ..., shall we?."
+  ],
+  [
+    "en-reported",
+    "Inglês",
+    "Reported speech and advanced usage",
+    "whose in a relative clause",
+    "Choose the correct relative pronoun: “The technician ___ report was submitted yesterday has been assigned to the review.”",
+    [
+      "who",
+      "whom",
+      "whose",
+      "which"
+    ],
+    2,
+    "“Whose” expresses possession and links the report to the technician.",
+    "intermediária",
+    "use a possessive relative pronoun",
+    "Choose who simply because the antecedent is a person.",
+    "Identify the possessive relation: the report belongs to the technician."
+  ]
+
 ];
 export const englishV49 = makeV49Set('en', specs);
