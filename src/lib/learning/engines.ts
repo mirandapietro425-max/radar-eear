@@ -49,57 +49,116 @@ export function computeProgress(events:LearningEvent[]){
 
 export function recommendNext(args:{events:LearningEvent[]; reviews:Record<string,ReviewItem>; lastResume?:ResumeState; now?:Date; goalMinutes:number; availableMinutes:number; currentSubject?:string; examRelevance?:Record<string,number>; preferredSubjects?:string[]}){
   const now=args.now??new Date();
-  const attempts=args.events.filter(e=>e.type==='question_answered');
-  const sessions=args.events.filter(e=>e.type==='session_completed'||e.type==='session_finished');
-  const recentCut=new Date(now.getTime()-7*86400000);
+  const nowMs=now.getTime();
+  const events=Array.isArray(args.events)?args.events:[];
+  const attempts=events.filter(e=>e?.type==='question_answered');
+  const sessions=events.filter(e=>e && (e.type==='session_completed'||e.type==='session_finished'));
+  const recentCutMs=nowMs-7*86400000;
   const todayKey=localDayKey(now.toISOString());
-  const studiedToday=sessions.filter(e=>localDayKey(e.createdAt)===todayKey).reduce((n,e)=>n+(e.seconds||0),0)/60;
-  const recentSessions=sessions.filter(e=>Date.parse(e.createdAt)>=now.getTime()-14*86400000);
-  const fatigue=recentSessions.reduce((n,e)=>n+(e.seconds||0),0)/60>=120 || studiedToday>=90;
-  const candidateMap=new Map<string,{subject:string;topic:string;contentId:string;wrong:number;total:number;last:number;recentWrong:number;recentTotal:number;avgMs:number}>();
-  for(const e of attempts){
-    const topic=String(e.meta?.topic||e.entityId); const subject=String(e.subject||e.meta?.subject||''); const contentId=String(e.meta?.contentId||'');
-    const key=`${subject}::${contentId||topic}`;
-    const x=candidateMap.get(key)||{subject,topic,contentId,wrong:0,total:0,last:0,recentWrong:0,recentTotal:0,avgMs:0};
-    x.total++; if(!e.correct)x.wrong++; x.last=Math.max(x.last,Date.parse(e.createdAt)||0);
-    const ms=Number(e.meta?.elapsed_ms||0); if(ms>0)x.avgMs=x.avgMs?((x.avgMs+ms)/2):ms;
-    if(new Date(e.createdAt)>=recentCut){x.recentTotal++;if(!e.correct)x.recentWrong++;}
-    candidateMap.set(key,x);
+  const availableMinutes=Math.max(0,Number(args.availableMinutes)||0);
+  const goalMinutes=Math.max(1,Number(args.goalMinutes)||1);
+  const validTimestamp=(value:string)=>{const n=Date.parse(value);return Number.isFinite(n)&&n<=nowMs?n:0};
+  const validSessions=sessions.map(e=>({...e,_time:validTimestamp(e.createdAt)})).filter(e=>e._time>0);
+  const studiedToday=validSessions.filter(e=>localDayKey(e.createdAt)===todayKey).reduce((n,e)=>n+Math.max(0,Number(e.seconds)||0),0)/60;
+  const recentSessions=validSessions.filter(e=>e._time>=nowMs-14*86400000);
+  const recentStudyMinutes=recentSessions.reduce((n,e)=>n+Math.max(0,Number(e.seconds)||0),0)/60;
+  const fatigue=recentStudyMinutes>=120||studiedToday>=90;
+
+  // Retomadas antigas ou com destinos externos não devem prender o painel inicial.
+  const resume=args.lastResume;
+  const resumeTime=resume?validTimestamp(resume.last_activity_at||resume.started_at):0;
+  const resumeAgeDays=resumeTime?(nowMs-resumeTime)/86400000:Infinity;
+  const resumeRoute=String(resume?.route||'').trim();
+  const safeResumeRoute=resumeRoute.startsWith('/')&&!resumeRoute.startsWith('//')&&!/^https?:/i.test(resumeRoute)&&!/[\r\n]/.test(resumeRoute);
+  const resumable=Boolean(
+    resume&&['started','active','paused'].includes(resume.status)&&
+    resumeAgeDays<=30&&safeResumeRoute
+  );
+  if(resumable&&resume){
+    return {type:'continue',reason:'continuity',title:'Continuar exatamente de onde parou',detail:`Retome ${resume.content_type} no ponto salvo.`,href:resumeRoute,score:1};
   }
-  const resume=args.lastResume && ['started','active','paused'].includes(args.lastResume.status)?args.lastResume:undefined;
-  if(resume){
-    return {type:'continue',reason:'continuity',title:'Continuar exatamente de onde parou',detail:`Retome ${resume.content_type} no ponto salvo.`,href:resume.route,score:1};
-  }
-  const due=Object.entries(args.reviews).filter(([,r])=>new Date(r.nextReviewAt)<=now);
+
+  const due=Object.entries(args.reviews||{}).filter(([,r])=>{
+    const next=Date.parse(String(r?.nextReviewAt||''));
+    return Number.isFinite(next)&&next<=nowMs;
+  });
   if(due.length){
     return {type:'review',reason:'overdue_review',title:'Revisar agora',detail:`${due.length} revisão${due.length>1?'ões':''} vencida${due.length>1?'s':''}.`,href:'/revisoes',score:0.95};
   }
-  if(fatigue && args.availableMinutes<=20){
-    return {type:'rest',reason:'fatigue',title:'Fazer uma pausa curta',detail:'Sua atividade recente já está alta; use o tempo disponível para uma pausa ou retomada leve.',href:'/ciclo',score:.75};
+  if(fatigue&&availableMinutes<=20){
+    return {type:'rest',reason:'fatigue',title:'Fazer uma pausa curta',detail:'Você já acumulou bastante estudo recentemente. Use o tempo disponível para uma pausa ou uma retomada leve.',href:'/ciclo',score:.75};
   }
-  const weakness=[...candidateMap.values()].filter(x=>x.total>=3 && (x.wrong/x.total)>=0.35).map(x=>{
-    const weakness=x.wrong/Math.max(1,x.total);
-    const recency=x.recentTotal?1:Math.max(0,1-((now.getTime()-x.last)/86400000)/14);
-    const preference=(args.preferredSubjects||[]).includes(x.subject)?1:0;
-    const exam=args.examRelevance?.[x.topic]??0.5;
-    const timeFit=Math.min(1,args.availableMinutes/Math.max(5,20));
-    const repetitionPenalty=args.currentSubject && args.currentSubject===x.subject?0.1:0;
-    const recentDecline=x.recentTotal>=2?x.recentWrong/Math.max(1,x.recentTotal):0;
-    const score=(recentDecline*1.1)+(weakness*1.25)+(recency*0.25)+(exam*0.3)+(preference*0.2)+(timeFit*0.2)-repetitionPenalty;
-    return {...x,score};
-  }).sort((a,b)=>b.score-a.score)[0];
+
+  type Candidate={subject:string;topic:string;contentId:string;wrong:number;total:number;last:number;recentWrong:number;recentTotal:number;risk:number;recentRisk:number};
+  const candidateMap=new Map<string,Candidate>();
+  for(const e of attempts){
+    const timestamp=validTimestamp(e.createdAt);
+    if(!timestamp)continue;
+    const topic=String(e.meta?.topic||e.entityId||'Tema').trim();
+    const subject=String(e.subject||e.meta?.subject||'').trim();
+    const contentId=String(e.meta?.contentId||'').trim();
+    const key=`${subject}::${contentId||topic}`;
+    const x=candidateMap.get(key)||{subject,topic,contentId,wrong:0,total:0,last:0,recentWrong:0,recentTotal:0,risk:0,recentRisk:0};
+    const correct=e.correct===true;
+    const confidence=Number(e.meta?.confidence||0);
+    const doubt=e.meta?.marked_doubt===true;
+    // Erro tem maior peso; dúvida e baixa confiança antecipam uma revisão sem
+    // transformar uma única resposta correta e insegura em diagnóstico definitivo.
+    const signal=Math.min(1.5,(correct?0:1)+(doubt ? 0.4 : 0)+(confidence===1 ? 0.45 : confidence===2 ? 0.2 : 0));
+    x.total++;
+    if(!correct)x.wrong++;
+    x.risk+=signal;
+    x.last=Math.max(x.last,timestamp);
+    if(timestamp>=recentCutMs){
+      x.recentTotal++;
+      x.recentRisk+=signal;
+      if(!correct)x.recentWrong++;
+    }
+    candidateMap.set(key,x);
+  }
+
+  const normalize=(value:string)=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  const preferences=(args.preferredSubjects||[]).map(normalize);
+  const currentSubject=normalize(args.currentSubject||'');
+  const weakness=[...candidateMap.values()].filter(x=>{
+    const meanRisk=x.total?x.risk/x.total:0;
+    const recentRisk=x.recentTotal?x.recentRisk/x.recentTotal:0;
+    // Com pouca amostra, só um erro ou sinal combinado recente gera sugestão
+    // exploratória; a fragilidade consolidada exige ao menos três tentativas.
+    return (x.total>=3&&meanRisk>=.3)||recentRisk>=.75||meanRisk>=.8;
+  }).map(x=>{
+    const meanRisk=x.risk/Math.max(1,x.total);
+    const recentRisk=x.recentTotal?x.recentRisk/x.recentTotal:0;
+    const ageDays=Math.max(0,(nowMs-x.last)/86400000);
+    const recency=Math.max(0,1-ageDays/14);
+    const preference=preferences.includes(normalize(x.subject))||preferences.includes(normalize(x.subject).replace(/\s+/g,''))?1:0;
+    const examRaw=Number(args.examRelevance?.[x.topic]??.5);
+    const exam=Math.max(0,Math.min(1,Number.isFinite(examRaw)?examRaw:.5));
+    const timeFit=Math.min(1,availableMinutes/20);
+    const repetitionPenalty=currentSubject&&currentSubject===normalize(x.subject) ? 0.1 : 0;
+    const score=(meanRisk*(.65+.35*recency))+(recentRisk*.8)+(recency*.2)+(exam*.25)+(preference*.15)+(timeFit*.15)-repetitionPenalty;
+    return {...x,meanRisk,recentRisk,score};
+  }).sort((a,b)=>b.score-a.score||b.last-a.last)[0];
+
   if(weakness){
     const href=weakness.contentId?`/questoes?subject=${encodeURIComponent(weakness.subject)}&contentId=${encodeURIComponent(weakness.contentId)}`:`/questoes?subject=${encodeURIComponent(weakness.subject)}&topic=${encodeURIComponent(weakness.topic)}`;
-    return {type:'questions',reason:'weakness',title:`Reforçar ${weakness.topic}`,detail:`${weakness.wrong} erro${weakness.wrong>1?'s':''} em ${weakness.total} tentativas; prioridade por fragilidade recente.`,href,score:Math.min(1,weakness.score/3)};
+    const early=weakness.total<3;
+    const detail=early
+      ?`Há um sinal inicial de dificuldade ou insegurança em ${weakness.topic}. A amostra ainda é pequena; faça mais questões para confirmar.`
+      :`${weakness.wrong} erro${weakness.wrong!==1?'s':''} em ${weakness.total} tentativas; este tema merece reforço.`;
+    return {type:'questions',reason:early?'early_signal':'weakness',title:`Reforçar ${weakness.topic}`,detail,href,score:Math.min(1,weakness.score/2.5)};
   }
+
   const preferred=(args.preferredSubjects||[])[0];
-  if(preferred && studiedToday < Math.min(args.goalMinutes,20)){
-    return {type:'lesson',reason:'daily_goal_fit',title:`Começar ${preferred}`,detail:`Ainda há espaço na meta diária e essa matéria está entre suas preferidas.`,href:`/estudar/${preferred}`,score:.6};
+  if(preferred&&studiedToday<Math.min(goalMinutes,20)){
+    const slug=normalize(preferred).replace(/\s+/g,'-');
+    return {type:'lesson',reason:'daily_goal_fit',title:`Começar ${preferred}`,detail:`Ainda há espaço na meta diária e essa matéria está entre suas preferidas.`,href:`/estudar/${slug}`,score:.6};
   }
-  if(sessions.length===0){
-    const minutes=Math.max(5,Math.min(args.availableMinutes,args.goalMinutes));
-    const starter=args.preferredSubjects?.[0]||'Matemática';
-    return {type:'lesson',reason:'first_session',title:`Começar ${starter}`,detail:`Primeiro bloco de ${minutes} min para gerar seus primeiros dados reais.`,href:`/estudar/${starter.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}`,score:.55};
+  if(sessions.length===0&&attempts.length===0){
+    const minutes=Math.max(5,Math.min(availableMinutes||goalMinutes,goalMinutes));
+    const starter=preferred||'Matemática';
+    const slug=normalize(starter).replace(/\s+/g,'-');
+    return {type:'lesson',reason:'first_session',title:`Começar ${starter}`,detail:`Primeiro bloco de ${minutes} min para gerar seus primeiros dados reais.`,href:`/estudar/${slug}`,score:.55};
   }
   return {type:'lesson',reason:'coverage',title:'Abrir uma nova frente',detail:'Escolha um tópico ainda não estudado para ampliar a cobertura do ciclo.',href:'/ciclo',score:.45};
 }
