@@ -1,7 +1,7 @@
 // @ts-nocheck
 // Camada de recuperação reaproveitada de Nosso-tempo e adaptada ao RADAR.
 // Consulta os arquivos locais do próprio site (/content e /questions), além de fontes Wikimedia abertas.
-import { makeSourceTrailMaterial } from './educational-sources.js';
+import { makeSourceTrailMaterial } from './educational-sources';
 
 /*
  * Recuperação de conhecimento do Radar EEAR + fontes Wikimedia abertas.
@@ -321,6 +321,14 @@ async function findLibraryMaterial(question, doc, fetcher) {
     topicIds: [doc.id], relatedTopics: doc.related || [],
   };
 }
+function isIslamQuestion(question) {
+  const terms = new Set(tokens(question));
+  return ['isla','islam','islamismo','alcor','quran','muhammad','maome','tawhid','shahada','salat','zakat','sawm','ramadan','ramada','hajj','mesquita','sunita','sunnita','xiita','shia','hadith','hadice'].some(term => terms.has(term));
+}
+function isChosenQuestion(question) {
+  const text = normalize(question);
+  return text.includes('the chosen') || text.includes('chosen') || (text.includes('episodio') && text.includes('jesus'));
+}
 function isBibleQuestion(question) {
   const terms = new Set(tokens(question));
   const bibleTerms = [
@@ -410,6 +418,24 @@ export async function searchRadarKnowledge(question, preferences = {}, options =
   if (typeof fetcher !== 'function') return null;
   const q = String(question || '').trim();
   if (q.length < 3 || q.length > 500) return null;
+
+  if (isIslamQuestion(q)) {
+    const islamDoc = DOCS.find(doc => doc.id === 'radar:religion:islam');
+    try {
+      const markdown = await loadRawDocument(islamDoc, fetcher);
+      const material = materialFromDocument(q, islamDoc, markdown);
+      if (material) return material;
+    } catch (_) {}
+  }
+
+  if (isChosenQuestion(q)) {
+    const chosenDoc = DOCS.find(doc => doc.id === 'radar:series:the-chosen');
+    try {
+      const markdown = await loadRawDocument(chosenDoc, fetcher);
+      const material = materialFromDocument(q, chosenDoc, markdown);
+      if (material) return material;
+    } catch (_) {}
+  }
 
   if (isLibraryQuestion(q) && !isBibleQuestion(q)) {
     const bookDoc = DOCS.find(doc => doc.id === 'radar:library:rights');
