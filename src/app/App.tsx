@@ -36,6 +36,7 @@ import { TrailsPage, TimelinePage, DiaryPage, SavedPage, ComparePage, DomainMapP
 import { v45Questions } from '../data/question-bank-v45';
 import { internationalQuestionsV46 } from '../data/question-bank-international-v46';
 import { internationalQuestionsV47 } from '../data/question-bank-international-v47';
+import { internationalQuestionsV48 } from '../data/question-bank-international-v48';
 import { contentGuidesV45 } from '../data/content-guides-v45';
 import { libraryV45 } from '../data/library-v45';
 import { clearLocalSnapshot, readLocalSnapshot, writeLocalSnapshot } from '../lib/storage/local-db';
@@ -45,7 +46,7 @@ import { ErrorDiagnosis } from '../features/ErrorDiagnosis';
 
 type AppEvent = LearningEvent & { id:string; entityId:string; subject?:string; seconds?:number; correct?:boolean; meta?:Record<string,any> };
 // Mantém o banco existente e agrega questões autorais/similares, incluindo a expansão internacional V46.
-const ALL_QUESTIONS = Array.from(new Map([...questions, ...generatedQuestions, ...extendedQuestions, ...deepQuestions, ...v43Questions, ...v45Questions, ...internationalQuestionsV46, ...internationalQuestionsV47].map(q=>[q.id,q])).values());
+const ALL_QUESTIONS = Array.from(new Map([...questions, ...generatedQuestions, ...extendedQuestions, ...deepQuestions, ...v43Questions, ...v45Questions, ...internationalQuestionsV46, ...internationalQuestionsV47, ...internationalQuestionsV48].map(q=>[q.id,q])).values());
 const V26_ATLAS_POINTS:any[]=(researchV26 as any).atlas_points||[]; const V26_ATLAS_ROUTES:any[]=(researchV26 as any).routes||[];
 // V41 entregou um dataset local em que cada curiosidade aponta para sua imagem própria.
 const V26_CURIOSITIES:any[]=Array.isArray(curiositiesV26)?curiositiesV26:((researchV26 as any).curiosities||[]);
