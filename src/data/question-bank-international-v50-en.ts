@@ -214,7 +214,7 @@ const specs: V50QuestionSpec[] = [
     "Inglês",
     "Connectors and prepositions",
     "during versus for for duration",
-    "Choose the grammatically correct sentence:",
+    "Choose the grammatically correct sentence about the duration of the inspection:",
     [
       "The alarm rang during three minutes.",
       "The crew waited during the whole afternoon.",
