@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Prancheta de cinemática e trajetória</title><desc id="d">Ilustração técnica autoral com vista superior de uma aeronave, trajetória curva, vetores de velocidade e eixos cartesianos.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081521"/><stop offset="1" stop-color="#102a39"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#9bc6c5" stroke-opacity=".10" stroke-width="1"/></pattern>
+ <linearGradient id="gold" x2="1"><stop stop-color="#d6ab67"/><stop offset="1" stop-color="#f2d39c"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#f3c77d"/></marker>
+ <marker id="arr2" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7ec7c4"/></marker>
+</defs>
+<rect width="1200" height="675" rx="28" fill="url(#bg)"/><rect width="1200" height="675" rx="28" fill="url(#grid)"/>
+<path d="M58 560H1140M130 620V74" stroke="#9bb6b7" stroke-opacity=".35" stroke-width="2"/>
+<path d="M130 560C260 540 315 430 435 390S650 330 760 250 945 210 1075 105" stroke="#dcb77e" stroke-width="4" stroke-dasharray="11 12" fill="none" filter="url(#glow)"/>
+<path d="M435 390L510 315" stroke="#f3c77d" stroke-width="4" marker-end="url(#arr)"/><path d="M760 250L850 250" stroke="#7ec7c4" stroke-width="4" marker-end="url(#arr2)"/>
+<g fill="#e6c58e" stroke="#f2dfbd" stroke-width="2"><circle cx="130" cy="560" r="6"/><circle cx="435" cy="390" r="6"/><circle cx="760" cy="250" r="6"/><circle cx="1075" cy="105" r="6"/></g>
+<g transform="translate(760 250) rotate(-32)" fill="#d5e4e1" stroke="#f3f5ef" stroke-width="2">
+ <path d="M0 -105L15 -18L112 26L112 41L16 22L9 78L37 95L37 108L0 94L-37 108L-37 95L-9 78L-16 22L-112 41L-112 26L-15 -18Z"/>
+ <path d="M0 -80L0 90" stroke="#678e95" stroke-width="3" fill="none"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#d6e4e1">
+ <text x="76" y="92" font-size="18" letter-spacing="5" fill="#e0bd80">RADAR / LABORATÓRIO DE FÍSICA</text>
+ <text x="76" y="146" font-size="42" font-weight="700">Movimento em perspectiva</text>
+ <text x="76" y="178" font-size="19" fill="#9fb7b6">Referencial · trajetória · velocidade · aceleração</text>
+ <text x="468" y="306" font-size="18" fill="#f3c77d">v⃗</text><text x="863" y="234" font-size="18" fill="#7ec7c4">componente horizontal</text>
+ <text x="146" y="592" font-size="16" fill="#91acae">x / posição</text><text x="78" y="82" font-size="16" fill="#91acae">y</text>
+ <text x="884" y="523" font-size="15" fill="#90aaa9">ESQUEMA DIDÁTICO — NÃO É CARTA DE NAVEGAÇÃO</text>
+</g>
+<g fill="none" stroke="#7ec7c4" stroke-opacity=".7"><circle cx="760" cy="250" r="150" stroke-dasharray="3 9"/><path d="M760 72V428M582 250H938" stroke-dasharray="2 10"/></g>
+<rect x="78" y="492" width="290" height="86" rx="12" fill="#07101a" fill-opacity=".78" stroke="#47636b"/>
+<text x="102" y="526" font-family="Arial,sans-serif" font-size="15" fill="#9db8b7" letter-spacing="2">LEITURA DO MODELO</text><text x="102" y="557" font-family="Arial,sans-serif" font-size="22" fill="#f2d39c">Δx · Δt · v · a</text>
+</svg>
