@@ -1589,3 +1589,18 @@ html[data-theme="light"] .x-heat>small{color:#647a80}
   .guide-inline-figure{margin:18px auto 24px;padding:8px;border-radius:13px}
   .guide-inline-figure figcaption{font-size:11px}
 }
+
+
+/* V59 — phase notes in the exam calendar */
+.x-phase-list li .x-phase-note{
+  display:block;
+  margin-top:5px;
+  max-width:64ch;
+  color:var(--text-muted,#93aaa4);
+  font-size:11px;
+  line-height:1.5;
+  font-weight:400;
+}
+.x-countdown-note{
+  line-height:1.65;
+}
