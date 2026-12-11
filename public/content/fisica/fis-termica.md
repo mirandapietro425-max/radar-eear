@@ -96,7 +96,7 @@ As propriedades térmicas, elétricas e magnéticas dos materiais dependem da or
 
 ### Espectro eletromagnético e energia dos fótons
 
-O espectro eletromagnético inclui ondas de rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X e raios gama. Todas são ondas eletromagnéticas; diferem em frequência, comprimento de onda e energia. No vácuo, propagam-se à velocidade (c\), e:
+O espectro eletromagnético inclui ondas de rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X e raios gama. Todas são ondas eletromagnéticas; diferem em frequência, comprimento de onda e energia. No vácuo, propagam-se à velocidade c, e:
 
 `c = λf; E = hf = hc/λ`
 
