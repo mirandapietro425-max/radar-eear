@@ -8,6 +8,7 @@ import { contentGuidesV45 } from '../src/data/content-guides-v45.ts';
 
 const app = await readFile(new URL('../src/app/App.tsx', import.meta.url), 'utf8');
 const ids = new Set(ALL_QUESTIONS.map(question => question.id));
+const guideIds = new Set(contentGuidesV45.map(guide => guide.id));
 
 assert.ok(ALL_QUESTIONS.length > 420, 'o banco unificado deve incluir as expansões posteriores à V45');
 assert.equal(ids.size, ALL_QUESTIONS.length, 'IDs precisam ser únicos no banco unificado');
@@ -29,7 +30,6 @@ for (const question of internationalQuestionsV49) {
   assert.ok(ids.has(question.id), 'questão V49 não integrada: ' + question.id);
 }
 
-const guideIds = new Set(contentGuidesV45.map(guide => guide.id));
 for (const question of internationalQuestionsV50) {
   assert.ok(ids.has(question.id), 'questão V50 não integrada: ' + question.id);
   assert.ok(guideIds.has(question.contentId), 'questão V50 sem guia correspondente: ' + question.id);
