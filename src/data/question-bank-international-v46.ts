@@ -16,6 +16,7 @@ function make(
   skill: string,
   commonError: string,
   reviewHint: string,
+  ordinal: number,
 ): RadarQuestion {
   const sourceBasis = subject === 'Matemática'
     ? 'Numbas/mathcentre (banco internacional de questões matemáticas) e OER Commons: referência de curadoria e taxonomia; enunciado, valores e alternativas desta questão são autorais, sem transcrição. https://numbas.mathcentre.ac.uk/ · https://www.oercommons.org/'
@@ -23,7 +24,7 @@ function make(
       ? 'OpenStax Exercises e OER Commons: referência para organização por conceito e habilidade; questão RADAR original, sem reprodução de enunciado. A licença de cada item OpenStax deve ser verificada individualmente. https://exercises.openstax.org/copyright · https://www.oercommons.org/'
       : 'OER Commons: plataforma internacional de descoberta de recursos educacionais abertos; consulta de curadoria/licença, sem cópia de enunciados. Questão RADAR autoral. https://www.oercommons.org/';
   return {
-    id: `int-v46-${contentId}-${subject === 'Matemática' || subject === 'Física' || subject === 'Português' || subject === 'Inglês' ? (contentId.endsWith('a') ? '16' : '17') : '16'}`,
+    id: `int-v46-${contentId}-${ordinal}`,
     subject,
     topic,
     subtopic,
