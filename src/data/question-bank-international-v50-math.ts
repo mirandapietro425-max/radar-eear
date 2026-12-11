@@ -221,7 +221,7 @@ const specs: V50QuestionSpec[] = [
       "6.5",
       "7"
     ],
-    2,
+    0,
     "The lower half is 2,4,6, so Q1=4. The upper half is 7,9,10, so Q3=9. The interquartile range is 9−4=5.",
     "avançada",
     "calculate quartiles and interquartile range using a stated convention",
