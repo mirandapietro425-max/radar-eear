@@ -74,6 +74,32 @@ Um setor tem raio 6 cm e ângulo central de 60°. Sua área é `(60/360)·π·6�
 ### Exemplo 6 — figura composta
 Uma placa é formada por um retângulo de 10 cm por 6 cm e um semicírculo de diâmetro 10 cm apoiado em um de seus lados. A área é `60 + (1/2)π·5² = 60 + 12,5π cm²`. Para o contorno externo, somam-se os três lados expostos do retângulo (`10+6+6`) e o arco semicircular (`π·5`), sem contar o diâmetro interno compartilhado. Assim, `P=22+5π cm`.
 
+## Complemento de teoria — pontos notáveis e potência de ponto
+
+### Medianas, bissetrizes, alturas e mediatrizes
+
+Os pontos notáveis do triângulo resultam do encontro de linhas com propriedades distintas:
+
+- **Baricentro (G):** encontro das três medianas, segmentos que ligam um vértice ao ponto médio do lado oposto. Divide cada mediana na razão 2:1, contando do vértice para a base.
+- **Incentro (I):** encontro das bissetrizes internas. É equidistante dos três lados e centro da circunferência inscrita.
+- **Circuncentro (O):** encontro das mediatrizes dos lados. É equidistante dos três vértices e centro da circunferência circunscrita.
+- **Ortocentro (H):** encontro das alturas, retas que passam por um vértice e são perpendiculares ao lado oposto (ou ao seu prolongamento).
+
+Em triângulo acutângulo, os quatro pontos ficam no interior. No retângulo, o ortocentro coincide com o vértice do ângulo reto e o circuncentro é o ponto médio da hipotenusa. No obtusângulo, o circuncentro e o ortocentro ficam fora. O baricentro e o incentro permanecem internos em qualquer triângulo não degenerado.
+
+### Ângulos na circunferência
+
+O ângulo central tem vértice no centro e sua medida é igual à do arco correspondente. O ângulo inscrito tem vértice sobre a circunferência e mede a metade do arco interceptado. Assim, ângulos inscritos que interceptam o mesmo arco são iguais; um ângulo inscrito que subtende um diâmetro é reto.
+
+O ângulo formado por uma tangente e uma corda mede metade do arco interceptado. Em quadrilátero inscrito, ângulos opostos são suplementares (somam 180°). Essas relações dependem do arco efetivamente interceptado; observar qual parte da circunferência está em jogo evita usar o arco maior no lugar do menor.
+
+### Potência de um ponto
+
+A potência de um ponto externo em relação à circunferência permite relacionar segmentos de secantes e tangentes. Se duas secantes partem de um ponto P e interceptam a circunferência em A, B e C, D, com A e C mais próximos de P, vale PA · PB = PC · PD (distância externa vezes distância total em cada secante). Se uma das retas é tangente em T e a outra secante em A e B, então PT² = PA · PB.
+
+**Exemplo autoral.** De um ponto externo P parte uma tangente de 6 cm e uma secante cuja parte externa mede 3 cm. Se o comprimento total da secante é x, então 6² = 3x; logo, x = 12 cm. O segmento interno mede 12 − 3 = 9 cm. Não se deve multiplicar a parte externa pela parte interna: a relação usa parte externa × secante inteira.
+
+
 ## Erros comuns e como corrigi-los
 
 - **Medir a figura com a régua:** desenhos podem ser esquemáticos. Use somente medidas e relações declaradas.
