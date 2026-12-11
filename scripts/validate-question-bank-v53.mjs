@@ -134,7 +134,7 @@ const expectedAnswers = new Map([
   ['tangential speed from angular velocity', '2.0 m/s'],
   ['acceleration as slope of a velocity-time graph', '3 m/s²'],
   ['Newton universal law of gravitation', '1.334×10⁻⁶ N'],
-  ['Kepler third law and orbital period ratio', 'eight times as long.'],
+  ['Kepler third law and orbital period ratio', 'It is eight times as long.'],
   ['equivalent capacitance of capacitors in series', '2 μF'],
   ['electric field shielding in electrostatic equilibrium', 'It is zero.'],
   ['conservation of momentum in a recoil explosion', '8/3 m/s to the left.'],
