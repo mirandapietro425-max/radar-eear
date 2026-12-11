@@ -145,7 +145,8 @@ type TimerSession = { id: string; bookId: string; startedAt: number; seconds: nu
 type TimerData = { active: { bookId: string; startedAt: number } | null; sessions: TimerSession[] };
 const emptyTimer: TimerData = { active: null, sessions: [] };
 
-export function BibleBookTimer({ bookId, bookName }: { bookId: string; bookName: string }) {
+export type BibleTimerSession = { sessionId: string; bookId: string; startedAt: number; endedAt: number; seconds: number };
+export function BibleBookTimer({ bookId, bookName, onSessionSaved }: { bookId: string; bookName: string; onSessionSaved?: (session: BibleTimerSession) => void }) {
   const [data, setData] = useState<TimerData>(() => readLocal(TIMER_KEY, emptyTimer));
   const [tick, setTick] = useState(0);
   useEffect(() => writeLocal(TIMER_KEY, data), [data]);
@@ -169,12 +170,12 @@ export function BibleBookTimer({ bookId, bookName }: { bookId: string; bookName:
   };
   const finish = () => {
     if (!data.active) return;
-    const ended = Date.now();
-    const seconds = Math.max(1, Math.floor((ended - data.active.startedAt) / 1000));
-    setData((current) => ({
-      active: null,
-      sessions: [...current.sessions, { id: makeId(), bookId: current.active!.bookId, startedAt: current.active!.startedAt, seconds, date: dayKey(new Date(current.active!.startedAt)) }]
-    }));
+    const endedAt = Date.now();
+    const startedAt = data.active.startedAt;
+    const seconds = Math.max(1, Math.floor((endedAt - startedAt) / 1000));
+    const session = { id: makeId(), bookId: data.active.bookId, startedAt, seconds, date: dayKey(new Date(startedAt)) };
+    setData((current) => ({ active: null, sessions: [...current.sessions, session] }));
+    onSessionSaved?.({ sessionId: session.id, bookId: session.bookId, startedAt, endedAt, seconds });
   };
   return <section className="ps-timer surface">
     <div className="ps-timer-main">
@@ -199,6 +200,8 @@ export function BibleBookTimer({ bookId, bookName }: { bookId: string; bookName:
     {otherBook && <p className="ps-muted">Já existe um cronômetro ativo em {otherBook}. Pause-o para iniciar outro livro.</p>}
   </section>;
 }
+
+function decemberRoute(reading: string) { const firstChapter = reading.match(/\\d+/)?.[0] || "1"; return "/biblia/luke/" + firstChapter; }
 
 const decemberPlan = [
   ["2026-12-10", "Lucas 1", "O anúncio dos nascimentos"],
@@ -233,7 +236,7 @@ type IslamEntry = { id: string; date: string; title: string; topic: string; sour
 type PersonalData = { episodeReviews: Record<string, EpisodeReview>; islamEntries: IslamEntry[]; decemberDone: Record<string, boolean> };
 const emptyPersonal: PersonalData = { episodeReviews: {}, islamEntries: [], decemberDone: {} };
 
-export function PersonalStudiesPage({ events = [] }: { events?: StudyEvent[] }) {
+export function PersonalStudiesPage({ events = [], onBibleSessionSaved }: { events?: StudyEvent[]; onBibleSessionSaved?: (session: BibleTimerSession) => void }) {
   const [tab, setTab] = useState<"bible" | "chosen" | "islam">("bible");
   const [selectedBook, setSelectedBook] = useState("luke");
   const [query, setQuery] = useState("");
@@ -245,7 +248,7 @@ export function PersonalStudiesPage({ events = [] }: { events?: StudyEvent[] }) 
   const chosenBook = bibleBooks.find((book) => book[1] === selectedBook) || bibleBooks[0];
   const completedForBook = useMemo(() => new Set(events.filter((event) => event.type === "bible_chapter_completed" && event.entityId.startsWith(selectedBook + ":")).map((event) => Number(event.entityId.split(":")[1]))), [events, selectedBook]);
   const visibleBooks = bibleBooks.filter((book) => book[0].toLowerCase().includes(query.toLowerCase()));
-  const totalCompleted = events.filter((event) => event.type === "bible_chapter_completed").length;
+  const totalCompleted = new Set(events.filter((event) => event.type === "bible_chapter_completed").map((event) => event.entityId)).size;
   const completedDays = Object.values(personal.decemberDone).filter(Boolean).length;
   const currentSeason = chosenSeasons.find((item) => item.season === season) || chosenSeasons[0];
   const updateEpisode = (id: string, patch: Partial<EpisodeReview>) => setPersonal((current) => ({ ...current, episodeReviews: { ...current.episodeReviews, [id]: { ...(current.episodeReviews[id] || {}), ...patch } } }));
@@ -291,11 +294,10 @@ export function PersonalStudiesPage({ events = [] }: { events?: StudyEvent[] }) 
       <section className="ps-december surface">
         <div className="ps-december-heading"><div><div className="ps-kicker"><CalendarDays size={14}/> ESPECIAL DE DEZEMBRO · 2026</div><h2>Caminho até o Natal em Lucas</h2><p>Os 24 capítulos de Lucas distribuídos de 10 a 25 de dezembro. Marca cada dia quando concluir a leitura.</p></div><div className="ps-december-progress"><b>{Math.round((completedDays / 16) * 100)}%</b><span>concluído</span></div></div>
         <div className="ps-progress-track"><i style={{ width: (completedDays / 16) * 100 + "%" }}/></div>
-        <div className="ps-plan-grid">{decemberPlan.map(([date, reading, theme]) => <label key={date} className={personal.decemberDone[date] ? "ps-plan-day done" : "ps-plan-day"}>
-          <input type="checkbox" checked={Boolean(personal.decemberDone[date])} onChange={(event) => setPersonal((current) => ({ ...current, decemberDone: { ...current.decemberDone, [date]: event.target.checked } }))}/>
-          <span className="ps-plan-date">{new Date(date + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "short" })}</span>
-          <b>{reading}</b><small>{theme}</small>
-        </label>)}</div>
+        <div className="ps-plan-grid">{decemberPlan.map(([date, reading, theme]) => <article key={date} className={personal.decemberDone[date] ? "ps-plan-day done" : "ps-plan-day"}>
+          <label className="ps-plan-check"><input type="checkbox" checked={Boolean(personal.decemberDone[date])} onChange={(event) => setPersonal((current) => ({ ...current, decemberDone: { ...current.decemberDone, [date]: event.target.checked } }))}/><span className="ps-plan-date">{new Date(date + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "short" })}</span><b>{reading}</b><small>{theme}</small></label>
+          <Link href={decemberRoute(reading)} className="ps-plan-open">Abrir leitura <BookOpen size={11}/></Link>
+        </article>)}</div>
         <p className="ps-december-note">No dia 25, Lucas 23–24 apresenta a crucificação e a ressurreição. O plano registra a leitura; não presume que a ressurreição ocorreu em 25 de dezembro. <Link href="/biblia/luke/23" className="text-link">Abrir Lucas 23 <BookOpen size={12}/></Link></p>
       </section>
       <section className="surface ps-bible-browser">
@@ -309,7 +311,7 @@ export function PersonalStudiesPage({ events = [] }: { events?: StudyEvent[] }) 
         <div className="ps-chapter-grid">{Array.from({ length: chosenBook[2] }, (_, index) => index + 1).map((chapter) => <Link key={chapter} href={"/biblia/" + chosenBook[1] + "/" + chapter} className={completedForBook.has(chapter) ? "ps-chapter done" : "ps-chapter"}><span>{chapter}</span>{completedForBook.has(chapter) && <Check size={12}/>}</Link>)}</div>
         <p className="ps-muted">Ao abrir um capítulo, use o botão “Registrar capítulo estudado” para atualizar seu progresso. As anotações e fotos ficam junto da leitura.</p>
       </section>
-      <BibleBookTimer bookId={chosenBook[1]} bookName={chosenBook[0]}/>
+      <BibleBookTimer bookId={chosenBook[1]} bookName={chosenBook[0]} onSessionSaved={onBibleSessionSaved}/>
     </div>}
 
     {tab === "chosen" && <div className="stack-lg">
@@ -318,7 +320,7 @@ export function PersonalStudiesPage({ events = [] }: { events?: StudyEvent[] }) 
         <div className="ps-chosen-number"><b>{Object.values(personal.episodeReviews).filter((item) => item.watched).length}</b><span>assistidos</span></div>
       </section>
       <div className="ps-season-selector">{chosenSeasons.map((item) => <button type="button" key={item.season} className={season === item.season ? "active" : ""} onClick={() => setSeason(item.season)}>Temporada {item.season}<small>{item.episodes.filter((_, index) => personal.episodeReviews["s" + item.season + "e" + (index + 1)]?.watched).length}/{item.season === 6 ? item.episodes.length : 8}</small></button>)}</div>
-      {season === 6 && <p className="ps-muted">A temporada 6 tem seis episódios lançados até 6 de dezembro de 2026. A disponibilidade pode variar conforme a plataforma e a região; a conclusão cinematográfica está prevista para 2027.</p>}
+      {season === 6 && <p className="ps-muted">Os seis episódios da temporada 6 foram lançados no Prime Video no Brasil entre 15 de novembro e 6 de dezembro de 2026. No streaming oficial da série, a temporada aparece com chegada prevista para março de 2027. O filme que conclui a história está previsto para março de 2027. <a href="https://thechosen.tv/en-us/explore/where-to-watch-season-6" target="_blank" rel="noreferrer">Calendário oficial de disponibilidade</a>.</p>}
       <div className="ps-episodes">{currentSeason.episodes.map((title, index) => {
         const episodeId = "s" + season + "e" + (index + 1);
         const review = personal.episodeReviews[episodeId] || {};
@@ -340,7 +342,7 @@ export function PersonalStudiesPage({ events = [] }: { events?: StudyEvent[] }) 
         </article>;
       })}</div>
       <section className="surface ps-specials"><div className="ps-kicker">FORA DA NUMERAÇÃO DAS TEMPORADAS</div><h3>Especiais de Natal</h3><p>Os especiais aparecem separados dos episódios regulares para não misturar a contagem das temporadas.</p><div>{christmasSpecials.map((name, index) => <div className="ps-special-row" key={name}><span>Especial {index + 1}</span><b>{name}</b><BiblePhotoAttachments entryKey={"chosen:special:" + (index + 1)} label="Guardar fotos e anotações"/></div>)}</div></section>
-      <p className="ps-source-note">Catálogo dos episódios das temporadas 1–5: página oficial de episódios de The Chosen. A identificação dos episódios da temporada 6 usa o guia de episódios TheTVDB; datas de lançamento conferidas no comunicado oficial da série.</p>
+      <p className="ps-source-note">Títulos e divisão de episódios: <a href="https://thetvdb.com/series/the-chosen/allseasons/official" target="_blank" rel="noreferrer">guia de episódios TheTVDB</a>. Disponibilidade da temporada 6: <a href="https://thechosen.tv/en-us/explore/where-to-watch-season-6" target="_blank" rel="noreferrer">calendário oficial de The Chosen</a>. Os três especiais estão listados separadamente conforme a <a href="https://watch.thechosen.tv/" target="_blank" rel="noreferrer">coleção oficial de Natal</a>.</p>
     </div>}
 
     {tab === "islam" && <div className="stack-lg">
