@@ -96,9 +96,7 @@ As propriedades térmicas, elétricas e magnéticas dos materiais dependem da or
 
 O espectro eletromagnético inclui ondas de rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X e raios gama. Todas são ondas eletromagnéticas; diferem em frequência, comprimento de onda e energia. No vácuo, propagam-se à velocidade (c\), e:
 
-\[
-c=\lambda f,\qquad E=hf=\frac{hc}{\lambda}.
-\]
+`c = λf; E = hf = hc/λ`
 
 Frequência maior significa fóton de maior energia e comprimento de onda menor. A luz visível é apenas uma pequena faixa do espectro. Tecnologias associadas incluem comunicação por rádio, aquecimento por micro-ondas, sensores infravermelhos, fotocélulas, iluminação, radiografias e radioterapia. A radiação pode ser refletida, absorvida ou transmitida conforme o material e a frequência.
 
@@ -114,9 +112,7 @@ Núcleos instáveis podem sofrer decaimento radioativo. Na emissão alfa, o núc
 
 A meia-vida é o intervalo necessário para que metade dos núcleos radioativos de uma amostra decaia:
 
-\[
-N(t)=N_0\left(\frac12\right)^{t/T_{1/2}}.
-\]
+`N(t) = N₀ · (1/2)^(t/T½)`
 
 Após duas meias-vidas resta um quarto da quantidade inicial; após três, um oitavo. A meia-vida não depende da quantidade inicial da amostra. Diferencie atividade (taxa de desintegrações) da quantidade de núcleos ainda não desintegrados.
 
