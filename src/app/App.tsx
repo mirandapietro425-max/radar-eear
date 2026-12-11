@@ -1007,7 +1007,7 @@ function formatGuideMath(source:string){
   };
   value=value.replace(/\\[A-Za-z]+/g,command=>commands[command]??command.slice(1));
   value=value.replace(/\^\{?2\}?/g,'²').replace(/\^\{?3\}?/g,'³').replace(/\^\{-1\}/g,'⁻¹').replace(/\^\{?n\}?/g,'ⁿ');
-  value=value.replace(/_\{?([0-9]+)\}?/g,(_m,d)=>d.split('').map(x=>({'0':'₀','1':'₁','2':'₂','3':'₃','4':'₄','5':'₅','6':'₆','7':'₇','8':'₈','9':'₉'} as Record<string,string>)[x]||x).join(''));
+  value=value.replace(/_\{?([0-9]+)\}?/g,(_m:string,d:string)=>d.split('').map((x:string)=>({'0':'₀','1':'₁','2':'₂','3':'₃','4':'₄','5':'₅','6':'₆','7':'₇','8':'₈','9':'₉'} as Record<string,string>)[x]||x).join(''));
   value=value.replace(/\\[_{}]/g,'').replace(/[{}]/g,'').replace(/\s+/g,' ').trim();
   return value;
 }
