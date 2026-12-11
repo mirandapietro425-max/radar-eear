@@ -25,8 +25,8 @@ jobs:
         run: npm ci
       - name: Build and typecheck
         run: npm run build
-      - name: Learning engine tests
-        run: npm run test:learning
+      - name: Runtime and regression tests
+        run: npm run test:runtime
       - name: Assistant smoke test
         run: npm run test:assistant
       - name: Knowledge retrieval smoke test
