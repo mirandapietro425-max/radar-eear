@@ -180,3 +180,52 @@
 .ps-page .ps-plan-open{display:flex;grid-column:2;gap:5px;flex-wrap:wrap;margin-top:5px}
 .ps-page .ps-plan-open a{display:inline-flex;align-items:center;padding:5px 7px;border:1px solid rgba(233,196,106,.24);border-radius:7px;color:#e5ce8b;font-size:9px}
 .ps-page .ps-plan-open a:hover{background:rgba(233,196,106,.1);border-color:rgba(233,196,106,.55)}
+
+
+/* Visual refresh: editorial photography, depth, hierarchy and tactile cards. */
+.ps-page .ps-hero{grid-template-columns:1.2fr .8fr;min-height:330px;background:linear-gradient(115deg,#0b1722 0%,#102333 62%,#142c37 100%)}
+.ps-page .ps-hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(7,18,28,.08),transparent 60%,rgba(7,18,28,.18))}
+.ps-page .ps-hero-art{align-self:stretch;min-height:240px;overflow:hidden;border:1px solid rgba(233,196,106,.2);border-radius:18px;background:#101f2b}
+.ps-page .ps-hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72;filter:saturate(.72) contrast(1.05)}
+.ps-page .ps-hero-photo-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,14,22,.04) 5%,rgba(5,14,22,.2) 48%,rgba(5,14,22,.88) 100%)}
+.ps-page .ps-hero-art-label{position:absolute;z-index:2;bottom:18px;left:18px;right:18px;display:flex;align-items:center;gap:9px;color:#f0dda7;font:700 9px var(--mono);letter-spacing:.12em}
+.ps-page .ps-hero-art-label svg{flex:0 0 auto}
+.ps-page .ps-hero h1{max-width:600px}
+.ps-page .ps-tabs{position:sticky;top:10px;z-index:5;box-shadow:0 12px 30px rgba(0,0,0,.16);backdrop-filter:blur(14px)}
+.ps-page .ps-tabs button{flex:1}
+.ps-page .ps-stat{position:relative;overflow:hidden;min-height:120px;padding:20px;background:linear-gradient(145deg,rgba(19,37,51,.98),rgba(9,22,32,.98));box-shadow:inset 0 1px rgba(255,255,255,.035)}
+.ps-page .ps-stat:after{content:"";position:absolute;right:-25px;bottom:-45px;width:115px;height:115px;border:1px solid rgba(233,196,106,.1);border-radius:50%;box-shadow:0 0 0 15px rgba(233,196,106,.025),0 0 0 31px rgba(233,196,106,.018)}
+.ps-page .ps-stat b{position:relative;z-index:1;font-size:32px}
+.ps-page .ps-december{position:relative;padding:clamp(18px,3vw,28px);border-color:rgba(233,196,106,.2);background:radial-gradient(ellipse at 100% 0,rgba(233,196,106,.1),transparent 34%),linear-gradient(145deg,#142535,#0a1721);box-shadow:0 18px 45px rgba(0,0,0,.14)}
+.ps-page .ps-december-heading h2{font-size:clamp(26px,3.5vw,38px)}
+.ps-page .ps-plan-day{transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.ps-page .ps-plan-day:hover{transform:translateY(-2px);border-color:rgba(233,196,106,.42)}
+.ps-page .ps-chapter{transition:transform .15s ease,border-color .15s ease,background .15s ease}
+.ps-page .ps-chapter:hover{transform:translateY(-2px);background:rgba(233,196,106,.08)}
+.ps-page .ps-chosen-visual,.ps-page .ps-islam-visual{position:relative;isolation:isolate;min-height:245px;overflow:hidden;display:flex;align-items:flex-end;padding:clamp(20px,3vw,32px);border:1px solid rgba(233,196,106,.18);background:#0c1a26}
+.ps-page .ps-chosen-visual>img,.ps-page .ps-islam-visual>img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.72)}
+.ps-page .ps-chosen-shade,.ps-page .ps-islam-shade{position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(5,14,22,.93),rgba(5,14,22,.68) 58%,rgba(5,14,22,.22)),linear-gradient(0deg,rgba(5,14,22,.55),transparent 75%)}
+.ps-page .ps-chosen-copy,.ps-page .ps-islam-copy{position:relative;z-index:1;max-width:650px}
+.ps-page .ps-chosen-copy h2,.ps-page .ps-islam-copy h2{font-size:clamp(26px,3.5vw,39px);line-height:1.04}
+.ps-page .ps-chosen-copy p,.ps-page .ps-islam-copy p{color:#d0d9dc}
+.ps-page .ps-chosen-number{position:relative;z-index:1;min-width:105px;margin-left:auto;backdrop-filter:blur(12px);background:rgba(7,18,27,.58)}
+.ps-page .ps-season-selector button{transition:transform .16s ease,border-color .16s ease}
+.ps-page .ps-season-selector button:hover{transform:translateY(-2px);border-color:rgba(233,196,106,.4)}
+.ps-page .ps-episode{border-color:rgba(153,178,195,.13);box-shadow:0 12px 28px rgba(0,0,0,.1)}
+.ps-page .ps-episode:focus-within{border-color:rgba(233,196,106,.35)}
+.ps-page .ps-islam-form,.ps-page .ps-bible-browser{padding:clamp(16px,2.5vw,24px)}
+.ps-page .ps-form-grid input:focus,.ps-page .ps-form-grid textarea:focus,.ps-page .ps-episode-fields input:focus,.ps-page .ps-episode-fields textarea:focus,.ps-page .ps-search:focus-within{outline:none;border-color:rgba(233,196,106,.7);box-shadow:0 0 0 3px rgba(233,196,106,.09)}
+.ps-page .ps-photo-grid img{height:115px;transition:transform .25s ease}
+.ps-page .ps-photo-grid figure{box-shadow:0 7px 18px rgba(0,0,0,.16)}
+.ps-page .ps-photo-grid figure:hover img{transform:scale(1.045)}
+.ps-page .ps-empty{background:rgba(12,27,39,.45)}
+@media(max-width:640px){
+ .ps-page .ps-hero{grid-template-columns:1fr;min-height:0}
+ .ps-page .ps-hero-art{min-height:155px}
+ .ps-page .ps-tabs{position:relative;top:auto}
+ .ps-page .ps-tabs button{flex:1 1 30%;padding:0 9px;font-size:10px}
+ .ps-page .ps-chosen-visual,.ps-page .ps-islam-visual{min-height:280px;display:block;padding:20px}
+ .ps-page .ps-chosen-number{position:absolute;right:16px;bottom:16px;min-width:75px;padding:9px}
+ .ps-page .ps-chosen-copy,.ps-page .ps-islam-copy{padding-bottom:85px}
+ .ps-page .ps-photo-grid img{height:95px}
+}
