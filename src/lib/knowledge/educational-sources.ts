@@ -44,7 +44,7 @@ const SOURCES = Object.freeze([
     access: 'catálogo público; licença deve ser conferida item a item',
     provenance: 'Página do ambiente educacional da Secretaria da Educação da Bahia; referência localizada em 2026-11-28.',
     note: 'A abertura do recurso não autoriza automaticamente copiar ou redistribuir qualquer material; a licença do item precisa ser verificada.'
-  }
+  },
   {
     id: 'pluralism:islam',
     name: 'Harvard Pluralism Project · Islã',
