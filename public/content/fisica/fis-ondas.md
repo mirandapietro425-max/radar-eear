@@ -91,9 +91,7 @@ A polarização seleciona uma direção de vibração e, por isso, é caracterí
 
 No MHS, a força restauradora é proporcional e oposta ao deslocamento, de modo que a aceleração aponta para a posição de equilíbrio:
 
-\[
-a=-\omega^2x,\qquad x=A\cos(\omega t+\varphi),\qquad \omega=\frac{2\pi}{T}.
-\]
+`a = −ω²x; x = A cos(ωt + φ); ω = 2π/T`
 
 A amplitude (A) é o afastamento máximo, o período (T) é o tempo de uma oscilação e a fase inicial (\varphi) define a condição no instante escolhido. Para massa (m) presa a mola ideal de constante (k), (T=2\pi\sqrt{m/k}). Para pêndulo simples de comprimento (L), em pequenas oscilações, (T\approx2\pi\sqrt{L/g}). A expressão do pêndulo não vale para grandes amplitudes sem correções.
 
@@ -101,9 +99,7 @@ A amplitude (A) é o afastamento máximo, o período (T) é o tempo de uma oscil
 
 Em um tubo aberto nas duas extremidades, cabem ventres de deslocamento nas extremidades e os modos permitidos obedecem a (f_n=nv/(2L)), com (n=1,2,3,\ldots). Em um tubo fechado em uma extremidade, há nó de deslocamento no fechamento e ventre na abertura; aparecem apenas harmônicos ímpares:
 
-\[
-f_n=\frac{(2n-1)v}{4L},\qquad n=1,2,3,\ldots
-\]
+`fₙ = (2n − 1)v/(4L), n = 1, 2, 3, ...`
 
 A ressonância ocorre quando a frequência de excitação coincide ou fica muito próxima de uma frequência natural do sistema, produzindo resposta de maior amplitude. Em tubos sonoros, a condição de contorno define quais frequências podem formar ondas estacionárias. Não confunda o comprimento físico do tubo com o comprimento de onda: as relações dependem de aberto/fechado.
 
