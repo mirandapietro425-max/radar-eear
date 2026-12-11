@@ -119,7 +119,7 @@ const specs: V50QuestionSpec[] = [
     "Matemática",
     "Progressões e funções",
     "composition of two functions",
-    "Let f(x)=2x+1 and g(x)=x². What is f(g(2))?",
+    "Let f(x)=2x+1 and g(x)=x². What is the value of the composite expression f(g(2))?",
     [
       "9",
       "16",
@@ -252,7 +252,7 @@ const specs: V50QuestionSpec[] = [
     "Matemática",
     "Trigonometria",
     "sine of a sum angle",
-    "What is the exact value of sin 75°?",
+    "Using an angle-sum identity, what is the exact value of sin 75°?",
     [
       "(√6−√2)/4",
       "(√6+√2)/4",
@@ -260,7 +260,7 @@ const specs: V50QuestionSpec[] = [
       "(√3−1)/2"
     ],
     1,
-    "Use sin(45°+30°)=sin45°cos30°+cos45°sin30°=(√6+√2)/4.",
+    "Use sin(45°+30°)=sin45°cos30°+cos45°sin30°=(√6+√2)/4, giving the exact value without decimal approximation.",
     "avançada",
     "use the sine addition identity for an exact value",
     "Subtract the terms in the addition identity or use decimal approximation only.",
