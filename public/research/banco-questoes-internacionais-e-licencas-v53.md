@@ -22,7 +22,7 @@ A V53 registra essa distinção por metadado em cada questão:
 
 A classificação editorial de dificuldade (intermediária ou avançada) é independente da categoria oficial de Inglês. Por isso, uma questão avançada da coleção english-basic não altera o nível básico prescrito para a Opção 1.
 
-Na prática por módulos e nos simulados, o filtro pode mostrar Opção 1, Opção 2/BCT ou todos os níveis para exploração. Itens antigos sem metadado de escopo continuam disponíveis como material geral; o filtro restringe apenas os itens que declaram uma opção.
+Na prática por módulos e nos simulados, o filtro pode mostrar Opção 1, Opção 2/BCT ou todos os níveis para exploração. Itens antigos sem metadado de escopo continuam disponíveis no modo geral “Todos os níveis”; os filtros Opção 1/Opção 2 exibem apenas questões explicitamente classificadas para aquele programa.
 
 ## Conteúdo novo
 
