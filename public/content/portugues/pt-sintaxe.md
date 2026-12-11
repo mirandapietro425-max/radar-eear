@@ -140,6 +140,57 @@ Compare: **(a) “Não me avisaram sobre a mudança.”** e **(b) “Avisaram-me
 
 Em (a), “não” atrai o pronome, portanto a próclise é esperada na norma formal. Em (b), o verbo inicia a oração sem atrator; emprega-se a ênclise em registro formal. Se o verbo estivesse no futuro sem atrator, seria possível a mesóclise: “Avisar-me-ão sobre a mudança”, construção muito formal. O sentido básico permanece, mas o registro e a regra de colocação mudam.
 
+## Complemento de teoria — período composto e relações entre orações
+
+### Coordenação: independência sintática
+
+Orações coordenadas são sintaticamente independentes entre si; uma não funciona como termo da outra. Podem aparecer sem conjunção (assindéticas) ou ligadas por conjunção (sindéticas).
+
+As coordenadas sindéticas podem ser:
+- **Aditivas:** soma de ideias (*e, nem, não só... mas também*).
+- **Adversativas:** contraste ou oposição (*mas, porém, contudo, entretanto*).
+- **Alternativas:** alternância ou escolha (*ou... ou, ora... ora, quer... quer*).
+- **Conclusivas:** conclusão (*logo, portanto, por isso, assim*).
+- **Explicativas:** justificativa ou explicação (*porque, que, pois* em posição explicativa).
+
+A conjunção é uma pista, não um substituto da interpretação. “Pois” pode ser explicativo ou conclusivo conforme posição e sentido: “Não saia, pois está chovendo” explica; “Está chovendo; saia, pois, com cuidado” tem valor conclusivo/consecutivo no encadeamento.
+
+### Subordinação: uma oração exerce função em outra
+
+Na subordinação, uma oração depende sintaticamente de outra. A classificação é feita pela função que exerce:
+
+**Substantivas** podem ser substituídas por “isso” e exercem funções próprias de substantivo:
+- subjetiva: “É necessário **que todos revisem**.” → Isso é necessário.
+- objetiva direta: “A banca informou **que haverá nova etapa**.” → informou isso.
+- objetiva indireta: “Lembro-me **de que o prazo termina hoje**.”
+- completiva nominal: “Tenho certeza **de que ele virá**.”
+- predicativa: “A verdade é **que faltou tempo**.”
+- apositiva: “Só peço uma coisa: **que leia o edital**.”
+
+**Adjetivas** caracterizam um substantivo antecedente e são introduzidas por pronome relativo. A restritiva delimita o referente, sem vírgulas: “Os candidatos **que estudaram** avançaram.” A explicativa acrescenta informação sobre um conjunto já identificado e vem isolada por vírgulas: “Os candidatos, **que estudaram com antecedência**, avançaram.” A pontuação altera o alcance do enunciado.
+
+**Adverbiais** expressam circunstância ou relação lógica:
+- causal: porque, visto que;
+- comparativa: como, mais... do que;
+- concessiva: embora, ainda que;
+- condicional: se, caso;
+- conformativa: conforme, segundo;
+- consecutiva: tão... que, de modo que;
+- final: para que, a fim de que;
+- proporcional: à medida que, quanto mais... mais;
+- temporal: quando, assim que, enquanto.
+
+### Método para classificar sem decorar apenas conectivos
+
+1. Localize os verbos e delimite cada oração.
+2. Identifique a oração principal e o termo ao qual a subordinada se liga.
+3. Teste a substituição por “isso”: se funcionar, investigue uma oração substantiva.
+4. Se houver antecedente nominal retomado por pronome relativo, investigue a adjetiva.
+5. Se a oração acrescentar circunstância à principal, classifique a relação adverbial pelo sentido.
+6. Na coordenação, verifique se as orações têm autonomia sintática e qual relação lógica a conjunção estabelece.
+
+**Exemplo autoral.** Em “Embora estivesse cansada, a candidata concluiu o simulado porque havia organizado o tempo”, há três orações: “Embora estivesse cansada” (subordinada adverbial concessiva), “a candidata concluiu o simulado” (principal) e “porque havia organizado o tempo” (subordinada adverbial causal). A concessão apresenta um obstáculo esperado; a causa explica a conclusão efetiva.
+
 ## Erros comuns e como corrigi-los
 
 1. **Confundir sujeito com o primeiro termo.** Em “Na sala, chegaram os candidatos”, o sujeito é “os candidatos”. Localize a concordância.
