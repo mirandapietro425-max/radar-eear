@@ -10,6 +10,7 @@ import { internationalQuestionsV47 } from './question-bank-international-v47.ts'
 import { internationalQuestionsV48 } from './question-bank-international-v48.ts';
 import { internationalQuestionsV49 } from './question-bank-international-v49.ts';
 import { internationalQuestionsV50 } from './question-bank-international-v50.ts';
+import { internationalQuestionsV51 } from './question-bank-international-v51.ts';
 
 /**
  * Fonte única para qualquer fluxo de prática do RADAR.
@@ -27,7 +28,8 @@ export const ALL_QUESTIONS: RadarQuestion[] = Array.from(new Map([
   ...internationalQuestionsV47,
   ...internationalQuestionsV48,
   ...internationalQuestionsV49,
-  ...internationalQuestionsV50
+  ...internationalQuestionsV50,
+  ...internationalQuestionsV51
 ].map(question => {
   const normalized = { ...question, origin: (question as Partial<RadarQuestion>).origin ?? 'original' };
   return [normalized.id, normalized];
