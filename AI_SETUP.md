@@ -53,3 +53,16 @@ Quando a resposta exigir texto livre, o endpoint envia ao provedor:
 Não é necessário um serviço separado de tradução/TTS para fazer o Assistente falar. Quando o navegador possui uma voz adequada, `SpeechSynthesis` usa a voz local do dispositivo.
 
 Isso mantém a funcionalidade barata e funciona como camada de apresentação para as respostas da IA.
+
+
+## Base de conhecimento (RAG)
+
+O assistente também consulta uma camada de recuperação de conhecimento adaptada da lógica de recuperação do projeto Nosso-tempo, sem trazer mascote, identidade visual, memórias privadas ou o cérebro comportamental LIF.
+
+- A busca prioriza documentos versionados em `public/content/` e pacotes autorais/similares em `public/questions/`.
+- Quando não encontra material local adequado, pode consultar resumos introdutórios da Wikimedia (Wikipédia/Wik livros) e apresentar a página de origem.
+- O material recuperado é enviado como contexto ao provedor já configurado em `/api/assistant`; quando o provedor estiver indisponível, o assistente ainda pode mostrar o material local encontrado.
+- A base inicial inclui guias autorais de introdução ao Islã e de estudo de The Chosen, com links de conferência.
+- Isso é **RAG (recuperação + contexto)**, não fine-tuning nem treinamento permanente dos pesos do modelo. Novos materiais entram por revisão editorial da base.
+
+O conteúdo da série The Chosen é protegido: o RADAR guarda orientação de estudo e links oficiais, não roteiros, legendas ou diálogos. Para traduções bíblicas e do Alcorão, os direitos devem ser verificados por edição/tradutor.
