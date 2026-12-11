@@ -216,7 +216,7 @@ const specs: V49QuestionSpec[] = [
     "Matemática",
     "Progressões e funções",
     "expansion of a cubic binomial",
-    "What is the correct expansion of (2x−3)³?",
+    "Using the binomial theorem, what is the correct expansion of (2x−3)³?",
     [
       "8x³−18x²+27x−27",
       "8x³−36x²+54x−27",
