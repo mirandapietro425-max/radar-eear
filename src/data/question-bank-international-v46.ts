@@ -44,7 +44,8 @@ function make(
   };
 }
 
-const specs: Array<Parameters<typeof make>> = [
+type QuestionSpec = [string, Subject, string, string, string, string[], number, string, Difficulty, string, string, string];
+const specs: QuestionSpec[] = [
   // PORTUGUÊS — 7 microáreas
   ['pt-leitura','Português','Interpretação','ideia central e inferência','Leia: “A equipe concluiu a inspeção dentro do prazo. Ainda assim, reservou alguns minutos para conferir os registros, pois rapidez sem verificação pode transformar um pequeno erro em uma falha maior.” A ideia central do trecho é que:', ['cumprir o prazo é mais importante que a precisão.','a revisão complementa a rapidez e ajuda a evitar falhas.','a inspeção deve ser interrompida sempre que houver dúvida.','pequenos erros não afetam o resultado de uma atividade.'],1,'O trecho contrapõe rapidez sem verificação à necessidade de conferir os registros. A revisão é apresentada como complemento da execução eficiente.','básica','identificar a ideia central de um texto curto','Escolher uma alternativa que repete uma palavra do texto, mas contradiz sua relação lógica.','Resuma o trecho em uma frase e compare cada alternativa com esse resumo.'],
   ['pt-leitura','Português','Interpretação','valor semântico de conectivos','No período “Embora o procedimento fosse simples, a equipe conferiu cada etapa”, a palavra “embora” introduz uma ideia de:', ['causa.','consequência.','concessão.','finalidade.'],2,'“Embora” introduz uma circunstância que poderia contrariar a oração principal, mas não impede a conferência. Trata-se de concessão.','avançada','inferir a relação lógico-semântica entre orações','Confundir concessão com causa porque as duas orações apresentam fatos relacionados.','Substitua “embora” por “apesar de” e observe se a relação de contraste permanece.'],
