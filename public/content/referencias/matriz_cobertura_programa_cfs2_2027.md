@@ -29,7 +29,7 @@
 | Question tags e respostas curtas | `en-modals` | Novo complemento: formação de tags, polaridade, auxiliares e interpretação de tag answers. |
 | Discurso direto/indireto e condicionais | `en-reported` | Backshift, perguntas, comandos, condicionais, voz ativa/passiva/reflexiva, emphatic do e orações compostas. |
 | Conectivos, preposições e marcadores discursivos | `en-connectors` | Relações de causa, contraste, condição, concessão, tempo e movimento. |
-| Vocabulário e formação de palavras | `en-vocabulary` | Novo complemento: prefixos, sufixos, classe gramatical e inferência lexical. |
+| Vocabulário e formação de palavras | `en-vocabulary` | Collocations, phrasal verbs separáveis/inseparáveis, prefixos, sufixos, classe gramatical e inferência lexical. |
 
 **Atenção à opção do concurso:** o edital diferencia o nível de Inglês da Opção 1 (básico) e da Opção 2/BCT (intermediário). A sessão deve identificar a opção do candidato antes de sugerir aprofundamento; o catálogo não deve presumir que um nível substitui o outro.
 
@@ -45,7 +45,7 @@
 | Números complexos | `mat-algebra` | Novo complemento: forma algébrica, conjugado, potências de i, módulo, argumento e plano de Argand–Gauss. |
 | Funções, sequências e progressões | `mat-progressions` | Afim, quadrática, modular, exponencial, logarítmica, injetora/sobrejetora/bijetora, PA, PG, composição e inversa. |
 | Geometria plana e espacial | `mat-geometria`, `mat-spatial` | Áreas, perímetros, sólidos, volumes, pontos notáveis, ângulos na circunferência e potência de ponto. |
-| Geometria analítica | `mat-analytic` | Coordenadas, distância, ponto médio, retas, circunferência e posições relativas. |
+| Geometria analítica | `mat-analytic` | Coordenadas, baricentro, área por determinante, distância, retas, circunferência e posições relativas. |
 | Trigonometria | `mat-trig` | Razões, ciclo, adição/subtração, duplicação, bissecção, equações e inequações, leis dos senos/cossenos e gráficos. |
 | Análise combinatória, probabilidade e estatística | `mat-stats` | Princípios de contagem, eventos, condicionais, frequências absoluta/relativa/acumulada, histograma e polígono de frequência. |
 
