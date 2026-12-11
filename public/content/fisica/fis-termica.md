@@ -135,6 +135,32 @@ Para 100 g de gelo a −10 °C que chega a água líquida a 20 °C, com `cgel = 
 ### Exemplo 5 — gás e primeira lei
 Um gás recebe 500 J de calor e realiza 200 J de trabalho. Pela convenção `ΔU = Q − W`, `ΔU = 500 − 200 = 300 J`. Se fosse comprimido e o trabalho realizado sobre ele fosse 200 J, então o trabalho do gás seria −200 J e, mantendo `Q = 500 J`, `ΔU = 700 J`. Declarar a convenção impede a troca de sinais.
 
+## Complemento de teoria — natureza da radiação e potência eletromagnética
+
+### Modelo ondulatório e corpuscular
+
+A radiação eletromagnética apresenta propriedades ondulatórias, como interferência, difração e polarização, mas também pode ser descrita por fótons em processos de emissão e absorção. Esses modelos não são “duas espécies” de luz: são descrições complementares de fenômenos observados em escalas e experiências diferentes.
+
+A energia de um fóton é E = hf, em que h é a constante de Planck e f a frequência. Como c = λf no vácuo, também E = hc/λ. Assim, frequência maior corresponde a maior energia por fóton; comprimento de onda menor também corresponde a maior energia. Não confunda energia de cada fóton com potência total do feixe: um feixe pode ter muitos fótons de energia individual menor e ainda transportar muita energia por segundo.
+
+### Potência, intensidade e distância
+
+Potência é energia transferida por unidade de tempo: P = ΔE/Δt. Para uma onda eletromagnética que atravessa uma área, a intensidade média é potência por área: I = P/A. Para uma fonte pontual que irradia igualmente em todas as direções, a energia distribui-se aproximadamente sobre uma esfera de área 4πr², então I = P/(4πr²). Ao dobrar a distância, a intensidade cai para um quarto, desde que não haja absorção significativa e a fonte possa ser tratada como pontual.
+
+A intensidade mede energia transportada por unidade de área e tempo; não é a energia de um único fóton. Em uma onda eletromagnética, a energia é transportada pelos campos elétrico e magnético. A frequência está associada à energia dos fótons; a intensidade está associada ao fluxo total de energia.
+
+### Efeito fotoelétrico: emissão de elétrons pela luz
+
+No modelo fotoelétrico, a luz pode transferir energia a elétrons de um material. Para que haja emissão, a energia do fóton precisa alcançar a função trabalho Φ do material: hf ≥ Φ. A frequência mínima é f₀ = Φ/h. Acima do limiar, a energia cinética máxima do elétron é K_máx = hf − Φ.
+
+A intensidade maior, mantendo a frequência acima do limiar, aumenta o número de fótons incidentes por segundo e pode aumentar a quantidade de elétrons emitidos, mas não aumenta a energia máxima de cada elétron. Para aumentar K_máx, é necessário aumentar a frequência. Abaixo da frequência mínima, aumentar apenas a intensidade não provoca emissão no modelo ideal.
+
+### Absorção, reflexão e transmissão
+
+Ao atingir um material, a radiação incidente pode ser refletida, absorvida ou transmitida. A parcela absorvida pode aumentar a energia interna e aquecer o material; a transmitida depende da frequência e das propriedades do meio; a refletida retorna ao ambiente. Em geral, a distribuição dessas parcelas depende do comprimento de onda, do ângulo de incidência e da composição/espessura do material.
+
+Fotocélulas e detectores convertem a interação com radiação em sinal elétrico; telas podem emitir luz ou modular uma fonte luminosa; radiografias dependem de diferenças de absorção/transmissão em tecidos. Não confunda raios X com ultravioleta: ambos são eletromagnéticos, mas possuem faixas de frequência e energias distintas.
+
 ## Erros comuns e como corrigi-los
 
 1. **Confundir calor com temperatura:** pergunte se o item descreve estado (temperatura) ou transferência de energia (calor).
