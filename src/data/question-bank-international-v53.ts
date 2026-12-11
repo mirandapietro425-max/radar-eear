@@ -255,13 +255,13 @@ const mathematicsV53: V53Spec[] = [
     '24',
     '26',
     '29'
-  ],2,'The general term is aₙ=a₁+(n−1)r. Thus a₈=5+7·3=26.','intermediária','calculate a specified term of an arithmetic progression','Multiply the common difference by n instead of n−1.','Start with the first term and count only the seven intervals needed to reach the eighth term.'],
+  ],2,'Use aₙ=a₁+(n−1)r because the eighth term is seven common differences beyond the first. Thus a₈=5+7·3=5+21=26.','intermediária','calculate a specified term of an arithmetic progression','Multiply the common difference by n instead of n−1.','Start with the first term and count only the seven intervals needed to reach the eighth term.'],
   ['mat-progressions','Matemática','Progressões e funções','general term of a geometric progression','A geometric progression begins with a₁=3 and has common ratio q=2. What is its sixth term?',[
     '48',
     '64',
     '96',
     '192'
-  ],2,'The general term is aₙ=a₁·qⁿ⁻¹. Therefore a₆=3·2⁵=3·32=96.','avançada','calculate a specified term of a geometric progression','Use five multiplications but forget the initial term, or use n rather than n−1 as the exponent.','Count the number of ratio multiplications between the first term and the requested term.'],
+  ],2,'Use aₙ=a₁·qⁿ⁻¹ because five ratio multiplications separate the first and sixth terms. Therefore a₆=3·2⁵=3·32=96.','avançada','calculate a specified term of a geometric progression','Use five multiplications but forget the initial term, or use n rather than n−1 as the exponent.','Count the number of ratio multiplications between the first term and the requested term.'],
 
   ['mat-spatial','Matemática','Geometria espacial','Euler relation for a convex polyhedron','A convex polyhedron has 6 vertices and 8 faces. How many edges does it have?',[
     '10',
