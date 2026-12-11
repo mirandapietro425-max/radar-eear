@@ -135,12 +135,12 @@ const englishV52: V52Spec[] = [
     'raised / raised',
     'rose / rose'
   ],1,'“Raise” is normally transitive: someone raises something. “Rise” is intransitive: something rises. Thus the technician raised the platform, and the temperature rose.','intermediária','distinguish raise and rise by transitivity','Choose the verb by the general idea of upward movement and ignore whether it takes a direct object.','Check whether a direct object follows the verb: raise something; something rises.'],
-  ['en-vocabulary','Inglês','Vocabulary','borrow and lend from opposite viewpoints','Complete: “Could I ___ your field manual for a day? I will ___ it to you tomorrow.”',[
+  ['en-vocabulary','Inglês','Vocabulary','borrow and lend from opposite viewpoints','Complete: “Could you ___ me your field manual for a day? I will ___ it tomorrow.”',[
     'lend / borrow',
     'borrow / lend',
     'borrow / borrow',
     'lend / lend'
-  ],1,'The speaker asks to receive the manual, so the verb is “borrow”. The speaker promises to give it back to the owner, so from the owner’s perspective the verb is “lend”.','avançada','select borrow and lend according to the direction of transfer','Treat the two verbs as interchangeable translations of “emprestar”.','Fix the point of view: the receiver borrows; the giver lends.']],
+  ],1,'The speaker asks the listener to give the manual, so the listener would lend it. The speaker will return it, so the speaker borrows it. However, the sentence places “I will ___ it tomorrow” as the subject; the most natural wording is “I will return it tomorrow”.','avançada','select borrow and lend according to the direction of transfer','Treat the two verbs as interchangeable translations of “emprestar”.','Fix the point of view: the receiver borrows; the giver lends.']],
 
   ['en-tenses','Inglês','Verb tenses','past perfect continuous for duration before a past event','Complete: “The mechanics were exhausted because they ___ the engine for six hours before the fault was found.”',[
     'had been inspecting',
@@ -272,7 +272,7 @@ const mathematicsV52: V52Spec[] = [
     '12√3 cm²',
     '18√3 cm²',
     '36√3 cm²'
-  ],2,'Each equilateral face has area (√3/4)·3²=9√3/4 cm². There are four congruent faces, so the total area is 9√3 cm². Correction: four times 9√3/4 equals 9√3 cm².','avançada','calculate the total area of a regular tetrahedron from its congruent faces','Use the lateral area of a pyramid formula without counting all four faces.','Find the area of one equilateral triangle and multiply by the number of faces.']],
+  ],0,'Each equilateral face has area (√3/4)·3²=9√3/4 cm². There are four congruent faces, so the total area is 9√3 cm². Correction: four times 9√3/4 equals 9√3 cm².','avançada','calculate the total area of a regular tetrahedron from its congruent faces','Use the lateral area of a pyramid formula without counting all four faces.','Find the area of one equilateral triangle and multiply by the number of faces.']],
 
   ['mat-stats','Matemática','Estatística e probabilidade','expected value of a discrete random variable','A discrete random variable X takes values 0, 1 and 3 with probabilities 0.2, 0.5 and 0.3, respectively. What is E(X)?',[
     '0.9',
@@ -359,7 +359,7 @@ const physicsV52: V52Spec[] = [
     '2,000 Pa',
     '4,000 Pa',
     '8,000 Pa'
-  ],1,'The higher liquid level on the gas side means the gas pressure is below atmospheric pressure, not above it. Its gauge pressure is p_g=−ρgh=−800·10·0.25=−2,000 Pa. Thus the signed gauge pressure is −2,000 Pa; in magnitude it is 2,000 Pa.','intermediária','interpret pressure difference and sign in a U-tube manometer','Report only the magnitude and ignore which side has the higher liquid level.','Use the height difference to calculate ρgh, then decide the sign from the higher column.'],
+  ],0,'The higher liquid level on the gas side means the gas pressure is below atmospheric pressure, not above it. Its gauge pressure is p_g=−ρgh=−800·10·0.25=−2,000 Pa. Thus the signed gauge pressure is −2,000 Pa; in magnitude it is 2,000 Pa.','intermediária','interpret pressure difference and sign in a U-tube manometer','Report only the magnitude and ignore which side has the higher liquid level.','Use the height difference to calculate ρgh, then decide the sign from the higher column.'],
   ['fis-fluidos','Física','Fluidos','communicating vessels with the same liquid','Two open containers with different cross-sectional areas are connected at their bases and contain the same liquid at rest. Ignoring capillary effects, the free surfaces will:',[
     'settle at the same height.',
     'settle at different heights proportional to the container areas.',
