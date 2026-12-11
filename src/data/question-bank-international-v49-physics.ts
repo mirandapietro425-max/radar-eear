@@ -70,7 +70,7 @@ const specs: V49QuestionSpec[] = [
       "4 800 N"
     ],
     2,
-    "54 km/h=15 m/s. F=mv²/r=800·225/50=3 600 N.",
+    "First convert 54 km/h to 15 m/s. Then apply Fcentripetal=mv²/r: 800·15²/50=800·225/50=3 600 N.",
     "intermediária",
     "apply centripetal force after converting speed",
     "Substitute 54 km/h directly into an SI formula.",
