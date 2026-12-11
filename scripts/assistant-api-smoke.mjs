@@ -62,7 +62,7 @@ assert.equal(result.statusCode, 200);
 assert.equal(result.payload.reply, 'Resposta de teste.');
 assert.equal(result.payload.action, undefined, 'A API não deve devolver ações com rotas inseguras.');
 assert.equal(providerCalls, 1);
-assert.equal(providerRequest.messages.length, 3, 'O histórico deve manter apenas itens válidos e limitados.');
+assert.equal(providerRequest.messages.length, 4, 'O histórico deve manter apenas mensagens user/assistant válidas e limitadas.');
 const systemPrompt = providerRequest.messages[0].content;
 assert.ok(systemPrompt.includes('"path":"/"'), 'Rotas inválidas do contexto devem virar raiz.');
 assert.ok(systemPrompt.includes('"title":"Física"'), 'Hints válidos devem ser preservados.');
