@@ -84,6 +84,8 @@ A segunda lei não é apenas uma fórmula: ela impõe direção aos processos. C
 
 A entropia quantifica, entre outras interpretações, a dispersão de energia e a irreversibilidade. Para uma transferência reversível de calor, `ΔS = Qrev/T`. Em um processo espontâneo envolvendo sistema e vizinhança, `ΔStotal ≥ 0`; a igualdade caracteriza o limite reversível, e o valor positivo indica irreversibilidade.
 
+![Fluxo de calor e trabalho em uma máquina térmica idealizada.](/assets/concepts/physics-thermo-engine.svg)
+
 ## Complemento do programa oficial — matéria, radiação e física moderna
 
 ### Modelos atômicos e propriedades dos materiais
