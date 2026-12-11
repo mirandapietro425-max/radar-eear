@@ -55,9 +55,9 @@ const cases = [
     expectedSource: '/content/fisica/fis-cinematica.md',
   },
   {
-    question: 'Explica o Teorema de Tales e a proporcionalidade em duas transversais',
+    question: 'Explica a catacrese em língua portuguesa e como reconhecer a catacrese',
     expectedTitle: /Aprofundamento V52/i,
-    expectedContent: /segmentos correspondentes proporcionais|Retas paralelas/i,
+    expectedContent: /Catacrese é uma extensão convencional/i,
     expectedSource: '/content/referencias/aprofundamento-v52-cfs2-2027.md',
   },
 ];
